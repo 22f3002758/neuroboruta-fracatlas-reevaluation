@@ -1,0 +1,47 @@
+[{"stream_name":"stderr","time":6.707542172,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":6.707578808,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":6.707582843,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":6.707585433,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":7.262990252,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.26302598,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.26302994,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.263049577,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":21.449075772,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":22.63568732,"data":"resumed 0 files: []\n"}
+,{"stream_name":"stdout","time":22.833567827,"data":"Images: 4083 | fractured: 717\n"}
+,{"stream_name":"stdout","time":318.864444647,"data":"cached images at 422px in 292s\n"}
+,{"stream_name":"stderr","time":319.744707834,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":319.744748188,"data":"\n"}
+,{"stream_name":"stderr","time":319.744752503,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1467.971136605,"data":"ft_convnext_s fold 1/5: 24.0 min (session 0.40 h)\n"}
+,{"stream_name":"stdout","time":2622.710054095,"data":"ft_convnext_s fold 2/5: 19.2 min (session 0.72 h)\n"}
+,{"stream_name":"stdout","time":3774.654089726,"data":"ft_convnext_s fold 3/5: 19.2 min (session 1.04 h)\n"}
+,{"stream_name":"stdout","time":4928.637562014,"data":"ft_convnext_s fold 4/5: 19.2 min (session 1.36 h)\n"}
+,{"stream_name":"stdout","time":6077.78245041,"data":"ft_convnext_s fold 5/5: 19.2 min (session 1.68 h)\n"}
+,{"stream_name":"stdout","time":6078.340377262,"data":"ft_convnext_s: saved (4083, 768) | cross-fitted logit AUROC 0.9457\n"}
+,{"stream_name":"stdout","time":6136.783577498,"data":"cached images at 563px in 58s\n"}
+,{"stream_name":"stdout","time":7143.268068406,"data":"ft_convnext_t512 fold 1/5: 17.7 min (session 1.98 h)\n"}
+,{"stream_name":"stdout","time":8149.837822131,"data":"ft_convnext_t512 fold 2/5: 16.8 min (session 2.26 h)\n"}
+,{"stream_name":"stdout","time":9152.761124713,"data":"ft_convnext_t512 fold 3/5: 16.7 min (session 2.54 h)\n"}
+,{"stream_name":"stdout","time":10164.935909423,"data":"ft_convnext_t512 fold 4/5: 16.9 min (session 2.82 h)\n"}
+,{"stream_name":"stdout","time":11171.100129682,"data":"ft_convnext_t512 fold 5/5: 16.8 min (session 3.10 h)\n"}
+,{"stream_name":"stdout","time":11171.637626643,"data":"ft_convnext_t512: saved (4083, 768) | cross-fitted logit AUROC 0.9434\n"}
+,{"stream_name":"stdout","time":11220.693755428,"data":"cached images at 422px in 49s\n"}
+,{"stream_name":"stdout","time":12090.249382383,"data":"strict_convnext_s split 0: F1 0.9243, AUROC 0.9468 (15.3 min)\n"}
+,{"stream_name":"stdout","time":12959.251103302,"data":"strict_convnext_s split 1: F1 0.9346, AUROC 0.9535 (14.5 min)\n"}
+,{"stream_name":"stdout","time":13828.844901197,"data":"strict_convnext_s split 2: F1 0.9182, AUROC 0.9193 (14.5 min)\n"}
+,{"stream_name":"stdout","time":14696.569832016,"data":"strict_convnext_s split 3: F1 0.9272, AUROC 0.9359 (14.5 min)\n"}
+,{"stream_name":"stdout","time":15563.727543349,"data":"strict_convnext_s split 4: F1 0.9180, AUROC 0.9094 (14.5 min)\n"}
+,{"stream_name":"stdout","time":15563.727585122,"data":"         run      f1   auroc  threshold  temperature\n"}
+,{"stream_name":"stdout","time":15563.727591578,"data":"mean  2.0000  0.9245  0.9330     0.4280       0.8090\n"}
+,{"stream_name":"stdout","time":15563.727596664,"data":"std   1.5811  0.0069  0.0185     0.0665       0.0293\n"}
+,{"stream_name":"stdout","time":15563.727602115,"data":"session finished in 4.32 h; files: ['ft_convnext_s.npz', 'ft_convnext_s_state.npz', 'ft_convnext_t512.npz', 'ft_convnext_t512_state.npz', 'strict_convnext_s.csv', 'strict_convnext_s_state.csv', 'strict_convnext_s_state.npz']\n"}
+,{"stream_name":"stderr","time":15569.325867358,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":15569.325905973,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":15569.456930298,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":15569.456953914,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":15570.17836786,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":15570.257040354,"data":"[NbConvertApp] Writing 63877 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":15572.786024789,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":15573.338767867,"data":"[NbConvertApp] Writing 377854 bytes to __results__.html\n"}
+]

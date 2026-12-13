@@ -1,0 +1,45 @@
+feature_set,method,f1,n_features,ece
+EfficientNetB0,W6 ECE heavy,87.12,169,0.0193
+EfficientNetB0,W7 F1 heavy,87.08,165,0.0187
+EfficientNetB0,W4 F1 only,86.95,140,0.0204
+EfficientNetB0,AllFeatures,86.92,256,0.0212
+EfficientNetB0,"W1 (0.6,0.2,0.2) current",86.9,171,0.0197
+EfficientNetB0,W5 equal,86.87,165,0.0203
+EfficientNetB0,Boruta,86.8,248,0.0229
+EfficientNetB0,W3 ECE only,86.76,160,0.0213
+EfficientNetB0,NeuroBoruta,86.73,113,0.0205
+EfficientNetB0,W2 Brier only,86.73,167,0.0189
+EfficientNetB0,RFE,83.69,20,0.0245
+convnext_b,W7 F1 heavy,90.04,362,0.022
+convnext_b,W5 equal,89.94,335,0.0196
+convnext_b,W4 F1 only,89.92,177,0.0212
+convnext_b,"W1 (0.6,0.2,0.2) current",89.79,324,0.019
+convnext_b,W2 Brier only,89.73,313,0.0191
+convnext_b,W3 ECE only,89.7,323,0.0197
+convnext_b,W6 ECE heavy,89.63,334,0.019
+convnext_b,AllFeatures,89.23,1024,0.0197
+convnext_b,Boruta,89.09,267,0.0187
+convnext_b,RFE,89.0,104,0.0198
+convnext_b,NeuroBoruta,87.66,41,0.0188
+dinov2_b,W6 ECE heavy,89.43,279,0.0188
+dinov2_b,W2 Brier only,89.42,261,0.0182
+dinov2_b,"W1 (0.6,0.2,0.2) current",89.4,257,0.0189
+dinov2_b,W7 F1 heavy,89.31,252,0.0168
+dinov2_b,W3 ECE only,89.31,265,0.0211
+dinov2_b,AllFeatures,89.17,768,0.0189
+dinov2_b,W5 equal,89.16,245,0.0181
+dinov2_b,Boruta,88.93,281,0.0203
+dinov2_b,W4 F1 only,88.79,110,0.0185
+dinov2_b,RFE,87.81,40,0.0184
+dinov2_b,NeuroBoruta,85.19,19,0.0226
+ft_convnext_t,W5 equal,92.53,237,0.0181
+ft_convnext_t,W4 F1 only,92.51,85,0.0155
+ft_convnext_t,W7 F1 heavy,92.44,244,0.0171
+ft_convnext_t,W2 Brier only,92.44,231,0.0181
+ft_convnext_t,"W1 (0.6,0.2,0.2) current",92.41,213,0.0178
+ft_convnext_t,W6 ECE heavy,92.34,233,0.0173
+ft_convnext_t,RFE,92.29,504,0.0194
+ft_convnext_t,W3 ECE only,92.23,236,0.0171
+ft_convnext_t,AllFeatures,92.16,768,0.0203
+ft_convnext_t,Boruta,91.97,257,0.0191
+ft_convnext_t,NeuroBoruta,91.11,28,0.0181

@@ -1,0 +1,13 @@
+matrix,true,predicted,mean_count,row_percent
+"Ours, threshold 0.5",normal,normal,978.7,96.9
+"Ours, threshold 0.5",normal,fractured,31.3,3.1
+"Ours, threshold 0.5",fractured,normal,50.6,23.55
+"Ours, threshold 0.5",fractured,fractured,164.4,76.45
+"Ours, tuned threshold",normal,normal,981.6,97.18
+"Ours, tuned threshold",normal,fractured,28.4,2.82
+"Ours, tuned threshold",fractured,normal,53.9,25.09
+"Ours, tuned threshold",fractured,fractured,161.1,74.91
+"Paper setup, threshold 0.5",normal,normal,888.9,88.09
+"Paper setup, threshold 0.5",normal,fractured,120.1,11.91
+"Paper setup, threshold 0.5",fractured,normal,73.8,34.17
+"Paper setup, threshold 0.5",fractured,fractured,142.2,65.83

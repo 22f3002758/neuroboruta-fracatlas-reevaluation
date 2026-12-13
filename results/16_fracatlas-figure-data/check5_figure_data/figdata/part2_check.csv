@@ -1,0 +1,5 @@
+method,col,f1,ece,brier,sensitivity,specificity
+AllFeatures,p__A,0.8406,0.0464,0.1219,0.6454,0.875
+AllFeatures,p__B,0.8406,0.0258,0.1196,0.6454,0.875
+NeuroBoruta,p__A,0.8473,0.0424,0.116,0.6583,0.8809
+NeuroBoruta,p__B,0.8473,0.0208,0.1137,0.6583,0.8809

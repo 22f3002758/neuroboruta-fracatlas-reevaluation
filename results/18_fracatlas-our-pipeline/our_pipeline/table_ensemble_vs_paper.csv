@@ -1,0 +1,5 @@
+setting,splits,f1,f1_sd,ece,sensitivity,specificity,splits_above_92_29,splits_ece_below_0_0435,f1_t_p,f1_wilcoxon_p,ece_t_p,ece_wilcoxon_p
+"standard splits, threshold 0.5",30,93.1851,0.6022,0.0138,76.4496,96.901,28,30,0.0,0.0,0.0,0.0
+"standard splits, tuned threshold",30,93.1008,0.5942,0.0138,74.9147,97.1848,25,30,0.0,0.0,0.0,0.0
+"fresh splits, threshold 0.5",10,93.2191,0.6011,0.0147,77.2558,96.7426,9,10,0.0009,0.0039,0.0,0.002
+"fresh splits, tuned threshold",10,93.248,0.5805,0.0147,75.9535,97.1089,9,10,0.0006,0.0039,0.0,0.002

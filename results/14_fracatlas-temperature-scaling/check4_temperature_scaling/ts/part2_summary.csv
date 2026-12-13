@@ -1,0 +1,31 @@
+backbone,method,version,f1,f1_fractured,sensitivity,specificity,auroc,ece,oe,brier,mean_conf,temperature
+BiT,AllFeatures,"A: as the paper (no scaling, 0.5)",0.8556,0.6085,0.6517,0.8945,0.8683,0.0369,0.03,0.1093,0.8829,
+BiT,AllFeatures,"B: temperature, 0.5",0.8556,0.6085,0.6517,0.8945,0.8683,0.0212,0.0086,0.108,0.8514,1.3096
+BiT,AllFeatures,C: temperature + tuned threshold,0.8667,0.5904,0.5162,0.9513,0.8683,0.0212,0.0086,0.108,0.8514,1.3096
+BiT,NeuroBoruta,"A: as the paper (no scaling, 0.5)",0.8426,0.589,0.669,0.8712,0.8648,0.0446,0.0273,0.1176,0.8544,
+BiT,NeuroBoruta,"B: temperature, 0.5",0.8426,0.589,0.669,0.8712,0.8648,0.0254,0.0097,0.1151,0.8349,1.3069
+BiT,NeuroBoruta,C: temperature + tuned threshold,0.8619,0.5744,0.5017,0.9495,0.8648,0.0254,0.0097,0.1151,0.8349,1.3069
+DenseNet121,AllFeatures,"A: as the paper (no scaling, 0.5)",0.8441,0.5866,0.648,0.8796,0.8597,0.044,0.0363,0.1187,0.8753,
+DenseNet121,AllFeatures,"B: temperature, 0.5",0.8441,0.5866,0.648,0.8796,0.8597,0.0227,0.0083,0.1166,0.8356,1.4731
+DenseNet121,AllFeatures,C: temperature + tuned threshold,0.8576,0.574,0.5272,0.9351,0.8597,0.0227,0.0083,0.1166,0.8356,1.4731
+DenseNet121,NeuroBoruta,"A: as the paper (no scaling, 0.5)",0.843,0.5904,0.6681,0.8719,0.8604,0.0416,0.0297,0.1197,0.8622,
+DenseNet121,NeuroBoruta,"B: temperature, 0.5",0.843,0.5904,0.6681,0.8719,0.8604,0.0214,0.0085,0.1175,0.8358,1.2979
+DenseNet121,NeuroBoruta,C: temperature + tuned threshold,0.8577,0.5703,0.5144,0.9391,0.8604,0.0214,0.0085,0.1175,0.8358,1.2979
+EfficientNetB0,AllFeatures,"A: as the paper (no scaling, 0.5)",0.8406,0.579,0.6454,0.875,0.8553,0.0464,0.0344,0.1219,0.8653,
+EfficientNetB0,AllFeatures,"B: temperature, 0.5",0.8406,0.579,0.6454,0.875,0.8553,0.0258,0.0089,0.1196,0.8296,1.4248
+EfficientNetB0,AllFeatures,C: temperature + tuned threshold,0.8542,0.557,0.4986,0.9393,0.8553,0.0258,0.0089,0.1196,0.8296,1.4248
+EfficientNetB0,NeuroBoruta,"A: as the paper (no scaling, 0.5)",0.8473,0.5947,0.6583,0.8809,0.8654,0.0424,0.0343,0.116,0.8766,
+EfficientNetB0,NeuroBoruta,"B: temperature, 0.5",0.8473,0.5947,0.6583,0.8809,0.8654,0.0208,0.0083,0.1137,0.841,1.405
+EfficientNetB0,NeuroBoruta,C: temperature + tuned threshold,0.8593,0.5769,0.5239,0.9384,0.8654,0.0208,0.0083,0.1137,0.841,1.405
+InceptionResNetV2,AllFeatures,"A: as the paper (no scaling, 0.5)",0.832,0.5603,0.6252,0.8688,0.843,0.0445,0.0285,0.1264,0.8457,
+InceptionResNetV2,AllFeatures,"B: temperature, 0.5",0.832,0.5603,0.6252,0.8688,0.843,0.0301,0.01,0.1249,0.8193,1.3415
+InceptionResNetV2,AllFeatures,C: temperature + tuned threshold,0.8507,0.5454,0.4878,0.9378,0.843,0.0301,0.01,0.1249,0.8193,1.3415
+InceptionResNetV2,NeuroBoruta,"A: as the paper (no scaling, 0.5)",0.8374,0.5721,0.6395,0.8717,0.8502,0.0465,0.0367,0.122,0.869,
+InceptionResNetV2,NeuroBoruta,"B: temperature, 0.5",0.8374,0.5721,0.6395,0.8717,0.8502,0.0219,0.0082,0.1196,0.83,1.4417
+InceptionResNetV2,NeuroBoruta,C: temperature + tuned threshold,0.8551,0.5563,0.4903,0.9432,0.8502,0.0219,0.0082,0.1196,0.83,1.4417
+ViT,AllFeatures,"A: as the paper (no scaling, 0.5)",0.8537,0.5901,0.6015,0.9065,0.8569,0.0446,0.0369,0.1096,0.8909,
+ViT,AllFeatures,"B: temperature, 0.5",0.8537,0.5901,0.6015,0.9065,0.8569,0.0235,0.0081,0.1074,0.8492,1.4654
+ViT,AllFeatures,C: temperature + tuned threshold,0.8603,0.5742,0.51,0.9443,0.8569,0.0235,0.0081,0.1074,0.8492,1.4654
+ViT,NeuroBoruta,"A: as the paper (no scaling, 0.5)",0.8408,0.5797,0.6457,0.8755,0.8563,0.04,0.0276,0.1194,0.8577,
+ViT,NeuroBoruta,"B: temperature, 0.5",0.8408,0.5797,0.6457,0.8755,0.8564,0.0253,0.0095,0.1177,0.8331,1.3229
+ViT,NeuroBoruta,C: temperature + tuned threshold,0.8571,0.5646,0.5031,0.9421,0.8564,0.0253,0.0095,0.1177,0.8331,1.3229

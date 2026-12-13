@@ -1,0 +1,6 @@
+round 1: accepted 0, rejected 0, tentative 1024 (95s)
+round 11: accepted 7, rejected 0, tentative 1017 (96s)
+round 21: accepted 25, rejected 0, tentative 999 (93s)
+round 31: accepted 39, rejected 0, tentative 985 (95s)
+round 41: accepted 54, rejected 0, tentative 970 (91s)
+selected 297 (accepted 63) in 76.7 min

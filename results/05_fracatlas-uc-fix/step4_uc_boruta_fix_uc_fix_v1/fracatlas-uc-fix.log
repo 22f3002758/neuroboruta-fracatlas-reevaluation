@@ -1,0 +1,96 @@
+[{"stream_name":"stderr","time":8.485040228999999,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.485093476,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.485100112,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.485103829,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.201422125,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.201455774,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.201459788,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.201462558,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.561588141,"data":"features: /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features | v2 runs: /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-v2-eval-runs\n"}
+,{"stream_name":"stderr","time":14.562780697,"data":"[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.\n"}
+,{"stream_name":"stderr","time":14.562801191,"data":"\n"}
+,{"stream_name":"stderr","time":14.562805406,"data":"[Parallel(n_jobs=2)]: Using backend LokyBackend with 2 concurrent workers.\n"}
+,{"stream_name":"stderr","time":12276.345440233,"data":"[Parallel(n_jobs=2)]: Done   9 out of   9 | elapsed: 204.4min finished\n"}
+,{"stream_name":"stderr","time":12276.345762654,"data":"\n"}
+,{"stream_name":"stderr","time":12276.345771322,"data":"[Parallel(n_jobs=2)]: Done   9 out of   9 | elapsed: 204.4min finished\n"}
+,{"stream_name":"stdout","time":12276.735946539,"data":"all done in 204.4 min\n"}
+,{"stream_name":"stdout","time":12276.735985164,"data":"  feature_set      method  features     f1  f1_sd  auroc    ece  brier\n"}
+,{"stream_name":"stdout","time":12276.735991771,"data":"   convnext_b      UC-p80       511 0.8993 0.0068 0.9046 0.0216 0.0790\n"}
+,{"stream_name":"stdout","time":12276.735996953,"data":"   convnext_b      UC-p95       324 0.8979 0.0084 0.9079 0.0190 0.0789\n"}
+,{"stream_name":"stdout","time":12276.736001893,"data":"   convnext_b      UC-p50       697 0.8955 0.0082 0.8997 0.0210 0.0806\n"}
+,{"stream_name":"stdout","time":12276.736006916,"data":"   convnext_b AllFeatures      1024 0.8923 0.0080 0.8994 0.0197 0.0810\n"}
+,{"stream_name":"stdout","time":12276.73601192,"data":"   convnext_b      Boruta       267 0.8909 0.0103 0.8958 0.0187 0.0843\n"}
+,{"stream_name":"stdout","time":12276.736017264,"data":"   convnext_b         RFE       104 0.8900 0.0091 0.8936 0.0198 0.0868\n"}
+,{"stream_name":"stdout","time":12276.736022347,"data":"   convnext_b NeuroBoruta        41 0.8766 0.0089 0.8839 0.0188 0.0973\n"}
+,{"stream_name":"stdout","time":12276.736027302,"data":"   convnext_b      UC-old        11 0.8473 0.0095 0.8425 0.0331 0.1384\n"}
+,{"stream_name":"stdout","time":12276.736032488,"data":"     dinov2_b      UC-p95       257 0.8940 0.0066 0.9059 0.0189 0.0820\n"}
+,{"stream_name":"stdout","time":12276.736037532,"data":"     dinov2_b      UC-p80       451 0.8939 0.0073 0.9035 0.0177 0.0821\n"}
+,{"stream_name":"stdout","time":12276.736042691,"data":"     dinov2_b      UC-p50       566 0.8928 0.0075 0.9002 0.0193 0.0830\n"}
+,{"stream_name":"stdout","time":12276.736047863,"data":"     dinov2_b AllFeatures       768 0.8917 0.0065 0.9006 0.0189 0.0824\n"}
+,{"stream_name":"stdout","time":12276.736053115,"data":"     dinov2_b      Boruta       281 0.8893 0.0089 0.8977 0.0203 0.0854\n"}
+,{"stream_name":"stdout","time":12276.736079746,"data":"     dinov2_b         RFE        40 0.8781 0.0082 0.8839 0.0184 0.0960\n"}
+,{"stream_name":"stdout","time":12276.736084031,"data":"     dinov2_b      UC-old        20 0.8736 0.0080 0.8790 0.0202 0.1082\n"}
+,{"stream_name":"stdout","time":12276.736087925,"data":"     dinov2_b NeuroBoruta        19 0.8519 0.0084 0.8430 0.0226 0.1253\n"}
+,{"stream_name":"stdout","time":12276.736091736,"data":"ft_convnext_t      UC-p95       213 0.9241 0.0056 0.9286 0.0178 0.0625\n"}
+,{"stream_name":"stdout","time":12276.736095616,"data":"ft_convnext_t         RFE       504 0.9229 0.0051 0.9234 0.0194 0.0658\n"}
+,{"stream_name":"stdout","time":12276.73609826,"data":"ft_convnext_t      UC-p50       431 0.9228 0.0073 0.9230 0.0202 0.0646\n"}
+,{"stream_name":"stdout","time":12276.73610235,"data":"ft_convnext_t      UC-p80       389 0.9226 0.0060 0.9266 0.0195 0.0642\n"}
+,{"stream_name":"stdout","time":12276.736106121,"data":"ft_convnext_t AllFeatures       768 0.9216 0.0055 0.9231 0.0203 0.0655\n"}
+,{"stream_name":"stdout","time":12276.736110056,"data":"ft_convnext_t      Boruta       257 0.9197 0.0065 0.9233 0.0191 0.0679\n"}
+,{"stream_name":"stdout","time":12276.736113636,"data":"ft_convnext_t NeuroBoruta        28 0.9111 0.0085 0.9067 0.0181 0.0760\n"}
+,{"stream_name":"stdout","time":12276.736117601,"data":"ft_convnext_t      UC-old         3 0.8645 0.0073 0.8256 0.0362 0.1494\n"}
+,{"stream_name":"stdout","time":12276.912587079,"data":"  feature_set variant          vs  f1 diff  f1 adj p  ece diff  ece adj p  brier diff  brier adj p\n"}
+,{"stream_name":"stdout","time":12276.912628009,"data":"ft_convnext_t  UC-p95 NeuroBoruta   0.0130    0.0000   -0.0004     1.0000     -0.0135       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912633847,"data":"ft_convnext_t  UC-p95      Boruta   0.0043    0.0001   -0.0013     0.7300     -0.0054       0.0000\n"}
+,{"stream_name":"stdout","time":12276.91263871,"data":"ft_convnext_t  UC-p95         RFE   0.0012    0.3028   -0.0017     0.3495     -0.0033       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912642002,"data":"ft_convnext_t  UC-p95 AllFeatures   0.0024    0.0565   -0.0025     0.3333     -0.0030       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912644683,"data":"ft_convnext_t  UC-p95      UC-old   0.0595    0.0000   -0.0184     0.0000     -0.0869       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912647275,"data":"ft_convnext_t  UC-p80 NeuroBoruta   0.0115    0.0000    0.0014     1.0000     -0.0118       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912649795,"data":"ft_convnext_t  UC-p80      Boruta   0.0029    0.0332    0.0004     1.0000     -0.0037       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912652494,"data":"ft_convnext_t  UC-p80         RFE  -0.0003    1.0000    0.0001     1.0000     -0.0016       0.0002\n"}
+,{"stream_name":"stdout","time":12276.912655271,"data":"ft_convnext_t  UC-p80 AllFeatures   0.0010    1.0000   -0.0007     1.0000     -0.0013       0.0012\n"}
+,{"stream_name":"stdout","time":12276.912657807,"data":"ft_convnext_t  UC-p80      UC-old   0.0581    0.0000   -0.0166     0.0000     -0.0852       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912660395,"data":"ft_convnext_t  UC-p50 NeuroBoruta   0.0117    0.0000    0.0020     1.0000     -0.0115       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912663248,"data":"ft_convnext_t  UC-p50      Boruta   0.0031    0.0052    0.0011     1.0000     -0.0033       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912665788,"data":"ft_convnext_t  UC-p50         RFE  -0.0001    1.0000    0.0007     1.0000     -0.0012       0.0036\n"}
+,{"stream_name":"stdout","time":12276.912668389,"data":"ft_convnext_t  UC-p50 AllFeatures   0.0012    1.0000   -0.0001     1.0000     -0.0009       0.0602\n"}
+,{"stream_name":"stdout","time":12276.912684913,"data":"ft_convnext_t  UC-p50      UC-old   0.0583    0.0000   -0.0160     0.0000     -0.0849       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912687627,"data":"     dinov2_b  UC-p95 NeuroBoruta   0.0421    0.0000   -0.0037     0.6737     -0.0433       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912690112,"data":"     dinov2_b  UC-p95      Boruta   0.0047    0.0161   -0.0013     1.0000     -0.0033       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912692619,"data":"     dinov2_b  UC-p95         RFE   0.0159    0.0000    0.0005     1.0000     -0.0139       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912695125,"data":"     dinov2_b  UC-p95 AllFeatures   0.0024    0.0873    0.0000     1.0000     -0.0003       1.0000\n"}
+,{"stream_name":"stdout","time":12276.912699333,"data":"     dinov2_b  UC-p95      UC-old   0.0204    0.0000   -0.0012     1.0000     -0.0262       0.0000\n"}
+,{"stream_name":"stdout","time":12276.91270202,"data":"     dinov2_b  UC-p80 NeuroBoruta   0.0419    0.0000   -0.0049     0.1105     -0.0433       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912704725,"data":"     dinov2_b  UC-p80      Boruta   0.0045    0.0289   -0.0026     0.1727     -0.0033       0.0001\n"}
+,{"stream_name":"stdout","time":12276.91270723,"data":"     dinov2_b  UC-p80         RFE   0.0157    0.0000   -0.0007     1.0000     -0.0139       0.0000\n"}
+,{"stream_name":"stdout","time":12276.91270974,"data":"     dinov2_b  UC-p80 AllFeatures   0.0022    0.2613   -0.0012     1.0000     -0.0003       1.0000\n"}
+,{"stream_name":"stdout","time":12276.9127123,"data":"     dinov2_b  UC-p80      UC-old   0.0202    0.0000   -0.0025     0.9546     -0.0262       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912714797,"data":"     dinov2_b  UC-p50 NeuroBoruta   0.0409    0.0000   -0.0033     0.4016     -0.0423       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912717331,"data":"     dinov2_b  UC-p50      Boruta   0.0034    0.0873   -0.0009     1.0000     -0.0024       0.0093\n"}
+,{"stream_name":"stdout","time":12276.912720086,"data":"     dinov2_b  UC-p50         RFE   0.0147    0.0000    0.0009     1.0000     -0.0130       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912722621,"data":"     dinov2_b  UC-p50 AllFeatures   0.0011    1.0000    0.0004     1.0000      0.0006       0.1105\n"}
+,{"stream_name":"stdout","time":12276.912725305,"data":"     dinov2_b  UC-p50      UC-old   0.0192    0.0000   -0.0008     1.0000     -0.0252       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912727951,"data":"   convnext_b  UC-p95 NeuroBoruta   0.0214    0.0000    0.0002     1.0000     -0.0184       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912730423,"data":"   convnext_b  UC-p95      Boruta   0.0070    0.0002    0.0003     1.0000     -0.0054       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912732962,"data":"   convnext_b  UC-p95         RFE   0.0079    0.0000   -0.0008     1.0000     -0.0079       0.0000\n"}
+,{"stream_name":"stdout","time":12276.91274434,"data":"   convnext_b  UC-p95 AllFeatures   0.0056    0.0016   -0.0007     1.0000     -0.0020       0.0004\n"}
+,{"stream_name":"stdout","time":12276.912748571,"data":"   convnext_b  UC-p95      UC-old   0.0507    0.0000   -0.0141     0.0000     -0.0595       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912753053,"data":"   convnext_b  UC-p80 NeuroBoruta   0.0227    0.0000    0.0028     0.4597     -0.0184       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912756836,"data":"   convnext_b  UC-p80      Boruta   0.0084    0.0000    0.0029     0.2746     -0.0054       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912760874,"data":"   convnext_b  UC-p80         RFE   0.0093    0.0000    0.0018     1.0000     -0.0078       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912769482,"data":"   convnext_b  UC-p80 AllFeatures   0.0070    0.0000    0.0019     0.9546     -0.0020       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912773165,"data":"   convnext_b  UC-p80      UC-old   0.0520    0.0000   -0.0115     0.0003     -0.0594       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912777146,"data":"   convnext_b  UC-p50 NeuroBoruta   0.0189    0.0000    0.0022     1.0000     -0.0168       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912780559,"data":"   convnext_b  UC-p50      Boruta   0.0046    0.0356    0.0023     0.4203     -0.0038       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912784137,"data":"   convnext_b  UC-p50         RFE   0.0055    0.0269    0.0012     1.0000     -0.0062       0.0000\n"}
+,{"stream_name":"stdout","time":12276.912787753,"data":"   convnext_b  UC-p50 AllFeatures   0.0032    0.0926    0.0013     0.8209     -0.0004       0.8860\n"}
+,{"stream_name":"stdout","time":12276.912791261,"data":"   convnext_b  UC-p50      UC-old   0.0482    0.0000   -0.0121     0.0002     -0.0578       0.0000\n"}
+,{"stream_name":"stderr","time":12282.80686821,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12282.806910448,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12283.032189563,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12283.032218986,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12283.997054576,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12284.090433077,"data":"[NbConvertApp] Writing 21321 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12287.321060567,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12288.076987644,"data":"[NbConvertApp] Writing 355038 bytes to __results__.html\n"}
+]

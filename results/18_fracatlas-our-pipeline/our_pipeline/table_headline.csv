@@ -1,0 +1,5 @@
+model,splits,weighted F1 %,fractured F1 %,AUROC,ECE,Brier
+"5-model ensemble, nested UC-Boruta",0 to 9,93.37 ± 0.74,80.5,0.945,0.0145,0.053
+"5-model ensemble, all features",same 10,93.19 ± 0.78,79.8,0.943,0.0141,0.053
+"5-model ensemble, nested UC-Boruta",10 fresh,93.24 ± 0.40,80.2,0.943,0.0152,0.055
+"5-model ensemble, all features",same 10 fresh,93.25 ± 0.58,80.1,0.941,0.0147,0.054

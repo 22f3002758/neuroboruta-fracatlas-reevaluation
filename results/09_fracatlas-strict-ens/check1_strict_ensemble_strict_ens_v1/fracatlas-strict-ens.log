@@ -1,0 +1,49 @@
+[{"stream_name":"stderr","time":8.555095129,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.555149526,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.5551565,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.555160934,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.173780861000001,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.173816377,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.173820109,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.173823234,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":30.07017159,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":32.029713865,"data":"Images: 4083 | fractured: 717\n"}
+,{"stream_name":"stdout","time":34.087725333,"data":"splits match the ConvNeXt-Small strict run\n"}
+,{"stream_name":"stdout","time":362.888500301,"data":"cached images at 563px in 329s\n"}
+,{"stream_name":"stderr","time":363.412448934,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":363.41247513,"data":"\n"}
+,{"stream_name":"stderr","time":363.412480588,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":1114.989317454,"data":"strict_convnext_t512 split 0: test AUROC 0.9527 (18.0 min, session 0.30 h)\n"}
+,{"stream_name":"stdout","time":1859.305092163,"data":"strict_convnext_t512 split 1: test AUROC 0.9445 (12.4 min, session 0.51 h)\n"}
+,{"stream_name":"stdout","time":2606.703146238,"data":"strict_convnext_t512 split 2: test AUROC 0.9360 (12.5 min, session 0.72 h)\n"}
+,{"stream_name":"stdout","time":3355.509002877,"data":"strict_convnext_t512 split 3: test AUROC 0.9257 (12.5 min, session 0.92 h)\n"}
+,{"stream_name":"stdout","time":4104.446194834,"data":"strict_convnext_t512 split 4: test AUROC 0.9169 (12.5 min, session 1.13 h)\n"}
+,{"stream_name":"stdout","time":4156.027821951,"data":"cached images at 422px in 52s\n"}
+,{"stream_name":"stdout","time":4564.364410546,"data":"strict_convnext_t split 0: test AUROC 0.9465 (7.7 min, session 1.26 h)\n"}
+,{"stream_name":"stdout","time":4969.367586716,"data":"strict_convnext_t split 1: test AUROC 0.9429 (6.8 min, session 1.37 h)\n"}
+,{"stream_name":"stdout","time":5374.074367981,"data":"strict_convnext_t split 2: test AUROC 0.9258 (6.7 min, session 1.48 h)\n"}
+,{"stream_name":"stdout","time":5780.440004816,"data":"strict_convnext_t split 3: test AUROC 0.9310 (6.8 min, session 1.60 h)\n"}
+,{"stream_name":"stdout","time":6186.361333676,"data":"strict_convnext_t split 4: test AUROC 0.9118 (6.8 min, session 1.71 h)\n"}
+,{"stream_name":"stdout","time":6314.662844868,"data":"                                 f1   f1_sd  f1_fractured   auroc     ece   brier\n"}
+,{"stream_name":"stdout","time":6314.662897188,"data":"method                                                                           \n"}
+,{"stream_name":"stdout","time":6314.662904532,"data":"avg: 3 fine-tuned            0.9298  0.0065        0.7894  0.9448  0.0156  0.0551\n"}
+,{"stream_name":"stdout","time":6314.662909964,"data":"avg: all 5 (fully strict)    0.9288  0.0068        0.7905  0.9407  0.0140  0.0558\n"}
+,{"stream_name":"stdout","time":6314.662925197,"data":"avg: all 5, UC (not nested)  0.9285  0.0060        0.7887  0.9430  0.0129  0.0548\n"}
+,{"stream_name":"stdout","time":6314.662929145,"data":"ft_convnext_s                0.9245  0.0069        0.7816  0.9330  0.0167  0.0592\n"}
+,{"stream_name":"stdout","time":6314.662932959,"data":"ft_convnext_t512             0.9243  0.0071        0.7760  0.9352  0.0186  0.0630\n"}
+,{"stream_name":"stdout","time":6314.662936835,"data":"ft_convnext_t                0.9171  0.0093        0.7495  0.9316  0.0160  0.0601\n"}
+,{"stream_name":"stdout","time":6314.662940572,"data":"uc:convnext_b                0.8951  0.0118        0.6839  0.8984  0.0282  0.0823\n"}
+,{"stream_name":"stdout","time":6314.662966514,"data":"uc:dinov2_b                  0.8938  0.0054        0.6811  0.8970  0.0268  0.0858\n"}
+,{"stream_name":"stdout","time":6314.662971328,"data":"convnext_b                   0.8895  0.0104        0.6790  0.8884  0.0250  0.0852\n"}
+,{"stream_name":"stdout","time":6314.662975092,"data":"dinov2_b                     0.8853  0.0087        0.6554  0.8956  0.0284  0.0865\n"}
+,{"stream_name":"stdout","time":6314.662979129,"data":"fully strict 5-model ensemble per split: [0.9279 0.9381 0.9305 0.9284 0.9191] | splits above 0.9229: 4 / 5\n"}
+,{"stream_name":"stdout","time":6314.662982998,"data":"session finished in 1.75 h\n"}
+,{"stream_name":"stderr","time":6320.691476279,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":6320.691513817,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":6320.863339692,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":6320.86336697,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":6321.715813362,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":6321.794815786,"data":"[NbConvertApp] Writing 41544 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":6324.318776538,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":6324.91106786,"data":"[NbConvertApp] Writing 376757 bytes to __results__.html\n"}
+]

@@ -1,0 +1,6 @@
+backbone,minutes
+EfficientNetB0,28.7
+DenseNet121,29.1
+InceptionResNetV2,29.2
+BiT,28.8
+ViT,5.8

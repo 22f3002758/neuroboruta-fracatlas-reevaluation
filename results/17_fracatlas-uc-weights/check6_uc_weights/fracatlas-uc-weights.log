@@ -1,0 +1,178 @@
+[{"stream_name":"stderr","time":9.520552244,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.520601809,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.520608571,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.520613127,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.325060205,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.325095469,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.325100814,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.325104985,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":19.486782367,"data":"inputs: {'ft_convnext_t': (4083, 768), 'dinov2_b': (4083, 768), 'convnext_b': (4083, 1024), 'EfficientNetB0': (4083, 256)}\n"}
+,{"stream_name":"stderr","time":21.62583368,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":21.625866446,"data":"\n"}
+,{"stream_name":"stderr","time":21.625871949,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":5218.720874929,"data":"[Parallel(n_jobs=4)]: Done   2 out of   4 | elapsed: 86.6min remaining: 86.6min\n"}
+,{"stream_name":"stderr","time":5218.721363637,"data":"\n"}
+,{"stream_name":"stderr","time":5218.721378037,"data":"[Parallel(n_jobs=4)]: Done   2 out of   4 | elapsed: 86.6min remaining: 86.6min\n"}
+,{"stream_name":"stdout","time":6198.23551933,"data":"selection done at 1.72 h\n"}
+,{"stream_name":"stdout","time":6198.235600806,"data":"   feature_set                  weights  n_features  jaccard_vs_W1  accepted  rejected  tentative_kept  rounds\n"}
+,{"stream_name":"stdout","time":6198.235608503,"data":"EfficientNetB0 W1 (0.6,0.2,0.2) current         171          1.000        68         0             103      50\n"}
+,{"stream_name":"stdout","time":6198.235614129,"data":"EfficientNetB0            W2 Brier only         167          0.807        85         0              82      50\n"}
+,{"stream_name":"stdout","time":6198.235625927,"data":"EfficientNetB0              W3 ECE only         160          0.680         9         0             151      50\n"}
+,{"stream_name":"stdout","time":6198.235630857,"data":"EfficientNetB0               W4 F1 only         140          0.681        26         0             114      50\n"}
+,{"stream_name":"stdout","time":6198.235634418,"data":"EfficientNetB0                 W5 equal         165          0.778        49         0             116      50\n"}
+,{"stream_name":"stdout","time":6198.235637904,"data":"EfficientNetB0             W6 ECE heavy         169          0.744        28         0             141      50\n"}
+,{"stream_name":"stdout","time":6198.235641476,"data":"EfficientNetB0              W7 F1 heavy         165          0.759        40         0             125      50\n"}
+,{"stream_name":"stdout","time":6198.235644972,"data":"    convnext_b W1 (0.6,0.2,0.2) current         324          1.000        64         0             260      50\n"}
+,{"stream_name":"stdout","time":6198.235648526,"data":"    convnext_b            W2 Brier only         313          0.745        75         0             238      50\n"}
+,{"stream_name":"stdout","time":6198.235651998,"data":"    convnext_b              W3 ECE only         323          0.494         0         0             323      50\n"}
+,{"stream_name":"stdout","time":6198.235664539,"data":"    convnext_b               W4 F1 only         177          0.427         4         0             173      50\n"}
+,{"stream_name":"stdout","time":6198.235667538,"data":"    convnext_b                 W5 equal         335          0.712        41         0             294      50\n"}
+,{"stream_name":"stdout","time":6198.235670333,"data":"    convnext_b             W6 ECE heavy         334          0.593        14         0             320      50\n"}
+,{"stream_name":"stdout","time":6198.235673111,"data":"    convnext_b              W7 F1 heavy         362          0.588        25         0             337      50\n"}
+,{"stream_name":"stdout","time":6198.235676208,"data":" ft_convnext_t W1 (0.6,0.2,0.2) current         213          1.000        36         0             177      50\n"}
+,{"stream_name":"stdout","time":6198.235679061,"data":" ft_convnext_t            W2 Brier only         231          0.620        44         0             187      50\n"}
+,{"stream_name":"stdout","time":6198.235681923,"data":" ft_convnext_t              W3 ECE only         236          0.377         1         0             235      50\n"}
+,{"stream_name":"stdout","time":6198.235686572,"data":" ft_convnext_t               W4 F1 only          85          0.284         0         0              85      50\n"}
+,{"stream_name":"stdout","time":6198.235709053,"data":" ft_convnext_t                 W5 equal         237          0.636        21         0             216      50\n"}
+,{"stream_name":"stdout","time":6198.235714303,"data":" ft_convnext_t             W6 ECE heavy         233          0.522         6         0             227      50\n"}
+,{"stream_name":"stdout","time":6198.235740098,"data":" ft_convnext_t              W7 F1 heavy         244          0.598        14         0             230      50\n"}
+,{"stream_name":"stdout","time":6198.235745144,"data":"      dinov2_b W1 (0.6,0.2,0.2) current         257          1.000        40         0             217      50\n"}
+,{"stream_name":"stdout","time":6198.235749447,"data":"      dinov2_b            W2 Brier only         261          0.738        55         0             206      50\n"}
+,{"stream_name":"stdout","time":6198.235761788,"data":"      dinov2_b              W3 ECE only         265          0.422         1         0             264      50\n"}
+,{"stream_name":"stdout","time":6198.235766,"data":"      dinov2_b               W4 F1 only         110          0.311         0         0             110      50\n"}
+,{"stream_name":"stdout","time":6198.235770302,"data":"      dinov2_b                 W5 equal         245          0.668        19         0             226      50\n"}
+,{"stream_name":"stdout","time":6198.235774392,"data":"      dinov2_b             W6 ECE heavy         279          0.531         3         0             276      50\n"}
+,{"stream_name":"stdout","time":6198.235778584,"data":"      dinov2_b              W7 F1 heavy         252          0.561         6         0             246      50\n"}
+,{"stream_name":"stdout","time":6198.235783212,"data":"REPRODUCTION EfficientNetB0: Jaccard(W1, original) = 1.0000 (171 vs 171) OK\n"}
+,{"stream_name":"stdout","time":6198.235787338,"data":"REPRODUCTION convnext_b: Jaccard(W1, original) = 1.0000 (324 vs 324) OK\n"}
+,{"stream_name":"stdout","time":6198.235791286,"data":"REPRODUCTION ft_convnext_t: Jaccard(W1, original) = 1.0000 (213 vs 213) OK\n"}
+,{"stream_name":"stdout","time":6198.235797304,"data":"REPRODUCTION dinov2_b: Jaccard(W1, original) = 1.0000 (257 vs 257) OK\n"}
+,{"stream_name":"stderr","time":6198.242556233,"data":"[Parallel(n_jobs=4)]: Done   4 out of   4 | elapsed: 102.9min finished\n"}
+,{"stream_name":"stderr","time":6198.242597155,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":6198.242620254,"data":"\n"}
+,{"stream_name":"stderr","time":6198.242625179,"data":"[Parallel(n_jobs=4)]: Done   4 out of   4 | elapsed: 102.9min finished\n"}
+,{"stream_name":"stderr","time":6198.242629875,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":6830.945824821,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 10.5min\n"}
+,{"stream_name":"stderr","time":6830.945876946,"data":"\n"}
+,{"stream_name":"stderr","time":6830.948940479,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 10.5min\n"}
+,{"stream_name":"stderr","time":9793.869304885,"data":"[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 59.9min\n"}
+,{"stream_name":"stderr","time":9793.869382097,"data":"\n"}
+,{"stream_name":"stderr","time":9793.869389493,"data":"[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 59.9min\n"}
+,{"stream_name":"stderr","time":12589.349602378,"data":"[Parallel(n_jobs=4)]: Done 120 out of 120 | elapsed: 106.5min finished\n"}
+,{"stream_name":"stderr","time":12589.349646744,"data":"\n"}
+,{"stream_name":"stderr","time":12589.349651998,"data":"[Parallel(n_jobs=4)]: Done 120 out of 120 | elapsed: 106.5min finished\n"}
+,{"stream_name":"stdout","time":12590.398605385,"data":"evaluation done at 3.49 h\n"}
+,{"stream_name":"stdout","time":12590.398672583,"data":"   feature_set                   method  n_features     f1  f1_sd  auroc    ece  brier  runs\n"}
+,{"stream_name":"stdout","time":12590.398679911,"data":"EfficientNetB0             W6 ECE heavy       169.0 0.8712 0.0075 0.8760 0.0193 0.0992    30\n"}
+,{"stream_name":"stdout","time":12590.398685465,"data":"EfficientNetB0              W7 F1 heavy       165.0 0.8708 0.0082 0.8747 0.0187 0.0994    30\n"}
+,{"stream_name":"stdout","time":12590.39869148,"data":"EfficientNetB0               W4 F1 only       140.0 0.8695 0.0098 0.8761 0.0204 0.0997    30\n"}
+,{"stream_name":"stdout","time":12590.398716787,"data":"EfficientNetB0              AllFeatures       256.0 0.8692 0.0076 0.8696 0.0212 0.0999    30\n"}
+,{"stream_name":"stdout","time":12590.398723001,"data":"EfficientNetB0 W1 (0.6,0.2,0.2) current       171.0 0.8690 0.0100 0.8740 0.0197 0.0999    30\n"}
+,{"stream_name":"stdout","time":12590.398728228,"data":"EfficientNetB0                 W5 equal       165.0 0.8687 0.0097 0.8746 0.0203 0.1001    30\n"}
+,{"stream_name":"stdout","time":12590.39873352,"data":"EfficientNetB0                   Boruta       248.0 0.8680 0.0076 0.8694 0.0229 0.1004    30\n"}
+,{"stream_name":"stdout","time":12590.398739674,"data":"EfficientNetB0              W3 ECE only       160.0 0.8676 0.0074 0.8729 0.0213 0.1004    30\n"}
+,{"stream_name":"stdout","time":12590.398745971,"data":"EfficientNetB0              NeuroBoruta       113.0 0.8673 0.0078 0.8772 0.0205 0.1009    30\n"}
+,{"stream_name":"stdout","time":12590.398752086,"data":"EfficientNetB0            W2 Brier only       167.0 0.8673 0.0087 0.8745 0.0189 0.1008    30\n"}
+,{"stream_name":"stdout","time":12590.398757855,"data":"EfficientNetB0                      RFE        20.0 0.8369 0.0131 0.8234 0.0245 0.1326    30\n"}
+,{"stream_name":"stdout","time":12590.398762984,"data":"    convnext_b              W7 F1 heavy       362.0 0.9004 0.0077 0.9063 0.0220 0.0787    30\n"}
+,{"stream_name":"stdout","time":12590.398768019,"data":"    convnext_b                 W5 equal       335.0 0.8994 0.0081 0.9084 0.0196 0.0786    30\n"}
+,{"stream_name":"stdout","time":12590.398773023,"data":"    convnext_b               W4 F1 only       177.0 0.8992 0.0088 0.9055 0.0212 0.0806    30\n"}
+,{"stream_name":"stdout","time":12590.39877808,"data":"    convnext_b W1 (0.6,0.2,0.2) current       324.0 0.8979 0.0084 0.9079 0.0190 0.0789    30\n"}
+,{"stream_name":"stdout","time":12590.398796491,"data":"    convnext_b            W2 Brier only       313.0 0.8973 0.0079 0.9086 0.0191 0.0799    30\n"}
+,{"stream_name":"stdout","time":12590.398801014,"data":"    convnext_b              W3 ECE only       323.0 0.8970 0.0073 0.9039 0.0197 0.0805    30\n"}
+,{"stream_name":"stdout","time":12590.398811274,"data":"    convnext_b             W6 ECE heavy       334.0 0.8963 0.0079 0.9059 0.0190 0.0799    30\n"}
+,{"stream_name":"stdout","time":12590.39881468,"data":"    convnext_b              AllFeatures      1024.0 0.8923 0.0080 0.8994 0.0197 0.0810    30\n"}
+,{"stream_name":"stdout","time":12590.398817518,"data":"    convnext_b                   Boruta       267.0 0.8909 0.0103 0.8958 0.0187 0.0843    30\n"}
+,{"stream_name":"stdout","time":12590.39882214,"data":"    convnext_b                      RFE       104.0 0.8900 0.0091 0.8936 0.0198 0.0868    30\n"}
+,{"stream_name":"stdout","time":12590.398824919,"data":"    convnext_b              NeuroBoruta        41.0 0.8766 0.0089 0.8839 0.0188 0.0973    30\n"}
+,{"stream_name":"stdout","time":12590.398827643,"data":"      dinov2_b             W6 ECE heavy       279.0 0.8943 0.0072 0.9042 0.0188 0.0826    30\n"}
+,{"stream_name":"stdout","time":12590.398830422,"data":"      dinov2_b            W2 Brier only       261.0 0.8942 0.0079 0.9028 0.0182 0.0828    30\n"}
+,{"stream_name":"stdout","time":12590.398833128,"data":"      dinov2_b W1 (0.6,0.2,0.2) current       257.0 0.8940 0.0066 0.9059 0.0189 0.0820    30\n"}
+,{"stream_name":"stdout","time":12590.398835969,"data":"      dinov2_b              W7 F1 heavy       252.0 0.8931 0.0094 0.9055 0.0168 0.0823    30\n"}
+,{"stream_name":"stdout","time":12590.398838685,"data":"      dinov2_b              W3 ECE only       265.0 0.8931 0.0079 0.9035 0.0211 0.0832    30\n"}
+,{"stream_name":"stdout","time":12590.398841496,"data":"      dinov2_b              AllFeatures       768.0 0.8917 0.0065 0.9006 0.0189 0.0824    30\n"}
+,{"stream_name":"stdout","time":12590.398844216,"data":"      dinov2_b                 W5 equal       245.0 0.8916 0.0076 0.9053 0.0181 0.0828    30\n"}
+,{"stream_name":"stdout","time":12590.398846931,"data":"      dinov2_b                   Boruta       281.0 0.8893 0.0089 0.8977 0.0203 0.0854    30\n"}
+,{"stream_name":"stdout","time":12590.398849656,"data":"      dinov2_b               W4 F1 only       110.0 0.8879 0.0075 0.9012 0.0185 0.0861    30\n"}
+,{"stream_name":"stdout","time":12590.398852446,"data":"      dinov2_b                      RFE        40.0 0.8781 0.0082 0.8839 0.0184 0.0960    30\n"}
+,{"stream_name":"stdout","time":12590.398855173,"data":"      dinov2_b              NeuroBoruta        19.0 0.8519 0.0084 0.8430 0.0226 0.1253    30\n"}
+,{"stream_name":"stdout","time":12590.39885791,"data":" ft_convnext_t                 W5 equal       237.0 0.9253 0.0074 0.9296 0.0181 0.0632    30\n"}
+,{"stream_name":"stdout","time":12590.398860619,"data":" ft_convnext_t               W4 F1 only        85.0 0.9251 0.0060 0.9328 0.0155 0.0630    30\n"}
+,{"stream_name":"stdout","time":12590.39886341,"data":" ft_convnext_t              W7 F1 heavy       244.0 0.9244 0.0057 0.9297 0.0171 0.0628    30\n"}
+,{"stream_name":"stdout","time":12590.398866142,"data":" ft_convnext_t            W2 Brier only       231.0 0.9244 0.0065 0.9247 0.0181 0.0643    30\n"}
+,{"stream_name":"stdout","time":12590.398868879,"data":" ft_convnext_t W1 (0.6,0.2,0.2) current       213.0 0.9241 0.0056 0.9286 0.0178 0.0625    30\n"}
+,{"stream_name":"stdout","time":12590.398871584,"data":" ft_convnext_t             W6 ECE heavy       233.0 0.9234 0.0068 0.9306 0.0173 0.0637    30\n"}
+,{"stream_name":"stdout","time":12590.398874275,"data":" ft_convnext_t                      RFE       504.0 0.9229 0.0051 0.9234 0.0194 0.0658    30\n"}
+,{"stream_name":"stdout","time":12590.398880331,"data":" ft_convnext_t              W3 ECE only       236.0 0.9223 0.0059 0.9283 0.0171 0.0647    30\n"}
+,{"stream_name":"stdout","time":12590.398883155,"data":" ft_convnext_t              AllFeatures       768.0 0.9216 0.0055 0.9231 0.0203 0.0655    30\n"}
+,{"stream_name":"stdout","time":12590.398886172,"data":" ft_convnext_t                   Boruta       257.0 0.9197 0.0065 0.9233 0.0191 0.0679    30\n"}
+,{"stream_name":"stdout","time":12590.398888922,"data":" ft_convnext_t              NeuroBoruta        28.0 0.9111 0.0085 0.9067 0.0181 0.0760    30\n"}
+,{"stream_name":"stdout","time":12590.77624176,"data":"   feature_set                  weights          vs  f1 diff  f1 adj p  ece diff  ece adj p  brier diff  brier adj p\n"}
+,{"stream_name":"stdout","time":12590.776344343,"data":"EfficientNetB0 W1 (0.6,0.2,0.2) current NeuroBoruta   0.0017    1.0000   -0.0008     1.0000     -0.0010       0.4338\n"}
+,{"stream_name":"stdout","time":12590.776350975,"data":"EfficientNetB0 W1 (0.6,0.2,0.2) current AllFeatures  -0.0002    1.0000   -0.0014     1.0000      0.0000       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776355461,"data":"EfficientNetB0            W2 Brier only NeuroBoruta  -0.0000    1.0000   -0.0016     1.0000     -0.0001       1.0000\n"}
+,{"stream_name":"stdout","time":12590.77636021,"data":"EfficientNetB0            W2 Brier only AllFeatures  -0.0019    0.4106   -0.0023     1.0000      0.0009       0.2300\n"}
+,{"stream_name":"stdout","time":12590.776364851,"data":"EfficientNetB0              W3 ECE only NeuroBoruta   0.0002    1.0000    0.0008     1.0000     -0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776369884,"data":"EfficientNetB0              W3 ECE only AllFeatures  -0.0016    1.0000    0.0001     1.0000      0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776374384,"data":"EfficientNetB0               W4 F1 only NeuroBoruta   0.0022    1.0000   -0.0001     1.0000     -0.0012       0.2035\n"}
+,{"stream_name":"stdout","time":12590.776378954,"data":"EfficientNetB0               W4 F1 only AllFeatures   0.0003    1.0000   -0.0008     1.0000     -0.0002       1.0000\n"}
+,{"stream_name":"stdout","time":12590.7763834,"data":"EfficientNetB0                 W5 equal NeuroBoruta   0.0014    1.0000   -0.0001     1.0000     -0.0008       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776387792,"data":"EfficientNetB0                 W5 equal AllFeatures  -0.0005    1.0000   -0.0008     1.0000      0.0002       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776392078,"data":"EfficientNetB0             W6 ECE heavy NeuroBoruta   0.0039    0.0996   -0.0012     1.0000     -0.0017       0.0358\n"}
+,{"stream_name":"stdout","time":12590.776396304,"data":"EfficientNetB0             W6 ECE heavy AllFeatures   0.0021    1.0000   -0.0019     1.0000     -0.0007       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776400639,"data":"EfficientNetB0              W7 F1 heavy NeuroBoruta   0.0035    0.3470   -0.0018     1.0000     -0.0015       0.0112\n"}
+,{"stream_name":"stdout","time":12590.77640573,"data":"EfficientNetB0              W7 F1 heavy AllFeatures   0.0016    1.0000   -0.0025     1.0000     -0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776410199,"data":"    convnext_b W1 (0.6,0.2,0.2) current NeuroBoruta   0.0214    0.0000    0.0002     1.0000     -0.0184       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776414221,"data":"    convnext_b W1 (0.6,0.2,0.2) current AllFeatures   0.0056    0.0044   -0.0007     1.0000     -0.0020       0.0010\n"}
+,{"stream_name":"stdout","time":12590.776421351,"data":"    convnext_b            W2 Brier only NeuroBoruta   0.0207    0.0000    0.0003     1.0000     -0.0174       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776425818,"data":"    convnext_b            W2 Brier only AllFeatures   0.0050    0.0029   -0.0005     1.0000     -0.0010       0.0754\n"}
+,{"stream_name":"stdout","time":12590.776449672,"data":"    convnext_b              W3 ECE only NeuroBoruta   0.0204    0.0000    0.0008     1.0000     -0.0168       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776454288,"data":"    convnext_b              W3 ECE only AllFeatures   0.0046    0.0059   -0.0000     1.0000     -0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776458175,"data":"    convnext_b               W4 F1 only NeuroBoruta   0.0226    0.0000    0.0024     1.0000     -0.0167       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776462432,"data":"    convnext_b               W4 F1 only AllFeatures   0.0069    0.0014    0.0015     1.0000     -0.0003       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776466581,"data":"    convnext_b                 W5 equal NeuroBoruta   0.0229    0.0000    0.0008     1.0000     -0.0188       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776470644,"data":"    convnext_b                 W5 equal AllFeatures   0.0071    0.0009   -0.0001     1.0000     -0.0024       0.0001\n"}
+,{"stream_name":"stdout","time":12590.776474674,"data":"    convnext_b             W6 ECE heavy NeuroBoruta   0.0198    0.0000    0.0002     1.0000     -0.0174       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776478584,"data":"    convnext_b             W6 ECE heavy AllFeatures   0.0040    0.0387   -0.0007     1.0000     -0.0010       0.0158\n"}
+,{"stream_name":"stdout","time":12590.776482492,"data":"    convnext_b              W7 F1 heavy NeuroBoruta   0.0238    0.0000    0.0032     0.4338     -0.0187       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776486491,"data":"    convnext_b              W7 F1 heavy AllFeatures   0.0081    0.0000    0.0023     1.0000     -0.0023       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776490432,"data":" ft_convnext_t W1 (0.6,0.2,0.2) current NeuroBoruta   0.0130    0.0000   -0.0004     1.0000     -0.0135       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776494315,"data":" ft_convnext_t W1 (0.6,0.2,0.2) current AllFeatures   0.0024    0.1582   -0.0025     0.9333     -0.0030       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776498352,"data":" ft_convnext_t            W2 Brier only NeuroBoruta   0.0133    0.0000   -0.0000     1.0000     -0.0117       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776502356,"data":" ft_convnext_t            W2 Brier only AllFeatures   0.0027    0.5971   -0.0021     0.1582     -0.0012       0.2753\n"}
+,{"stream_name":"stdout","time":12590.776506581,"data":" ft_convnext_t              W3 ECE only NeuroBoruta   0.0112    0.0000   -0.0011     1.0000     -0.0114       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776510675,"data":" ft_convnext_t              W3 ECE only AllFeatures   0.0007    1.0000   -0.0032     0.0358     -0.0008       0.4338\n"}
+,{"stream_name":"stdout","time":12590.776516358,"data":" ft_convnext_t               W4 F1 only NeuroBoruta   0.0140    0.0000   -0.0026     0.9785     -0.0130       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776521473,"data":" ft_convnext_t               W4 F1 only AllFeatures   0.0034    0.0564   -0.0048     0.0085     -0.0025       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776526109,"data":" ft_convnext_t                 W5 equal NeuroBoruta   0.0142    0.0000   -0.0000     1.0000     -0.0128       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776530104,"data":" ft_convnext_t                 W5 equal AllFeatures   0.0036    0.0133   -0.0021     0.9333     -0.0023       0.0001\n"}
+,{"stream_name":"stdout","time":12590.776534247,"data":" ft_convnext_t             W6 ECE heavy NeuroBoruta   0.0123    0.0000   -0.0008     1.0000     -0.0123       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776538643,"data":" ft_convnext_t             W6 ECE heavy AllFeatures   0.0018    1.0000   -0.0030     0.0754     -0.0018       0.0011\n"}
+,{"stream_name":"stdout","time":12590.776548781,"data":" ft_convnext_t              W7 F1 heavy NeuroBoruta   0.0133    0.0000   -0.0010     1.0000     -0.0132       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776553386,"data":" ft_convnext_t              W7 F1 heavy AllFeatures   0.0027    0.3225   -0.0031     0.0283     -0.0026       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776557739,"data":"      dinov2_b W1 (0.6,0.2,0.2) current NeuroBoruta   0.0421    0.0000   -0.0037     1.0000     -0.0433       0.0000\n"}
+,{"stream_name":"stdout","time":12590.77656179,"data":"      dinov2_b W1 (0.6,0.2,0.2) current AllFeatures   0.0024    0.2444    0.0000     1.0000     -0.0003       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776566663,"data":"      dinov2_b            W2 Brier only NeuroBoruta   0.0423    0.0000   -0.0044     1.0000     -0.0425       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776570888,"data":"      dinov2_b            W2 Brier only AllFeatures   0.0025    0.8076   -0.0007     1.0000      0.0004       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776575196,"data":"      dinov2_b              W3 ECE only NeuroBoruta   0.0412    0.0000   -0.0015     1.0000     -0.0422       0.0000\n"}
+,{"stream_name":"stdout","time":12590.77657967,"data":"      dinov2_b              W3 ECE only AllFeatures   0.0014    1.0000    0.0022     1.0000      0.0008       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776583835,"data":"      dinov2_b               W4 F1 only NeuroBoruta   0.0360    0.0000   -0.0041     0.4581     -0.0393       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776588652,"data":"      dinov2_b               W4 F1 only AllFeatures  -0.0037    0.0809   -0.0004     1.0000      0.0037       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776593099,"data":"      dinov2_b                 W5 equal NeuroBoruta   0.0397    0.0000   -0.0045     0.6616     -0.0425       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776598324,"data":"      dinov2_b                 W5 equal AllFeatures  -0.0000    1.0000   -0.0008     1.0000      0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776602833,"data":"      dinov2_b             W6 ECE heavy NeuroBoruta   0.0424    0.0000   -0.0038     1.0000     -0.0427       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776607453,"data":"      dinov2_b             W6 ECE heavy AllFeatures   0.0027    0.1390   -0.0001     1.0000      0.0002       1.0000\n"}
+,{"stream_name":"stdout","time":12590.776612389,"data":"      dinov2_b              W7 F1 heavy NeuroBoruta   0.0412    0.0000   -0.0058     0.1484     -0.0430       0.0000\n"}
+,{"stream_name":"stdout","time":12590.776616768,"data":"      dinov2_b              W7 F1 heavy AllFeatures   0.0015    1.0000   -0.0021     1.0000     -0.0000       1.0000\n"}
+,{"stream_name":"stdout","time":12590.77662101,"data":"settings where UC-Boruta wins on all 3 sets: 7 of 7\n"}
+,{"stream_name":"stdout","time":12590.776624952,"data":"DECISION: holds\n"}
+,{"stream_name":"stdout","time":12590.776629044,"data":"all done in 3.49 h\n"}
+,{"stream_name":"stderr","time":12596.753018852,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":12596.753058201,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":12596.96375047,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":12596.963779513,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":12597.933671135,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":12598.025458624,"data":"[NbConvertApp] Writing 41588 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":12601.566291079,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":12602.435532611,"data":"[NbConvertApp] Writing 428356 bytes to __results__.html\n"}
+]

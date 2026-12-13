@@ -1,0 +1,21 @@
+bin,n,conf,acc,panel,version
+5,739,0.5509209025710419,0.523680649526387,(a) Our 5-model average,no scaling
+6,858,0.6515194242424244,0.6445221445221445,(a) Our 5-model average,no scaling
+7,1239,0.7547062663438256,0.7142857142857143,(a) Our 5-model average,no scaling
+8,2696,0.8582103334569732,0.8427299703264095,(a) Our 5-model average,no scaling
+9,31218,0.9803894843039271,0.967038247165097,(a) Our 5-model average,no scaling
+5,905,0.551169164640884,0.5447513812154696,(a) Our 5-model average,temperature scaled
+6,1075,0.6525572390697674,0.6669767441860465,(a) Our 5-model average,temperature scaled
+7,1679,0.7554385932102442,0.7558070279928529,(a) Our 5-model average,temperature scaled
+8,4044,0.8587909624134519,0.8882294757665677,(a) Our 5-model average,temperature scaled
+9,29047,0.9719892211932386,0.971563328398802,(a) Our 5-model average,temperature scaled
+5,2787,0.5516368977395049,0.5432364549695012,(b) Paper's setup: EffNetB0 + NeuroBoruta,no scaling
+6,2984,0.6516917382707774,0.6256702412868632,(b) Paper's setup: EffNetB0 + NeuroBoruta,no scaling
+7,3649,0.7531834908194026,0.7306111263359825,(b) Paper's setup: EffNetB0 + NeuroBoruta,no scaling
+8,5379,0.8539843879903329,0.800334634690463,(b) Paper's setup: EffNetB0 + NeuroBoruta,no scaling
+9,21951,0.9745424085007517,0.9375427087604209,(b) Paper's setup: EffNetB0 + NeuroBoruta,no scaling
+5,3681,0.5509723276283619,0.5506655800054333,(b) Paper's setup: EffNetB0 + NeuroBoruta,temperature scaled
+6,3920,0.6518906783163265,0.672704081632653,(b) Paper's setup: EffNetB0 + NeuroBoruta,temperature scaled
+7,4943,0.7524950766740846,0.7655270078899454,(b) Paper's setup: EffNetB0 + NeuroBoruta,temperature scaled
+8,6850,0.8533293639416059,0.8535766423357665,(b) Paper's setup: EffNetB0 + NeuroBoruta,temperature scaled
+9,17356,0.9654707847430284,0.9585734040101406,(b) Paper's setup: EffNetB0 + NeuroBoruta,temperature scaled

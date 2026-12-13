@@ -1,0 +1,72 @@
+[{"stream_name":"stderr","time":8.077026785,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.07707426,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.077081499,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.077086352,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.82991396,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.829947204,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.829953135,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.829958157,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":14.111913665,"data":"{'ft_convnext_s': '/kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz', 'ft_convnext_t512': '/kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz', 'ft_convnext_t': '/kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz', 'dinov2_b': '/kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz', 'convnext_b': '/kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz'}\n"}
+,{"stream_name":"stderr","time":15.168404979,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":15.168436126,"data":"\n"}
+,{"stream_name":"stderr","time":15.168442052,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":11894.511686485,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 198.0min\n"}
+,{"stream_name":"stderr","time":11894.511885204,"data":"\n"}
+,{"stream_name":"stderr","time":11894.511894594,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 198.0min\n"}
+,{"stream_name":"stderr","time":23545.962752281,"data":"[Parallel(n_jobs=4)]: Done  25 out of  25 | elapsed: 392.2min finished\n"}
+,{"stream_name":"stderr","time":23545.962837521,"data":"\n"}
+,{"stream_name":"stderr","time":23545.962846008,"data":"[Parallel(n_jobs=4)]: Done  25 out of  25 | elapsed: 392.2min finished\n"}
+,{"stream_name":"stdout","time":23546.862599102,"data":"selection: 25/25 done in 392.2 min\n"}
+,{"stream_name":"stdout","time":23546.862633411,"data":"set  convnext_b  dinov2_b  ft_convnext_s  ft_convnext_t  ft_convnext_t512\n"}
+,{"stream_name":"stdout","time":23546.862640703,"data":"run                                                                      \n"}
+,{"stream_name":"stdout","time":23546.862647044,"data":"0           336       252            343            241               123\n"}
+,{"stream_name":"stdout","time":23546.862653205,"data":"1           312       233            313            212                98\n"}
+,{"stream_name":"stdout","time":23546.862658738,"data":"2           341       226            299            203               107\n"}
+,{"stream_name":"stdout","time":23546.862664425,"data":"3           329       244            311            222               106\n"}
+,{"stream_name":"stdout","time":23546.862670139,"data":"4           359       256            355            242               159\n"}
+,{"stream_name":"stderr","time":23546.870464186,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":23546.870515463,"data":"\n"}
+,{"stream_name":"stderr","time":23546.870545519,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":23731.070993121,"data":"[Parallel(n_jobs=4)]: Done   2 out of   5 | elapsed:  3.1min remaining:  4.6min\n"}
+,{"stream_name":"stderr","time":23731.071066,"data":"\n"}
+,{"stream_name":"stderr","time":23731.071074982,"data":"[Parallel(n_jobs=4)]: Done   2 out of   5 | elapsed:  3.1min remaining:  4.6min\n"}
+,{"stream_name":"stdout","time":23854.187527564,"data":"                              f1  f1_fractured   auroc     ece   brier  n_features\n"}
+,{"stream_name":"stdout","time":23854.18756572,"data":"method                                                                            \n"}
+,{"stream_name":"stdout","time":23854.18757345,"data":"avg:all5 uc (not nested)  0.9323        0.8026  0.9469  0.0134  0.0521      1226.0\n"}
+,{"stream_name":"stdout","time":23854.187579594,"data":"avg:all5 nested uc        0.9300        0.7929  0.9421  0.0144  0.0553      1244.4\n"}
+,{"stream_name":"stdout","time":23854.18758567,"data":"avg:all5 all features     0.9288        0.7898  0.9404  0.0136  0.0550      4096.0\n"}
+,{"stream_name":"stdout","time":23854.187590476,"data":"nested:ft_convnext_s      0.9252        0.7792  0.9130  0.0252  0.0678       324.2\n"}
+,{"stream_name":"stdout","time":23854.187594393,"data":"ft_convnext_t512          0.9245        0.7766  0.9245  0.0187  0.0665       768.0\n"}
+,{"stream_name":"stdout","time":23854.187598181,"data":"uc:ft_convnext_t          0.9233        0.7711  0.9249  0.0184  0.0637       213.0\n"}
+,{"stream_name":"stdout","time":23854.187601966,"data":"nested:ft_convnext_t512   0.9233        0.7737  0.9283  0.0170  0.0684       118.6\n"}
+,{"stream_name":"stdout","time":23854.187605843,"data":"ft_convnext_s             0.9227        0.7672  0.9118  0.0217  0.0687       768.0\n"}
+,{"stream_name":"stdout","time":23854.187609665,"data":"uc:ft_convnext_s          0.9223        0.7722  0.9177  0.0216  0.0668       346.0\n"}
+,{"stream_name":"stdout","time":23854.187613423,"data":"uc:ft_convnext_t512       0.9217        0.7660  0.9331  0.0182  0.0659        86.0\n"}
+,{"stream_name":"stdout","time":23854.187617205,"data":"nested:ft_convnext_t      0.9212        0.7636  0.9166  0.0197  0.0688       224.0\n"}
+,{"stream_name":"stdout","time":23854.187621069,"data":"ft_convnext_t             0.9183        0.7555  0.9209  0.0229  0.0664       768.0\n"}
+,{"stream_name":"stdout","time":23854.187624841,"data":"uc:convnext_b             0.8988        0.7024  0.9034  0.0229  0.0808       324.0\n"}
+,{"stream_name":"stdout","time":23854.187628624,"data":"nested:convnext_b         0.8985        0.6918  0.8939  0.0211  0.0844       335.4\n"}
+,{"stream_name":"stdout","time":23854.187632449,"data":"uc:dinov2_b               0.8946        0.6978  0.9035  0.0178  0.0838       257.0\n"}
+,{"stream_name":"stdout","time":23854.1876363,"data":"dinov2_b                  0.8928        0.6892  0.8992  0.0199  0.0832       768.0\n"}
+,{"stream_name":"stdout","time":23854.187640063,"data":"convnext_b                0.8913        0.6604  0.8958  0.0232  0.0824      1024.0\n"}
+,{"stream_name":"stdout","time":23854.187643858,"data":"nested:dinov2_b           0.8876        0.6697  0.8940  0.0192  0.0876       242.2\n"}
+,{"stream_name":"stdout","time":23854.187647943,"data":"method  avg:all5 all features  avg:all5 nested uc  avg:all5 uc (not nested)\n"}
+,{"stream_name":"stdout","time":23854.187651831,"data":"run                                                                        \n"}
+,{"stream_name":"stdout","time":23854.187655638,"data":"0                      0.9281              0.9284                    0.9293\n"}
+,{"stream_name":"stdout","time":23854.187659454,"data":"1                      0.9353              0.9371                    0.9379\n"}
+,{"stream_name":"stdout","time":23854.187672097,"data":"2                      0.9314              0.9303                    0.9388\n"}
+,{"stream_name":"stdout","time":23854.18767647,"data":"3                      0.9289              0.9310                    0.9358\n"}
+,{"stream_name":"stdout","time":23854.187679675,"data":"4                      0.9205              0.9230                    0.9196\n"}
+,{"stream_name":"stdout","time":23854.187682905,"data":"all done in 6.62 h\n"}
+,{"stream_name":"stderr","time":23854.188960181,"data":"[Parallel(n_jobs=4)]: Done   5 out of   5 | elapsed:  5.1min finished\n"}
+,{"stream_name":"stderr","time":23854.188975473,"data":"\n"}
+,{"stream_name":"stderr","time":23854.18898051,"data":"[Parallel(n_jobs=4)]: Done   5 out of   5 | elapsed:  5.1min finished\n"}
+,{"stream_name":"stderr","time":23859.851377058,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":23859.85141209,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":23860.034079943,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":23860.034138989,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":23860.926187525,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":23861.026557592,"data":"[NbConvertApp] Writing 21729 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":23864.327102681,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":23865.095934641,"data":"[NbConvertApp] Writing 378081 bytes to __results__.html\n"}
+]

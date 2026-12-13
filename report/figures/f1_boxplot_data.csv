@@ -1,0 +1,211 @@
+model,run,f1
+Paper's setup: EffNetB0 + NeuroBoruta,0,83.737
+Paper's setup: EffNetB0 + NeuroBoruta,1,84.216
+Paper's setup: EffNetB0 + NeuroBoruta,2,84.47
+Paper's setup: EffNetB0 + NeuroBoruta,3,85.626
+Paper's setup: EffNetB0 + NeuroBoruta,4,84.026
+Paper's setup: EffNetB0 + NeuroBoruta,5,84.476
+Paper's setup: EffNetB0 + NeuroBoruta,6,84.75
+Paper's setup: EffNetB0 + NeuroBoruta,7,84.575
+Paper's setup: EffNetB0 + NeuroBoruta,8,88.189
+Paper's setup: EffNetB0 + NeuroBoruta,9,81.864
+Paper's setup: EffNetB0 + NeuroBoruta,10,86.314
+Paper's setup: EffNetB0 + NeuroBoruta,11,84.825
+Paper's setup: EffNetB0 + NeuroBoruta,12,82.36
+Paper's setup: EffNetB0 + NeuroBoruta,13,84.645
+Paper's setup: EffNetB0 + NeuroBoruta,14,82.396
+Paper's setup: EffNetB0 + NeuroBoruta,15,84.269
+Paper's setup: EffNetB0 + NeuroBoruta,16,85.806
+Paper's setup: EffNetB0 + NeuroBoruta,17,84.872
+Paper's setup: EffNetB0 + NeuroBoruta,18,85.778
+Paper's setup: EffNetB0 + NeuroBoruta,19,84.337
+Paper's setup: EffNetB0 + NeuroBoruta,20,83.939
+Paper's setup: EffNetB0 + NeuroBoruta,21,84.118
+Paper's setup: EffNetB0 + NeuroBoruta,22,85.05
+Paper's setup: EffNetB0 + NeuroBoruta,23,85.438
+Paper's setup: EffNetB0 + NeuroBoruta,24,85.513
+Paper's setup: EffNetB0 + NeuroBoruta,25,86.681
+Paper's setup: EffNetB0 + NeuroBoruta,26,86.348
+Paper's setup: EffNetB0 + NeuroBoruta,27,84.856
+Paper's setup: EffNetB0 + NeuroBoruta,28,85.074
+Paper's setup: EffNetB0 + NeuroBoruta,29,83.408
+DINOv2 frozen,0,88.408
+DINOv2 frozen,1,89.836
+DINOv2 frozen,2,89.69
+DINOv2 frozen,3,89.212
+DINOv2 frozen,4,88.42
+DINOv2 frozen,5,88.613
+DINOv2 frozen,6,90.18
+DINOv2 frozen,7,89.211
+DINOv2 frozen,8,89.308
+DINOv2 frozen,9,88.722
+DINOv2 frozen,10,87.311
+DINOv2 frozen,11,88.771
+DINOv2 frozen,12,88.276
+DINOv2 frozen,13,88.836
+DINOv2 frozen,14,89.84
+DINOv2 frozen,15,88.821
+DINOv2 frozen,16,89.709
+DINOv2 frozen,17,89.36
+DINOv2 frozen,18,88.987
+DINOv2 frozen,19,90.561
+DINOv2 frozen,20,88.655
+DINOv2 frozen,21,90.423
+DINOv2 frozen,22,90.034
+DINOv2 frozen,23,88.396
+DINOv2 frozen,24,88.886
+DINOv2 frozen,25,89.041
+DINOv2 frozen,26,87.895
+DINOv2 frozen,27,89.492
+DINOv2 frozen,28,88.871
+DINOv2 frozen,29,89.69
+ConvNeXt-B frozen,0,89.597
+ConvNeXt-B frozen,1,89.051
+ConvNeXt-B frozen,2,91.214
+ConvNeXt-B frozen,3,89.484
+ConvNeXt-B frozen,4,87.992
+ConvNeXt-B frozen,5,89.407
+ConvNeXt-B frozen,6,89.84
+ConvNeXt-B frozen,7,90.258
+ConvNeXt-B frozen,8,90.496
+ConvNeXt-B frozen,9,89.92
+ConvNeXt-B frozen,10,87.542
+ConvNeXt-B frozen,11,89.84
+ConvNeXt-B frozen,12,88.802
+ConvNeXt-B frozen,13,88.321
+ConvNeXt-B frozen,14,89.159
+ConvNeXt-B frozen,15,87.89
+ConvNeXt-B frozen,16,89.339
+ConvNeXt-B frozen,17,89.236
+ConvNeXt-B frozen,18,89.174
+ConvNeXt-B frozen,19,91.288
+ConvNeXt-B frozen,20,89.982
+ConvNeXt-B frozen,21,89.369
+ConvNeXt-B frozen,22,89.369
+ConvNeXt-B frozen,23,89.308
+ConvNeXt-B frozen,24,88.557
+ConvNeXt-B frozen,25,89.404
+ConvNeXt-B frozen,26,89.131
+ConvNeXt-B frozen,27,89.729
+ConvNeXt-B frozen,28,89.213
+ConvNeXt-B frozen,29,90.42
+Tiny 384 fine-tuned,0,91.786
+Tiny 384 fine-tuned,1,91.62
+Tiny 384 fine-tuned,2,92.284
+Tiny 384 fine-tuned,3,91.97
+Tiny 384 fine-tuned,4,90.963
+Tiny 384 fine-tuned,5,91.219
+Tiny 384 fine-tuned,6,92.224
+Tiny 384 fine-tuned,7,92.45
+Tiny 384 fine-tuned,8,91.421
+Tiny 384 fine-tuned,9,91.818
+Tiny 384 fine-tuned,10,91.43
+Tiny 384 fine-tuned,11,91.718
+Tiny 384 fine-tuned,12,92.238
+Tiny 384 fine-tuned,13,91.327
+Tiny 384 fine-tuned,14,92.053
+Tiny 384 fine-tuned,15,91.744
+Tiny 384 fine-tuned,16,92.043
+Tiny 384 fine-tuned,17,91.626
+Tiny 384 fine-tuned,18,90.927
+Tiny 384 fine-tuned,19,91.924
+Tiny 384 fine-tuned,20,92.9
+Tiny 384 fine-tuned,21,92.358
+Tiny 384 fine-tuned,22,91.553
+Tiny 384 fine-tuned,23,91.066
+Tiny 384 fine-tuned,24,90.985
+Tiny 384 fine-tuned,25,92.525
+Tiny 384 fine-tuned,26,92.781
+Tiny 384 fine-tuned,27,91.757
+Tiny 384 fine-tuned,28,92.027
+Tiny 384 fine-tuned,29,92.419
+Tiny 512 fine-tuned,0,92.192
+Tiny 512 fine-tuned,1,92.415
+Tiny 512 fine-tuned,2,93.078
+Tiny 512 fine-tuned,3,92.119
+Tiny 512 fine-tuned,4,90.817
+Tiny 512 fine-tuned,5,92.089
+Tiny 512 fine-tuned,6,92.404
+Tiny 512 fine-tuned,7,91.806
+Tiny 512 fine-tuned,8,92.618
+Tiny 512 fine-tuned,9,92.161
+Tiny 512 fine-tuned,10,90.364
+Tiny 512 fine-tuned,11,92.117
+Tiny 512 fine-tuned,12,92.149
+Tiny 512 fine-tuned,13,90.789
+Tiny 512 fine-tuned,14,90.922
+Tiny 512 fine-tuned,15,92.312
+Tiny 512 fine-tuned,16,91.701
+Tiny 512 fine-tuned,17,90.614
+Tiny 512 fine-tuned,18,92.029
+Tiny 512 fine-tuned,19,93.051
+Tiny 512 fine-tuned,20,91.717
+Tiny 512 fine-tuned,21,92.086
+Tiny 512 fine-tuned,22,92.584
+Tiny 512 fine-tuned,23,91.471
+Tiny 512 fine-tuned,24,91.389
+Tiny 512 fine-tuned,25,92.045
+Tiny 512 fine-tuned,26,92.9
+Tiny 512 fine-tuned,27,91.79
+Tiny 512 fine-tuned,28,91.545
+Tiny 512 fine-tuned,29,92.223
+Small 384 fine-tuned,0,91.685
+Small 384 fine-tuned,1,92.482
+Small 384 fine-tuned,2,91.909
+Small 384 fine-tuned,3,91.356
+Small 384 fine-tuned,4,90.996
+Small 384 fine-tuned,5,92.354
+Small 384 fine-tuned,6,92.358
+Small 384 fine-tuned,7,92.224
+Small 384 fine-tuned,8,92.767
+Small 384 fine-tuned,9,91.454
+Small 384 fine-tuned,10,91.265
+Small 384 fine-tuned,11,92.312
+Small 384 fine-tuned,12,92.98
+Small 384 fine-tuned,13,91.362
+Small 384 fine-tuned,14,91.62
+Small 384 fine-tuned,15,91.299
+Small 384 fine-tuned,16,92.053
+Small 384 fine-tuned,17,90.454
+Small 384 fine-tuned,18,92.687
+Small 384 fine-tuned,19,93.598
+Small 384 fine-tuned,20,92.865
+Small 384 fine-tuned,21,93.243
+Small 384 fine-tuned,22,92.749
+Small 384 fine-tuned,23,91.446
+Small 384 fine-tuned,24,92.06
+Small 384 fine-tuned,25,92.045
+Small 384 fine-tuned,26,92.875
+Small 384 fine-tuned,27,92.462
+Small 384 fine-tuned,28,92.752
+Small 384 fine-tuned,29,92.015
+5-model average,0,92.886
+5-model average,1,93.688
+5-model average,2,93.293
+5-model average,3,93.148
+5-model average,4,91.818
+5-model average,5,93.685
+5-model average,6,94.286
+5-model average,7,93.918
+5-model average,8,93.89
+5-model average,9,92.982
+5-model average,10,92.433
+5-model average,11,93.051
+5-model average,12,93.243
+5-model average,13,92.57
+5-model average,14,93.489
+5-model average,15,92.875
+5-model average,16,93.581
+5-model average,17,92.154
+5-model average,18,93.471
+5-model average,19,94.473
+5-model average,20,93.113
+5-model average,21,93.419
+5-model average,22,93.127
+5-model average,23,92.434
+5-model average,24,92.479
+5-model average,25,93.816
+5-model average,26,93.162
+5-model average,27,92.927
+5-model average,28,93.181
+5-model average,29,92.961

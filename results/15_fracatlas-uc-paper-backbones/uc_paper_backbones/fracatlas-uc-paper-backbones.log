@@ -1,0 +1,303 @@
+[{"stream_name":"stderr","time":9.408431712,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.4085424,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.408547476,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.408550353,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.175743703,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.175781522,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.175787234,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.175791688,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":16.375904717,"data":"v13: /kaggle/input/notebooks/tarikasubhashhedaoo/fracatlas-neuroboruta-replication/results | fixed shadows: /kaggle/input/notebooks/tarikasubhashhedaoo/fracatlas-nb-fixed-shadows/results\n"}
+,{"stream_name":"stderr","time":17.219117264,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":17.219166846,"data":"\n"}
+,{"stream_name":"stderr","time":17.219173756,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":1747.292830203,"data":"[Parallel(n_jobs=4)]: Done   2 out of   5 | elapsed: 28.8min remaining: 43.2min\n"}
+,{"stream_name":"stderr","time":1747.293315189,"data":"\n"}
+,{"stream_name":"stderr","time":1747.293332631,"data":"[Parallel(n_jobs=4)]: Done   2 out of   5 | elapsed: 28.8min remaining: 43.2min\n"}
+,{"stream_name":"stderr","time":2092.402471855,"data":"[Parallel(n_jobs=4)]: Done   5 out of   5 | elapsed: 34.6min finished\n"}
+,{"stream_name":"stderr","time":2092.4025123,"data":"\n"}
+,{"stream_name":"stderr","time":2092.402518641,"data":"[Parallel(n_jobs=4)]: Done   5 out of   5 | elapsed: 34.6min finished\n"}
+,{"stream_name":"stdout","time":2093.246241044,"data":"         backbone  NeuroBoruta  NeuroBoruta (shadows once)  Boruta  RFE  AllFeatures  UC-Boruta  UC-Boruta (accepted only)\n"}
+,{"stream_name":"stdout","time":2093.24628192,"data":"   EfficientNetB0          113                          86     248   20          256        171                         68\n"}
+,{"stream_name":"stdout","time":2093.246288585,"data":"      DenseNet121           91                          89     248   37          256        168                         69\n"}
+,{"stream_name":"stdout","time":2093.246294014,"data":"InceptionResNetV2          111                          89     241   32          256        165                         81\n"}
+,{"stream_name":"stdout","time":2093.246300109,"data":"              BiT          120                         100     250   65          256        181                         93\n"}
+,{"stream_name":"stdout","time":2093.24630549,"data":"              ViT          104                          98     252   32          256        160                         92\n"}
+,{"stream_name":"stdout","time":2093.246310981,"data":"part 1 done at 0.58 h\n"}
+,{"stream_name":"stderr","time":2093.249726831,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":2093.249767476,"data":"\n"}
+,{"stream_name":"stderr","time":2093.249773777,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":2725.616746207,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 10.5min\n"}
+,{"stream_name":"stderr","time":2725.616793958,"data":"\n"}
+,{"stream_name":"stderr","time":2725.616800272,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed: 10.5min\n"}
+,{"stream_name":"stderr","time":5443.829489239,"data":"[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 55.8min\n"}
+,{"stream_name":"stderr","time":5443.829553801,"data":"\n"}
+,{"stream_name":"stderr","time":5443.829764515,"data":"[Parallel(n_jobs=4)]: Done  64 tasks      | elapsed: 55.8min\n"}
+,{"stream_name":"stderr","time":9736.545300133,"data":"[Parallel(n_jobs=4)]: Done 150 out of 150 | elapsed: 127.4min finished\n"}
+,{"stream_name":"stderr","time":9736.545342209,"data":"\n"}
+,{"stream_name":"stderr","time":9736.545348791,"data":"[Parallel(n_jobs=4)]: Done 150 out of 150 | elapsed: 127.4min finished\n"}
+,{"stream_name":"stdout","time":9737.61911186,"data":"                                                  f1  f1_fractured   auroc     ece      oe   brier  n_features\n"}
+,{"stream_name":"stdout","time":9737.619165805,"data":"backbone          method                                                                                      \n"}
+,{"stream_name":"stdout","time":9737.619174194,"data":"BiT               AllFeatures                 0.8731        0.6129  0.8741  0.0205  0.0068  0.0973       256.0\n"}
+,{"stream_name":"stdout","time":9737.619179735,"data":"                  Boruta                      0.8721        0.6106  0.8735  0.0209  0.0065  0.0974       250.0\n"}
+,{"stream_name":"stdout","time":9737.619184924,"data":"                  NeuroBoruta                 0.8760        0.6242  0.8818  0.0198  0.0064  0.0963       120.0\n"}
+,{"stream_name":"stdout","time":9737.619190137,"data":"                  NeuroBoruta (shadows once)  0.8716        0.6083  0.8801  0.0196  0.0068  0.0976       100.0\n"}
+,{"stream_name":"stdout","time":9737.619195449,"data":"                  RFE                         0.8573        0.5642  0.8529  0.0237  0.0084  0.1083        65.0\n"}
+,{"stream_name":"stdout","time":9737.619200522,"data":"                  UC-Boruta                   0.8763        0.6232  0.8794  0.0192  0.0061  0.0960       181.0\n"}
+,{"stream_name":"stdout","time":9737.6192056,"data":"                  UC-Boruta (accepted only)   0.8708        0.6054  0.8698  0.0205  0.0061  0.0998        93.0\n"}
+,{"stream_name":"stdout","time":9737.61921066,"data":"DenseNet121       AllFeatures                 0.8687        0.6017  0.8670  0.0212  0.0068  0.1005       256.0\n"}
+,{"stream_name":"stdout","time":9737.619215787,"data":"                  Boruta                      0.8666        0.5978  0.8668  0.0198  0.0062  0.1004       248.0\n"}
+,{"stream_name":"stdout","time":9737.619221284,"data":"                  NeuroBoruta                 0.8667        0.5956  0.8706  0.0195  0.0070  0.1021        91.0\n"}
+,{"stream_name":"stdout","time":9737.619226401,"data":"                  NeuroBoruta (shadows once)  0.8659        0.5932  0.8701  0.0199  0.0068  0.1025        89.0\n"}
+,{"stream_name":"stdout","time":9737.619231229,"data":"                  RFE                         0.8428        0.5128  0.8382  0.0211  0.0107  0.1210        37.0\n"}
+,{"stream_name":"stdout","time":9737.619236347,"data":"                  UC-Boruta                   0.8692        0.5973  0.8710  0.0211  0.0071  0.0995       168.0\n"}
+,{"stream_name":"stdout","time":9737.619241511,"data":"                  UC-Boruta (accepted only)   0.8613        0.5799  0.8660  0.0186  0.0077  0.1060        69.0\n"}
+,{"stream_name":"stdout","time":9737.619246788,"data":"EfficientNetB0    AllFeatures                 0.8692        0.6071  0.8696  0.0212  0.0067  0.0999       256.0\n"}
+,{"stream_name":"stdout","time":9737.619269979,"data":"                  Boruta                      0.8680        0.6042  0.8694  0.0229  0.0071  0.1004       248.0\n"}
+,{"stream_name":"stdout","time":9737.619276445,"data":"                  NeuroBoruta                 0.8673        0.6044  0.8772  0.0205  0.0083  0.1009       113.0\n"}
+,{"stream_name":"stdout","time":9737.619280631,"data":"                  NeuroBoruta (shadows once)  0.8659        0.6003  0.8766  0.0204  0.0086  0.1019        86.0\n"}
+,{"stream_name":"stdout","time":9737.619284744,"data":"                  RFE                         0.8369        0.5010  0.8234  0.0245  0.0107  0.1326        20.0\n"}
+,{"stream_name":"stdout","time":9737.619288812,"data":"                  UC-Boruta                   0.8690        0.6074  0.8740  0.0197  0.0069  0.0999       171.0\n"}
+,{"stream_name":"stdout","time":9737.619293156,"data":"                  UC-Boruta (accepted only)   0.8621        0.5846  0.8633  0.0212  0.0073  0.1051        68.0\n"}
+,{"stream_name":"stdout","time":9737.619297064,"data":"InceptionResNetV2 AllFeatures                 0.8632        0.5775  0.8580  0.0183  0.0051  0.1039       256.0\n"}
+,{"stream_name":"stdout","time":9737.619301209,"data":"                  Boruta                      0.8646        0.5836  0.8575  0.0191  0.0058  0.1041       241.0\n"}
+,{"stream_name":"stdout","time":9737.619305566,"data":"                  NeuroBoruta                 0.8630        0.5841  0.8617  0.0174  0.0063  0.1053       111.0\n"}
+,{"stream_name":"stdout","time":9737.619309616,"data":"                  NeuroBoruta (shadows once)  0.8639        0.5889  0.8609  0.0203  0.0073  0.1067        89.0\n"}
+,{"stream_name":"stdout","time":9737.61931364,"data":"                  RFE                         0.8389        0.4883  0.8272  0.0234  0.0101  0.1256        32.0\n"}
+,{"stream_name":"stdout","time":9737.619317363,"data":"                  UC-Boruta                   0.8654        0.5839  0.8616  0.0180  0.0063  0.1037       165.0\n"}
+,{"stream_name":"stdout","time":9737.619321326,"data":"                  UC-Boruta (accepted only)   0.8582        0.5661  0.8560  0.0187  0.0079  0.1090        81.0\n"}
+,{"stream_name":"stdout","time":9737.619325258,"data":"ViT               AllFeatures                 0.8685        0.6012  0.8645  0.0210  0.0070  0.1007       256.0\n"}
+,{"stream_name":"stdout","time":9737.619329101,"data":"                  Boruta                      0.8686        0.6014  0.8647  0.0219  0.0073  0.1005       252.0\n"}
+,{"stream_name":"stdout","time":9737.619333199,"data":"                  NeuroBoruta                 0.8647        0.5870  0.8699  0.0230  0.0099  0.1022       104.0\n"}
+,{"stream_name":"stdout","time":9737.619337416,"data":"                  NeuroBoruta (shadows once)  0.8656        0.5925  0.8665  0.0213  0.0089  0.1031        98.0\n"}
+,{"stream_name":"stdout","time":9737.619342018,"data":"                  RFE                         0.8466        0.5278  0.8321  0.0195  0.0079  0.1180        32.0\n"}
+,{"stream_name":"stdout","time":9737.619346309,"data":"                  UC-Boruta                   0.8667        0.5966  0.8680  0.0213  0.0083  0.1014       160.0\n"}
+,{"stream_name":"stdout","time":9737.61935116,"data":"                  UC-Boruta (accepted only)   0.8639        0.5878  0.8686  0.0220  0.0093  0.1036        92.0\n"}
+,{"stream_name":"stderr","time":9741.633921399,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":9741.634619666,"data":"I0000 00:00:1795768218.833355      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":9741.63716405,"data":"         backbone                             comparison  f1 diff  runs  f1 adj p  ece diff  ece adj p  brier diff  brier adj p\n"}
+,{"stream_name":"stdout","time":9741.637202676,"data":"   EfficientNetB0  UC-Boruta v UC-Boruta (accepted only)   0.0070    30    0.0044   -0.0015     1.0000     -0.0051       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637208234,"data":"   EfficientNetB0                UC-Boruta v NeuroBoruta   0.0017    30    1.0000   -0.0008     1.0000     -0.0010       0.1859\n"}
+,{"stream_name":"stdout","time":9741.63721186,"data":"   EfficientNetB0 UC-Boruta v NeuroBoruta (shadows once)   0.0031    30    0.7761   -0.0007     1.0000     -0.0020       0.0074\n"}
+,{"stream_name":"stdout","time":9741.637215712,"data":"   EfficientNetB0                     UC-Boruta v Boruta   0.0010    30    1.0000   -0.0031     0.1664     -0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":9741.637219381,"data":"   EfficientNetB0                        UC-Boruta v RFE   0.0321    30    0.0000   -0.0048     0.0986     -0.0327       0.0000\n"}
+,{"stream_name":"stdout","time":9741.63722317,"data":"   EfficientNetB0                UC-Boruta v AllFeatures  -0.0002    30    1.0000   -0.0014     1.0000      0.0000       1.0000\n"}
+,{"stream_name":"stdout","time":9741.637226906,"data":"      DenseNet121  UC-Boruta v UC-Boruta (accepted only)   0.0079    30    0.0006    0.0025     0.8417     -0.0065       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637230814,"data":"      DenseNet121                UC-Boruta v NeuroBoruta   0.0025    30    0.4820    0.0016     1.0000     -0.0026       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637235097,"data":"      DenseNet121 UC-Boruta v NeuroBoruta (shadows once)   0.0032    30    0.1574    0.0012     1.0000     -0.0030       0.0001\n"}
+,{"stream_name":"stdout","time":9741.637238976,"data":"      DenseNet121                     UC-Boruta v Boruta   0.0026    30    0.2186    0.0013     1.0000     -0.0009       0.2836\n"}
+,{"stream_name":"stdout","time":9741.637243135,"data":"      DenseNet121                        UC-Boruta v RFE   0.0264    30    0.0000   -0.0000     1.0000     -0.0216       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637247199,"data":"      DenseNet121                UC-Boruta v AllFeatures   0.0005    30    1.0000   -0.0001     1.0000     -0.0010       0.2186\n"}
+,{"stream_name":"stdout","time":9741.637251475,"data":"InceptionResNetV2  UC-Boruta v UC-Boruta (accepted only)   0.0072    30    0.0005   -0.0007     1.0000     -0.0054       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637255673,"data":"InceptionResNetV2                UC-Boruta v NeuroBoruta   0.0024    30    0.8760    0.0006     1.0000     -0.0016       0.0025\n"}
+,{"stream_name":"stdout","time":9741.637259826,"data":"InceptionResNetV2 UC-Boruta v NeuroBoruta (shadows once)   0.0014    30    1.0000   -0.0023     0.6024     -0.0030       0.0002\n"}
+,{"stream_name":"stdout","time":9741.637265408,"data":"InceptionResNetV2                     UC-Boruta v Boruta   0.0008    30    1.0000   -0.0011     1.0000     -0.0005       1.0000\n"}
+,{"stream_name":"stdout","time":9741.637269706,"data":"InceptionResNetV2                        UC-Boruta v RFE   0.0264    30    0.0000   -0.0054     0.0131     -0.0220       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637273846,"data":"InceptionResNetV2                UC-Boruta v AllFeatures   0.0022    30    0.9113   -0.0003     1.0000     -0.0003       1.0000\n"}
+,{"stream_name":"stdout","time":9741.63727795,"data":"              BiT  UC-Boruta v UC-Boruta (accepted only)   0.0056    30    0.0142   -0.0013     1.0000     -0.0038       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637282052,"data":"              BiT                UC-Boruta v NeuroBoruta   0.0003    30    1.0000   -0.0006     1.0000     -0.0003       1.0000\n"}
+,{"stream_name":"stdout","time":9741.63728652,"data":"              BiT UC-Boruta v NeuroBoruta (shadows once)   0.0048    30    0.0131   -0.0004     1.0000     -0.0016       0.0179\n"}
+,{"stream_name":"stdout","time":9741.637294718,"data":"              BiT                     UC-Boruta v Boruta   0.0042    30    0.0209   -0.0017     1.0000     -0.0014       0.0002\n"}
+,{"stream_name":"stdout","time":9741.637298661,"data":"              BiT                        UC-Boruta v RFE   0.0191    30    0.0000   -0.0045     0.0522     -0.0123       0.0000\n"}
+,{"stream_name":"stdout","time":9741.63730309,"data":"              BiT                UC-Boruta v AllFeatures   0.0032    30    0.1112   -0.0013     1.0000     -0.0013       0.0001\n"}
+,{"stream_name":"stdout","time":9741.637307007,"data":"              ViT  UC-Boruta v UC-Boruta (accepted only)   0.0028    30    0.3461   -0.0007     1.0000     -0.0023       0.0030\n"}
+,{"stream_name":"stdout","time":9741.637309906,"data":"              ViT                UC-Boruta v NeuroBoruta   0.0020    30    0.6851   -0.0017     0.9477     -0.0008       0.5276\n"}
+,{"stream_name":"stdout","time":9741.637312722,"data":"              ViT UC-Boruta v NeuroBoruta (shadows once)   0.0011    30    1.0000    0.0000     1.0000     -0.0018       0.0080\n"}
+,{"stream_name":"stdout","time":9741.637315291,"data":"              ViT                     UC-Boruta v Boruta  -0.0019    30    1.0000   -0.0006     1.0000      0.0009       0.3295\n"}
+,{"stream_name":"stdout","time":9741.637318362,"data":"              ViT                        UC-Boruta v RFE   0.0201    30    0.0000    0.0017     1.0000     -0.0166       0.0000\n"}
+,{"stream_name":"stdout","time":9741.637320986,"data":"              ViT                UC-Boruta v AllFeatures  -0.0018    30    1.0000    0.0003     1.0000      0.0006       1.0000\n"}
+,{"stream_name":"stdout","time":9741.637323669,"data":"part 2 done at 2.70 h\n"}
+,{"stream_name":"stderr","time":9741.83930216,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":9741.839337161,"data":"I0000 00:00:1795768218.833355      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":9741.839342195,"data":"\n"}
+,{"stream_name":"stderr","time":9741.839345624,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":9741.839349127,"data":"I0000 00:00:1795768218.833355      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":9758.679648981,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":9758.679687675,"data":"I0000 00:00:1795768237.554289      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":9758.882759582,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":9758.882788534,"data":"I0000 00:00:1795768237.554289      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":9758.882794972,"data":"\n"}
+,{"stream_name":"stderr","time":9758.882798506,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":9758.882802289,"data":"I0000 00:00:1795768237.554289      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":9762.333322406,"data":"E0000 00:00:1795768241.271800      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":9762.537077587,"data":"E0000 00:00:1795768241.271800      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":9762.537107625,"data":"\n"}
+,{"stream_name":"stderr","time":9762.537112787,"data":"E0000 00:00:1795768241.271800      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":10111.089043607,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":10111.089095637,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10111.089102916,"data":"\n"}
+,{"stream_name":"stderr","time":10111.089108675,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":10111.089113976,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10115.793274638,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":10115.793319237,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10115.793326612,"data":"\n"}
+,{"stream_name":"stderr","time":10115.793330776,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":10115.793335918,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10119.613001185,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":10119.613048967,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10119.613055627,"data":"\n"}
+,{"stream_name":"stderr","time":10119.613060443,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":10119.613065807,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10127.440524458,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":10127.440572569,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":10127.440579336,"data":"\n"}
+,{"stream_name":"stderr","time":10127.440584317,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":10127.440589911,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stdout","time":11527.945031599,"data":"[EfficientNetB0] tuned MLP [752, 528, 944] in 29.4 min\n"}
+,{"stream_name":"stdout","time":12320.858838208,"data":"[EfficientNetB0] paper classifier: 30 runs done (3.42 h)\n"}
+,{"stream_name":"stderr","time":13014.15586014,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":13014.15606494,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13014.156074859,"data":"\n"}
+,{"stream_name":"stderr","time":13014.156079748,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":13014.156087035,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13022.817774234,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":13022.817816088,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13022.817822682,"data":"\n"}
+,{"stream_name":"stderr","time":13022.81782785,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":13022.817834076,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13087.089049945,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":13087.089085618,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13087.089103849,"data":"\n"}
+,{"stream_name":"stderr","time":13087.089107817,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":13087.089111405,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13118.74442521,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":13118.744469224,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":13118.744476132,"data":"\n"}
+,{"stream_name":"stderr","time":13118.74448127,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":13118.74448553,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stdout","time":14954.426947331,"data":"[DenseNet121] tuned MLP [912, 688, 656] in 43.9 min\n"}
+,{"stream_name":"stdout","time":15950.845437677,"data":"[DenseNet121] paper classifier: 30 runs done (4.43 h)\n"}
+,{"stream_name":"stderr","time":16994.906048947,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":16994.906101089,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":16994.906109502,"data":"\n"}
+,{"stream_name":"stderr","time":16994.90611639,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":16994.906123523,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":17007.421240734,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":17007.42128863,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":17007.421294714,"data":"\n"}
+,{"stream_name":"stderr","time":17007.421298234,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":17007.421301991,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":17032.699911116,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":17032.699951722,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":17032.699958755,"data":"\n"}
+,{"stream_name":"stderr","time":17032.699963527,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":17032.69996935,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":17222.871601455,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":17222.871648981,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":17222.871657199,"data":"\n"}
+,{"stream_name":"stderr","time":17222.871663786,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":17222.871671399,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stdout","time":19629.702349977,"data":"[InceptionResNetV2] tuned MLP [688, 432, 688] in 61.3 min\n"}
+,{"stream_name":"stdout","time":20662.274024222,"data":"[InceptionResNetV2] paper classifier: 30 runs done (5.73 h)\n"}
+,{"stream_name":"stderr","time":22155.862136931,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":22155.862712981,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22155.862725877,"data":"\n"}
+,{"stream_name":"stderr","time":22155.862730628,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":22155.862735108,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22171.435917814,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":22171.435968701,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22171.435973258,"data":"\n"}
+,{"stream_name":"stderr","time":22171.435976268,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":22171.435979478,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22187.001840111,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":22187.001882677,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22187.001889546,"data":"\n"}
+,{"stream_name":"stderr","time":22187.001894463,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":22187.001899647,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22352.844004855,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":22352.844054797,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":22352.844062156,"data":"\n"}
+,{"stream_name":"stderr","time":22352.844067217,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":22352.84407339,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stdout","time":25242.665794588,"data":"[BiT] tuned MLP [528, 400] in 76.4 min\n"}
+,{"stream_name":"stdout","time":26379.792618107,"data":"[BiT] paper classifier: 30 runs done (7.32 h)\n"}
+,{"stream_name":"stderr","time":28149.166788764,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":28149.166933723,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28149.166947267,"data":"\n"}
+,{"stream_name":"stderr","time":28149.16695402,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 22 variables. \n"}
+,{"stream_name":"stderr","time":28149.167065856,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28186.69169703,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":28186.691743806,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28186.691751051,"data":"\n"}
+,{"stream_name":"stderr","time":28186.691756017,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 18 variables. \n"}
+,{"stream_name":"stderr","time":28186.691759803,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28205.722431964,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":28205.722493171,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28205.72250542,"data":"\n"}
+,{"stream_name":"stderr","time":28205.722510732,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 14 variables. \n"}
+,{"stream_name":"stderr","time":28205.722516561,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28223.415207889,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":28223.415251982,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stderr","time":28223.41525952,"data":"\n"}
+,{"stream_name":"stderr","time":28223.415264988,"data":"/usr/local/lib/python3.13/dist-packages/keras/src/saving/saving_lib.py:797: UserWarning: Skipping variable loading for optimizer 'adam', because it has 2 variables whereas the saved optimizer has 10 variables. \n"}
+,{"stream_name":"stderr","time":28223.415270858,"data":"  saveable.load_own_variables(weights_store.get(inner_path))\n"}
+,{"stream_name":"stdout","time":32094.318015266,"data":"[ViT] tuned MLP [112, 48] in 95.2 min\n"}
+,{"stream_name":"stdout","time":33181.407450147,"data":"[ViT] paper classifier: 30 runs done (9.21 h)\n"}
+,{"stream_name":"stdout","time":33182.18832088,"data":"                                                  f1           ece            oe         brier      \n"}
+,{"stream_name":"stdout","time":33182.188363962,"data":"                                                mean count    mean count    mean count    mean count\n"}
+,{"stream_name":"stdout","time":33182.188371057,"data":"backbone          method                                                                            \n"}
+,{"stream_name":"stdout","time":33182.188376657,"data":"BiT               AllFeatures                 0.8559    30  0.0375    30  0.0306    30  0.1091    30\n"}
+,{"stream_name":"stdout","time":33182.188381806,"data":"                  Boruta                      0.8484    30  0.0455    30  0.0369    30  0.1127    30\n"}
+,{"stream_name":"stdout","time":33182.18855278,"data":"                  NeuroBoruta                 0.8431    30  0.0414    30  0.0253    30  0.1174    30\n"}
+,{"stream_name":"stdout","time":33182.188564256,"data":"                  NeuroBoruta (shadows once)  0.8415    30  0.0414    30  0.0296    30  0.1180    30\n"}
+,{"stream_name":"stdout","time":33182.188568548,"data":"                  RFE                         0.8327    30  0.0476    30  0.0364    30  0.1254    30\n"}
+,{"stream_name":"stdout","time":33182.188572589,"data":"                  UC-Boruta                   0.8562    30  0.0445    30  0.0346    30  0.1084    30\n"}
+,{"stream_name":"stdout","time":33182.188576633,"data":"DenseNet121       AllFeatures                 0.8435    30  0.0442    30  0.0364    30  0.1194    30\n"}
+,{"stream_name":"stdout","time":33182.18858075,"data":"                  Boruta                      0.8507    30  0.0479    30  0.0410    30  0.1119    30\n"}
+,{"stream_name":"stdout","time":33182.188584925,"data":"                  NeuroBoruta                 0.8466    30  0.0436    30  0.0321    30  0.1168    30\n"}
+,{"stream_name":"stdout","time":33182.188588961,"data":"                  NeuroBoruta (shadows once)  0.8402    30  0.0442    30  0.0289    30  0.1211    30\n"}
+,{"stream_name":"stdout","time":33182.188593466,"data":"                  RFE                         0.8119    30  0.0495    30  0.0365    30  0.1393    30\n"}
+,{"stream_name":"stdout","time":33182.188597352,"data":"                  UC-Boruta                   0.8474    30  0.0439    30  0.0310    30  0.1161    30\n"}
+,{"stream_name":"stdout","time":33182.188601523,"data":"EfficientNetB0    AllFeatures                 0.8383    30  0.0450    30  0.0337    30  0.1224    30\n"}
+,{"stream_name":"stdout","time":33182.188605593,"data":"                  Boruta                      0.8427    30  0.0433    30  0.0318    30  0.1190    30\n"}
+,{"stream_name":"stdout","time":33182.188609736,"data":"                  NeuroBoruta                 0.8477    30  0.0421    30  0.0342    30  0.1163    30\n"}
+,{"stream_name":"stdout","time":33182.188614552,"data":"                  NeuroBoruta (shadows once)  0.8459    30  0.0467    30  0.0327    30  0.1157    30\n"}
+,{"stream_name":"stdout","time":33182.188618735,"data":"                  RFE                         0.8056    30  0.0506    30  0.0384    30  0.1442    30\n"}
+,{"stream_name":"stdout","time":33182.188625852,"data":"                  UC-Boruta                   0.8437    30  0.0453    30  0.0338    30  0.1180    30\n"}
+,{"stream_name":"stdout","time":33182.188630145,"data":"InceptionResNetV2 AllFeatures                 0.8320    30  0.0445    30  0.0285    30  0.1264    30\n"}
+,{"stream_name":"stdout","time":33182.188634013,"data":"                  Boruta                      0.8462    30  0.0376    30  0.0302    30  0.1157    30\n"}
+,{"stream_name":"stdout","time":33182.188637701,"data":"                  NeuroBoruta                 0.8374    30  0.0465    30  0.0367    30  0.1220    30\n"}
+,{"stream_name":"stdout","time":33182.188641845,"data":"                  NeuroBoruta (shadows once)  0.8298    30  0.0454    30  0.0334    30  0.1271    30\n"}
+,{"stream_name":"stdout","time":33182.188644699,"data":"                  RFE                         0.8116    30  0.0483    30  0.0349    30  0.1414    30\n"}
+,{"stream_name":"stdout","time":33182.188647242,"data":"                  UC-Boruta                   0.8380    30  0.0439    30  0.0330    30  0.1230    30\n"}
+,{"stream_name":"stdout","time":33182.188649783,"data":"ViT               AllFeatures                 0.8525    30  0.0434    30  0.0358    30  0.1102    30\n"}
+,{"stream_name":"stdout","time":33182.188652281,"data":"                  Boruta                      0.8369    30  0.0388    30  0.0292    30  0.1223    30\n"}
+,{"stream_name":"stdout","time":33182.188662417,"data":"                  NeuroBoruta                 0.8345    30  0.0386    30  0.0253    30  0.1234    30\n"}
+,{"stream_name":"stdout","time":33182.188666304,"data":"                  NeuroBoruta (shadows once)  0.8304     7  0.0309     7  0.0240     7  0.1255     7\n"}
+,{"stream_name":"stdout","time":33182.188670658,"data":"                  RFE                         0.8271    30  0.0462    30  0.0357    30  0.1293    30\n"}
+,{"stream_name":"stdout","time":33182.188673376,"data":"                  UC-Boruta                   0.8478    30  0.0366    30  0.0286    30  0.1167    30\n"}
+,{"stream_name":"stdout","time":33182.321565397,"data":"         backbone                             comparison  f1 diff  runs  f1 adj p  ece diff  ece adj p  brier diff  brier adj p\n"}
+,{"stream_name":"stdout","time":33182.321675752,"data":"   EfficientNetB0                UC-Boruta v NeuroBoruta  -0.0039    30    1.0000    0.0032     1.0000      0.0017       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321679982,"data":"   EfficientNetB0 UC-Boruta v NeuroBoruta (shadows once)  -0.0022    30    1.0000   -0.0013     1.0000      0.0022       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321682956,"data":"   EfficientNetB0                     UC-Boruta v Boruta   0.0010    30    1.0000    0.0021     1.0000     -0.0010       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321686755,"data":"   EfficientNetB0                        UC-Boruta v RFE   0.0382    30    0.0000   -0.0053     1.0000     -0.0262       0.0000\n"}
+,{"stream_name":"stdout","time":33182.321689708,"data":"   EfficientNetB0                UC-Boruta v AllFeatures   0.0055    30    0.5020    0.0003     1.0000     -0.0045       0.5242\n"}
+,{"stream_name":"stdout","time":33182.321693442,"data":"      DenseNet121                UC-Boruta v NeuroBoruta   0.0007    30    1.0000    0.0003     1.0000     -0.0007       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321697812,"data":"      DenseNet121 UC-Boruta v NeuroBoruta (shadows once)   0.0072    30    0.3495   -0.0003     1.0000     -0.0050       0.3178\n"}
+,{"stream_name":"stdout","time":33182.321702176,"data":"      DenseNet121                     UC-Boruta v Boruta  -0.0033    30    0.8209   -0.0040     1.0000      0.0042       0.2746\n"}
+,{"stream_name":"stdout","time":33182.321706676,"data":"      DenseNet121                        UC-Boruta v RFE   0.0355    30    0.0000   -0.0056     0.8530     -0.0232       0.0000\n"}
+,{"stream_name":"stdout","time":33182.321711178,"data":"      DenseNet121                UC-Boruta v AllFeatures   0.0039    30    0.9198   -0.0003     1.0000     -0.0033       0.8860\n"}
+,{"stream_name":"stdout","time":33182.321715701,"data":"InceptionResNetV2                UC-Boruta v NeuroBoruta   0.0006    30    1.0000   -0.0026     1.0000      0.0010       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321720153,"data":"InceptionResNetV2 UC-Boruta v NeuroBoruta (shadows once)   0.0082    30    0.5242   -0.0015     1.0000     -0.0041       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321724622,"data":"InceptionResNetV2                     UC-Boruta v Boruta  -0.0082    30    0.4597    0.0064     1.0000      0.0073       0.0727\n"}
+,{"stream_name":"stdout","time":33182.321728924,"data":"InceptionResNetV2                        UC-Boruta v RFE   0.0264    30    0.0000   -0.0044     1.0000     -0.0184       0.0002\n"}
+,{"stream_name":"stdout","time":33182.321733712,"data":"InceptionResNetV2                UC-Boruta v AllFeatures   0.0060    30    0.3836   -0.0006     1.0000     -0.0034       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321740071,"data":"              BiT                UC-Boruta v NeuroBoruta   0.0132    30    0.0001    0.0030     1.0000     -0.0091       0.0023\n"}
+,{"stream_name":"stdout","time":33182.321744269,"data":"              BiT UC-Boruta v NeuroBoruta (shadows once)   0.0147    30    0.0040    0.0030     1.0000     -0.0096       0.0233\n"}
+,{"stream_name":"stdout","time":33182.321770114,"data":"              BiT                     UC-Boruta v Boruta   0.0079    30    0.0138   -0.0010     1.0000     -0.0043       0.0642\n"}
+,{"stream_name":"stdout","time":33182.321774428,"data":"              BiT                        UC-Boruta v RFE   0.0236    30    0.0000   -0.0031     1.0000     -0.0170       0.0000\n"}
+,{"stream_name":"stdout","time":33182.321778674,"data":"              BiT                UC-Boruta v AllFeatures   0.0004    30    1.0000    0.0069     0.2746     -0.0007       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321783227,"data":"              ViT                UC-Boruta v NeuroBoruta   0.0133    30    0.1105   -0.0020     1.0000     -0.0067       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321786052,"data":"              ViT UC-Boruta v NeuroBoruta (shadows once)   0.0184     7    1.0000    0.0064     1.0000     -0.0092       1.0000\n"}
+,{"stream_name":"stdout","time":33182.321789324,"data":"              ViT                     UC-Boruta v Boruta   0.0110    30    0.0381   -0.0022     1.0000     -0.0056       0.8860\n"}
+,{"stream_name":"stdout","time":33182.321793484,"data":"              ViT                        UC-Boruta v RFE   0.0208    30    0.0000   -0.0096     0.7897     -0.0126       0.0003\n"}
+,{"stream_name":"stdout","time":33182.321797655,"data":"              ViT                UC-Boruta v AllFeatures  -0.0047    30    0.6468   -0.0067     0.0497      0.0065       0.0465\n"}
+,{"stream_name":"stdout","time":33182.321810185,"data":"all done in 9.21 h\n"}
+,{"stream_name":"stderr","time":33194.262009908,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33194.262070247,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":33194.557607299,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":33194.557640312,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":33196.284798107,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":33196.42369297,"data":"[NbConvertApp] Writing 48889 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":33201.728373597,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33202.752303942,"data":"[NbConvertApp] Writing 421234 bytes to __results__.html\n"}
+]

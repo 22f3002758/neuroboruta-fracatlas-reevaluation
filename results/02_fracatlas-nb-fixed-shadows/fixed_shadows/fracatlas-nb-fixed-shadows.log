@@ -1,0 +1,147 @@
+[{"stream_name":"stderr","time":9.045500781,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.045549218,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.045555712,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.045577702,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":9.748694275,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.748724635,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.748729655,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.748733343,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":10.980586729,"data":"FULL replication | backbones: ['EfficientNetB0', 'DenseNet121', 'InceptionResNetV2', 'BiT', 'ViT']\n"}
+,{"stream_name":"stdout","time":40.706135461,"data":"TensorFlow 2.21.0 | Keras 3.13.2 | keras-tuner 1.4.8\n"}
+,{"stream_name":"stdout","time":40.706176289,"data":"GPUs: [PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU'), PhysicalDevice(name='/physical_device:GPU:1', device_type='GPU')]\n"}
+,{"stream_name":"stdout","time":40.706194909,"data":"Inputs attached: ['notebooks']\n"}
+,{"stream_name":"stdout","time":41.473522554,"data":"Saved results found in: ['/kaggle/input/notebooks/tarikasubhashhedaoo/fracatlas-neuroboruta-replication/results']\n"}
+,{"stream_name":"stdout","time":43.926397731,"data":"Resumed 38 saved files\n"}
+,{"stream_name":"stdout","time":43.926426424,"data":"purged old NeuroBoruta results for EfficientNetB0\n"}
+,{"stream_name":"stdout","time":43.926431471,"data":"purged old NeuroBoruta results for DenseNet121\n"}
+,{"stream_name":"stdout","time":43.926434975,"data":"purged old NeuroBoruta results for InceptionResNetV2\n"}
+,{"stream_name":"stdout","time":43.926438194,"data":"purged old NeuroBoruta results for BiT\n"}
+,{"stream_name":"stdout","time":43.926445438,"data":"purged old NeuroBoruta results for ViT\n"}
+,{"stream_name":"stdout","time":44.206089567,"data":"All image features already saved: skipping the image download\n"}
+,{"stream_name":"stdout","time":44.383329588,"data":"EfficientNetB0 features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":44.383359087,"data":"DenseNet121 features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":44.383365202,"data":"InceptionResNetV2 features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":44.383369874,"data":"BiT features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":44.383374094,"data":"ViT features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":44.48091743,"data":"\n"}
+,{"stream_name":"stdout","time":44.480941397,"data":"========== EfficientNetB0  (elapsed 0.00 h) ==========\n"}
+,{"stream_name":"stdout","time":44.78404885,"data":"[EfficientNetB0] selecting with NeuroBoruta ...\n"}
+,{"stream_name":"stdout","time":71.363878288,"data":"  NeuroBoruta iter 1/100: 15 features with a hit (27s/iter)\n"}
+,{"stream_name":"stdout","time":287.247222413,"data":"  NeuroBoruta iter 11/100: 41 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":504.897100937,"data":"  NeuroBoruta iter 21/100: 49 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":723.514315291,"data":"  NeuroBoruta iter 31/100: 52 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":942.058256646,"data":"  NeuroBoruta iter 41/100: 59 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":1162.185315836,"data":"  NeuroBoruta iter 51/100: 65 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":1383.695177907,"data":"  NeuroBoruta iter 61/100: 68 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":1606.959377547,"data":"  NeuroBoruta iter 71/100: 71 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":1832.452758017,"data":"  NeuroBoruta iter 81/100: 77 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":2057.180563888,"data":"  NeuroBoruta iter 91/100: 79 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":2259.313746257,"data":"  NeuroBoruta iter 100/100: 86 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":2259.31379181,"data":"  NeuroBoruta: 86 features in 36.9 min\n"}
+,{"stream_name":"stdout","time":3907.582438457,"data":"  [EfficientNetB0] NeuroBoruta: MLP (368, 336, 816, 464) | phase-1 test F1 0.8515, ECE 0.0697 (27.4 min)\n"}
+,{"stream_name":"stdout","time":4000.142486174,"data":"  [EfficientNetB0] evaluation: 5/30 runs done (1.10 h elapsed)\n"}
+,{"stream_name":"stdout","time":4093.218492075,"data":"  [EfficientNetB0] evaluation: 10/30 runs done (1.13 h elapsed)\n"}
+,{"stream_name":"stdout","time":4186.298874429,"data":"  [EfficientNetB0] evaluation: 15/30 runs done (1.15 h elapsed)\n"}
+,{"stream_name":"stdout","time":4281.383588868,"data":"  [EfficientNetB0] evaluation: 20/30 runs done (1.18 h elapsed)\n"}
+,{"stream_name":"stdout","time":4380.01558949,"data":"  [EfficientNetB0] evaluation: 25/30 runs done (1.20 h elapsed)\n"}
+,{"stream_name":"stdout","time":4478.53538741,"data":"  [EfficientNetB0] evaluation: 30/30 runs done (1.23 h elapsed)\n"}
+,{"stream_name":"stdout","time":4478.535420961,"data":"\n"}
+,{"stream_name":"stdout","time":4478.5354265,"data":"========== DenseNet121  (elapsed 1.23 h) ==========\n"}
+,{"stream_name":"stdout","time":4478.535431316,"data":"[DenseNet121] selecting with NeuroBoruta ...\n"}
+,{"stream_name":"stdout","time":4502.385088644,"data":"  NeuroBoruta iter 1/100: 6 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":4740.784906907,"data":"  NeuroBoruta iter 11/100: 38 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":4980.010687321,"data":"  NeuroBoruta iter 21/100: 52 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":5220.694395328,"data":"  NeuroBoruta iter 31/100: 59 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":5461.544544747,"data":"  NeuroBoruta iter 41/100: 66 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":5704.255644619,"data":"  NeuroBoruta iter 51/100: 71 features with a hit (25s/iter)\n"}
+,{"stream_name":"stdout","time":5948.826175566,"data":"  NeuroBoruta iter 61/100: 80 features with a hit (25s/iter)\n"}
+,{"stream_name":"stdout","time":6194.669764085,"data":"  NeuroBoruta iter 71/100: 83 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":6441.280040033,"data":"  NeuroBoruta iter 81/100: 87 features with a hit (25s/iter)\n"}
+,{"stream_name":"stdout","time":6689.02189358,"data":"  NeuroBoruta iter 91/100: 88 features with a hit (25s/iter)\n"}
+,{"stream_name":"stdout","time":6911.219408972,"data":"  NeuroBoruta iter 100/100: 89 features with a hit (25s/iter)\n"}
+,{"stream_name":"stdout","time":6911.219447676,"data":"  NeuroBoruta: 89 features in 40.5 min\n"}
+,{"stream_name":"stdout","time":9681.034198176,"data":"  [DenseNet121] NeuroBoruta: MLP (688, 432, 688) | phase-1 test F1 0.8384, ECE 0.0316 (46.1 min)\n"}
+,{"stream_name":"stdout","time":9803.145574255,"data":"  [DenseNet121] evaluation: 5/30 runs done (2.71 h elapsed)\n"}
+,{"stream_name":"stdout","time":9924.853590344,"data":"  [DenseNet121] evaluation: 10/30 runs done (2.74 h elapsed)\n"}
+,{"stream_name":"stdout","time":10047.977481016,"data":"  [DenseNet121] evaluation: 15/30 runs done (2.78 h elapsed)\n"}
+,{"stream_name":"stdout","time":10171.792046884,"data":"  [DenseNet121] evaluation: 20/30 runs done (2.81 h elapsed)\n"}
+,{"stream_name":"stdout","time":10299.48457299,"data":"  [DenseNet121] evaluation: 25/30 runs done (2.85 h elapsed)\n"}
+,{"stream_name":"stdout","time":10426.003867655,"data":"  [DenseNet121] evaluation: 30/30 runs done (2.88 h elapsed)\n"}
+,{"stream_name":"stdout","time":10426.003904537,"data":"\n"}
+,{"stream_name":"stdout","time":10426.003910315,"data":"========== InceptionResNetV2  (elapsed 2.88 h) ==========\n"}
+,{"stream_name":"stdout","time":10426.003915346,"data":"[InceptionResNetV2] selecting with NeuroBoruta ...\n"}
+,{"stream_name":"stdout","time":10452.445652573,"data":"  NeuroBoruta iter 1/100: 15 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":10712.418477493,"data":"  NeuroBoruta iter 11/100: 44 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":10973.10975223,"data":"  NeuroBoruta iter 21/100: 59 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":11234.899792159,"data":"  NeuroBoruta iter 31/100: 65 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":11497.102870534,"data":"  NeuroBoruta iter 41/100: 70 features with a hit (27s/iter)\n"}
+,{"stream_name":"stdout","time":11761.091433259,"data":"  NeuroBoruta iter 51/100: 73 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":12023.999534468,"data":"  NeuroBoruta iter 61/100: 78 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":12288.713179414,"data":"  NeuroBoruta iter 71/100: 80 features with a hit (27s/iter)\n"}
+,{"stream_name":"stdout","time":12552.561110001,"data":"  NeuroBoruta iter 81/100: 84 features with a hit (27s/iter)\n"}
+,{"stream_name":"stdout","time":12818.280170043,"data":"  NeuroBoruta iter 91/100: 86 features with a hit (26s/iter)\n"}
+,{"stream_name":"stdout","time":13057.433601034,"data":"  NeuroBoruta iter 100/100: 89 features with a hit (27s/iter)\n"}
+,{"stream_name":"stdout","time":13057.433637954,"data":"  NeuroBoruta: 89 features in 43.9 min\n"}
+,{"stream_name":"stdout","time":16904.141976296,"data":"  [InceptionResNetV2] NeuroBoruta: MLP (368, 880, 432) | phase-1 test F1 0.8158, ECE 0.0494 (64.1 min)\n"}
+,{"stream_name":"stdout","time":17058.91865148,"data":"  [InceptionResNetV2] evaluation: 5/30 runs done (4.73 h elapsed)\n"}
+,{"stream_name":"stdout","time":17212.663410896,"data":"  [InceptionResNetV2] evaluation: 10/30 runs done (4.77 h elapsed)\n"}
+,{"stream_name":"stdout","time":17369.464343033,"data":"  [InceptionResNetV2] evaluation: 15/30 runs done (4.81 h elapsed)\n"}
+,{"stream_name":"stdout","time":17525.343297406,"data":"  [InceptionResNetV2] evaluation: 20/30 runs done (4.86 h elapsed)\n"}
+,{"stream_name":"stdout","time":17686.479048071,"data":"  [InceptionResNetV2] evaluation: 25/30 runs done (4.90 h elapsed)\n"}
+,{"stream_name":"stdout","time":17848.166115737,"data":"  [InceptionResNetV2] evaluation: 30/30 runs done (4.94 h elapsed)\n"}
+,{"stream_name":"stdout","time":17848.166154577,"data":"\n"}
+,{"stream_name":"stdout","time":17848.166160051,"data":"========== BiT  (elapsed 4.94 h) ==========\n"}
+,{"stream_name":"stdout","time":17848.166164344,"data":"[BiT] selecting with NeuroBoruta ...\n"}
+,{"stream_name":"stdout","time":17877.708243073,"data":"  NeuroBoruta iter 1/100: 6 features with a hit (30s/iter)\n"}
+,{"stream_name":"stdout","time":18164.447940648,"data":"  NeuroBoruta iter 11/100: 52 features with a hit (29s/iter)\n"}
+,{"stream_name":"stdout","time":18449.634319785,"data":"  NeuroBoruta iter 21/100: 62 features with a hit (28s/iter)\n"}
+,{"stream_name":"stdout","time":18731.311575363,"data":"  NeuroBoruta iter 31/100: 66 features with a hit (28s/iter)\n"}
+,{"stream_name":"stdout","time":19017.250962789,"data":"  NeuroBoruta iter 41/100: 76 features with a hit (28s/iter)\n"}
+,{"stream_name":"stdout","time":19301.680929904,"data":"  NeuroBoruta iter 51/100: 81 features with a hit (29s/iter)\n"}
+,{"stream_name":"stdout","time":19585.608984813,"data":"  NeuroBoruta iter 61/100: 90 features with a hit (28s/iter)\n"}
+,{"stream_name":"stdout","time":19871.629258047,"data":"  NeuroBoruta iter 71/100: 93 features with a hit (29s/iter)\n"}
+,{"stream_name":"stdout","time":20159.420862742,"data":"  NeuroBoruta iter 81/100: 96 features with a hit (29s/iter)\n"}
+,{"stream_name":"stdout","time":20452.223291545,"data":"  NeuroBoruta iter 91/100: 98 features with a hit (29s/iter)\n"}
+,{"stream_name":"stdout","time":20713.507458736,"data":"  NeuroBoruta iter 100/100: 100 features with a hit (29s/iter)\n"}
+,{"stream_name":"stdout","time":20713.507514732,"data":"  NeuroBoruta: 100 features in 47.7 min\n"}
+,{"stream_name":"stdout","time":25610.167405508,"data":"  [BiT] NeuroBoruta: MLP (848, 400, 944) | phase-1 test F1 0.8165, ECE 0.0685 (81.6 min)\n"}
+,{"stream_name":"stdout","time":25794.976581583,"data":"  [BiT] evaluation: 5/30 runs done (7.15 h elapsed)\n"}
+,{"stream_name":"stdout","time":25982.508418829,"data":"  [BiT] evaluation: 10/30 runs done (7.20 h elapsed)\n"}
+,{"stream_name":"stdout","time":26168.105821601,"data":"  [BiT] evaluation: 15/30 runs done (7.26 h elapsed)\n"}
+,{"stream_name":"stdout","time":26353.504015051,"data":"  [BiT] evaluation: 20/30 runs done (7.31 h elapsed)\n"}
+,{"stream_name":"stdout","time":26542.160451892,"data":"  [BiT] evaluation: 25/30 runs done (7.36 h elapsed)\n"}
+,{"stream_name":"stdout","time":26731.092442152,"data":"  [BiT] evaluation: 30/30 runs done (7.41 h elapsed)\n"}
+,{"stream_name":"stdout","time":26731.092474702,"data":"\n"}
+,{"stream_name":"stdout","time":26731.092481089,"data":"========== ViT  (elapsed 7.41 h) ==========\n"}
+,{"stream_name":"stdout","time":26731.092486016,"data":"[ViT] selecting with NeuroBoruta ...\n"}
+,{"stream_name":"stdout","time":26761.935518568,"data":"  NeuroBoruta iter 1/100: 9 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":27069.838710935,"data":"  NeuroBoruta iter 11/100: 45 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":27381.056487655,"data":"  NeuroBoruta iter 21/100: 67 features with a hit (30s/iter)\n"}
+,{"stream_name":"stdout","time":27686.162855217,"data":"  NeuroBoruta iter 31/100: 75 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":27992.63329665,"data":"  NeuroBoruta iter 41/100: 80 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":28301.158064477,"data":"  NeuroBoruta iter 51/100: 86 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":28614.728059977,"data":"  NeuroBoruta iter 61/100: 86 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":28924.061648232,"data":"  NeuroBoruta iter 71/100: 90 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":29236.723098604,"data":"  NeuroBoruta iter 81/100: 92 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":29547.51179711,"data":"  NeuroBoruta iter 91/100: 95 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":29825.566059241,"data":"  NeuroBoruta iter 100/100: 98 features with a hit (31s/iter)\n"}
+,{"stream_name":"stdout","time":29825.566094401,"data":"  NeuroBoruta: 98 features in 51.6 min\n"}
+,{"stream_name":"stdout","time":35778.338020875,"data":"  [ViT] NeuroBoruta: MLP (848, 400, 944) | phase-1 test F1 0.8370, ECE 0.1015 (99.2 min)\n"}
+,{"stream_name":"stdout","time":35992.527225848,"data":"  [ViT] evaluation: 5/30 runs done (9.98 h elapsed)\n"}
+,{"stream_name":"stdout","time":36067.818197425,"data":"Skipping ViT evaluation run 7: time budget reached (10.0 h). Add this version's output as input and run again to continue.\n"}
+,{"stream_name":"stdout","time":36067.818240155,"data":"\n"}
+,{"stream_name":"stdout","time":36067.818245844,"data":"Finished all steps that fit in the time budget.\n"}
+,{"stream_name":"stdout","time":36068.006890462,"data":"Extra metrics (like the paper's supplementary Table S.I):\n"}
+,{"stream_name":"stdout","time":36068.021439806,"data":"Which method was best (paper: NeuroBoruta best F1 on all; best ECE/OE except EfficientNetB0):\n"}
+,{"stream_name":"stdout","time":36069.509456677,"data":"Significance agrees with the paper in 31% of comparisons (note: with fewer than 30 runs, p-values are not comparable).\n"}
+,{"stream_name":"stderr","time":36076.482387641,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":36076.482422665,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":36076.666326231,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":36076.666362308,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":36077.502839205,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":36077.601523146,"data":"[NbConvertApp] Writing 218744 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":36080.064430246,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":36080.778008844,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":36080.778040634,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":36080.778427608,"data":"[NbConvertApp] Writing 509279 bytes to __results__.html\n"}
+]

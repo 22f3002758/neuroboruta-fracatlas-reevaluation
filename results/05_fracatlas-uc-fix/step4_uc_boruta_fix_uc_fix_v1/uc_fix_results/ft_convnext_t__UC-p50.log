@@ -1,0 +1,7 @@
+round 1: accepted 0, rejected 0, tentative 768 (37s)
+round 11: accepted 0, rejected 0, tentative 768 (37s)
+round 21: accepted 6, rejected 0, tentative 762 (38s)
+round 31: accepted 13, rejected 0, tentative 755 (36s)
+round 41: accepted 22, rejected 4, tentative 742 (35s)
+selected 431 of 768 in 31.4 min {'accepted': 24, 'tentative_kept': 407, 'rounds': 50}
+done in 36.1 min

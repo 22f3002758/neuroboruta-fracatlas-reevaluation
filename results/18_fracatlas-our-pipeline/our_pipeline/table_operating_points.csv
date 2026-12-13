@@ -1,0 +1,6 @@
+operating_point,threshold,sensitivity,specificity,f1,missed_fractures_per_split,false_alarms_per_split
+threshold 0.5,0.5,76.45,96.9,93.19,50.63,31.3
+tuned for weighted F1,0.55,74.91,97.18,93.1,53.93,28.43
+target sensitivity 80% (validation),0.36,80.9,94.72,92.39,41.07,53.3
+target sensitivity 85% (validation),0.22,85.52,90.62,90.25,31.13,94.7
+target sensitivity 90% (validation),0.12,90.03,81.64,84.7,21.43,185.47

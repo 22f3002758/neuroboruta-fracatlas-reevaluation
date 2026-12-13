@@ -1,0 +1,119 @@
+[{"stream_name":"stderr","time":10.417408505,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.417486126,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.417494967,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.417499214,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":11.391448501,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":11.391514046,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":11.391520935,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":11.391525897,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":21.464538184,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":21.46457884,"data":"\n"}
+,{"stream_name":"stderr","time":21.464584965,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":418.948964249,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  6.6min\n"}
+,{"stream_name":"stderr","time":418.949012581,"data":"\n"}
+,{"stream_name":"stderr","time":418.949019383,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  6.6min\n"}
+,{"stream_name":"stderr","time":1022.978927476,"data":"[Parallel(n_jobs=4)]: Done  30 out of  30 | elapsed: 16.7min finished\n"}
+,{"stream_name":"stderr","time":1022.979029981,"data":"\n"}
+,{"stream_name":"stderr","time":1022.979035612,"data":"[Parallel(n_jobs=4)]: Done  30 out of  30 | elapsed: 16.7min finished\n"}
+,{"stream_name":"stderr","time":1027.590017055,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":1027.590057526,"data":"I0000 00:00:1795758107.044485      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":1027.59274277,"data":"part 1 done in 16.7 min\n"}
+,{"stream_name":"stdout","time":1027.592789047,"data":"                                                       f1  f1_fractured  sensitivity  specificity   auroc     ece      oe   brier  mean_conf  temperature\n"}
+,{"stream_name":"stdout","time":1027.592797204,"data":"model            version                                                                                                                                 \n"}
+,{"stream_name":"stdout","time":1027.592803598,"data":"convnext_b       A: no scaling, 0.5                0.8941        0.6910       0.6637       0.9452  0.8994  0.0362  0.0308  0.0817     0.9268          NaN\n"}
+,{"stream_name":"stdout","time":1027.592809646,"data":"                 B: temperature, 0.5               0.8941        0.6910       0.6637       0.9452  0.8994  0.0195  0.0054  0.0810     0.8889       1.4388\n"}
+,{"stream_name":"stdout","time":1027.592815096,"data":"                 C: temperature + tuned threshold  0.8926        0.6718       0.5971       0.9622  0.8994  0.0195  0.0054  0.0810     0.8889       1.4388\n"}
+,{"stream_name":"stdout","time":1027.592821329,"data":"                 D: no balancing, no scaling, 0.5  0.8945        0.6746       0.5881       0.9671  0.9034  0.0273  0.0208  0.0762     0.9200          NaN\n"}
+,{"stream_name":"stdout","time":1027.592844417,"data":"dinov2_b         A: no scaling, 0.5                0.8912        0.6853       0.6684       0.9399  0.9005  0.0338  0.0285  0.0830     0.9219          NaN\n"}
+,{"stream_name":"stdout","time":1027.592874647,"data":"                 B: temperature, 0.5               0.8912        0.6853       0.6684       0.9399  0.9005  0.0193  0.0064  0.0824     0.8888       1.3494\n"}
+,{"stream_name":"stdout","time":1027.592878188,"data":"                 C: temperature + tuned threshold  0.8916        0.6782       0.6341       0.9504  0.9005  0.0193  0.0064  0.0824     0.8888       1.3494\n"}
+,{"stream_name":"stdout","time":1027.592881033,"data":"                 D: no balancing, no scaling, 0.5  0.8906        0.6610       0.5722       0.9664  0.9035  0.0253  0.0202  0.0773     0.9180          NaN\n"}
+,{"stream_name":"stdout","time":1027.592883893,"data":"ensemble5        A: no scaling, 0.5                0.9317        0.8000       0.7642       0.9689  0.9426  0.0192  0.0152  0.0536     0.9475          NaN\n"}
+,{"stream_name":"stdout","time":1027.592886766,"data":"                 B: temperature, 0.5               0.9319        0.8005       0.7645       0.9690  0.9427  0.0138  0.0044  0.0535     0.9299       0.8454\n"}
+,{"stream_name":"stdout","time":1027.592889548,"data":"                 C: temperature + tuned threshold  0.9310        0.7961       0.7491       0.9718  0.9427  0.0138  0.0044  0.0535     0.9299       0.8454\n"}
+,{"stream_name":"stdout","time":1027.592893722,"data":"                 D: no balancing, no scaling, 0.5  0.9328        0.7965       0.7172       0.9822  0.9469  0.0171  0.0128  0.0514     0.9474          NaN\n"}
+,{"stream_name":"stdout","time":1027.592896611,"data":"ft_convnext_s    A: no scaling, 0.5                0.9212        0.7723       0.7540       0.9578  0.9117  0.0321  0.0280  0.0649     0.9488          NaN\n"}
+,{"stream_name":"stdout","time":1027.592899408,"data":"                 B: temperature, 0.5               0.9212        0.7723       0.7540       0.9578  0.9117  0.0234  0.0040  0.0655     0.9075       1.5301\n"}
+,{"stream_name":"stdout","time":1027.592902198,"data":"                 C: temperature + tuned threshold  0.9242        0.7714       0.7005       0.9756  0.9117  0.0234  0.0040  0.0655     0.9075       1.5301\n"}
+,{"stream_name":"stdout","time":1027.592945768,"data":"                 D: no balancing, no scaling, 0.5  0.9313        0.7936       0.7253       0.9783  0.9277  0.0272  0.0235  0.0548     0.9571          NaN\n"}
+,{"stream_name":"stdout","time":1027.592952192,"data":"ft_convnext_t    A: no scaling, 0.5                0.9184        0.7650       0.7513       0.9547  0.9231  0.0330  0.0288  0.0658     0.9474          NaN\n"}
+,{"stream_name":"stdout","time":1027.592956637,"data":"                 B: temperature, 0.5               0.9184        0.7650       0.7513       0.9547  0.9231  0.0203  0.0049  0.0655     0.9099       1.5103\n"}
+,{"stream_name":"stdout","time":1027.592960871,"data":"                 C: temperature + tuned threshold  0.9215        0.7657       0.7074       0.9701  0.9231  0.0203  0.0049  0.0655     0.9099       1.5103\n"}
+,{"stream_name":"stdout","time":1027.592965232,"data":"                 D: no balancing, no scaling, 0.5  0.9266        0.7794       0.7110       0.9759  0.9338  0.0260  0.0226  0.0568     0.9520          NaN\n"}
+,{"stream_name":"stdout","time":1027.59296943,"data":"ft_convnext_t512 A: no scaling, 0.5                0.9192        0.7678       0.7574       0.9542  0.9239  0.0286  0.0235  0.0660     0.9415          NaN\n"}
+,{"stream_name":"stdout","time":1027.59297392,"data":"                 B: temperature, 0.5               0.9192        0.7678       0.7574       0.9542  0.9239  0.0199  0.0059  0.0661     0.9132       1.3218\n"}
+,{"stream_name":"stdout","time":1027.592984286,"data":"                 C: temperature + tuned threshold  0.9211        0.7642       0.7057       0.9702  0.9239  0.0199  0.0059  0.0661     0.9132       1.3218\n"}
+,{"stream_name":"stdout","time":1027.592992303,"data":"                 D: no balancing, no scaling, 0.5  0.9292        0.7889       0.7316       0.9739  0.9372  0.0210  0.0175  0.0554     0.9493          NaN\n"}
+,{"stream_name":"stderr","time":1027.796934038,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":1027.796970428,"data":"I0000 00:00:1795758107.044485      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":1027.796974882,"data":"\n"}
+,{"stream_name":"stderr","time":1027.796977703,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":1027.796980588,"data":"I0000 00:00:1795758107.044485      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":1043.195221074,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":1043.195268831,"data":"I0000 00:00:1795758124.260936      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":1043.397898777,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":1043.397923638,"data":"I0000 00:00:1795758124.260936      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":1043.397927583,"data":"\n"}
+,{"stream_name":"stderr","time":1043.397930409,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":1043.397933634,"data":"I0000 00:00:1795758124.260936      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":1047.373213316,"data":"E0000 00:00:1795758128.491395      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":1047.576348897,"data":"E0000 00:00:1795758128.491395      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":1047.576384659,"data":"\n"}
+,{"stream_name":"stderr","time":1047.576390226,"data":"E0000 00:00:1795758128.491395      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stdout","time":1398.358042171,"data":"  [EfficientNetB0] 10/30 runs (5.8 min, 0.38 h total)\n"}
+,{"stream_name":"stdout","time":1748.036734866,"data":"  [EfficientNetB0] 20/30 runs (11.7 min, 0.48 h total)\n"}
+,{"stream_name":"stdout","time":2116.046783228,"data":"  [EfficientNetB0] 30/30 runs (17.8 min, 0.58 h total)\n"}
+,{"stream_name":"stdout","time":2466.670308392,"data":"  [DenseNet121] 10/30 runs (5.8 min, 0.68 h total)\n"}
+,{"stream_name":"stdout","time":2829.965057461,"data":"  [DenseNet121] 20/30 runs (11.9 min, 0.78 h total)\n"}
+,{"stream_name":"stdout","time":3214.081153565,"data":"  [DenseNet121] 30/30 runs (18.3 min, 0.89 h total)\n"}
+,{"stream_name":"stdout","time":3582.54461619,"data":"  [InceptionResNetV2] 10/30 runs (6.1 min, 0.99 h total)\n"}
+,{"stream_name":"stdout","time":3946.780030363,"data":"  [InceptionResNetV2] 20/30 runs (12.2 min, 1.09 h total)\n"}
+,{"stream_name":"stdout","time":4347.641754456,"data":"  [InceptionResNetV2] 30/30 runs (18.9 min, 1.20 h total)\n"}
+,{"stream_name":"stdout","time":4847.194678864,"data":"  [BiT] 10/30 runs (8.3 min, 1.34 h total)\n"}
+,{"stream_name":"stdout","time":5363.744659647,"data":"  [BiT] 20/30 runs (16.9 min, 1.48 h total)\n"}
+,{"stream_name":"stdout","time":5912.856911384,"data":"  [BiT] 30/30 runs (26.1 min, 1.64 h total)\n"}
+,{"stream_name":"stdout","time":6343.61719036,"data":"  [ViT] 10/30 runs (7.1 min, 1.76 h total)\n"}
+,{"stream_name":"stdout","time":6769.20063518,"data":"  [ViT] 20/30 runs (14.2 min, 1.88 h total)\n"}
+,{"stream_name":"stdout","time":7260.261928468,"data":"  [ViT] 30/30 runs (22.4 min, 2.01 h total)\n"}
+,{"stream_name":"stdout","time":7260.26200851,"data":"                                                                     f1  f1_fractured  sensitivity  specificity   auroc     ece      oe   brier  mean_conf  temperature\n"}
+,{"stream_name":"stdout","time":7260.262014919,"data":"backbone          method      version                                                                                                                                  \n"}
+,{"stream_name":"stdout","time":7260.262020649,"data":"BiT               AllFeatures A: as the paper (no scaling, 0.5)  0.8556        0.6085       0.6517       0.8945  0.8683  0.0369  0.0300  0.1093     0.8829          NaN\n"}
+,{"stream_name":"stdout","time":7260.262026069,"data":"                              B: temperature, 0.5                0.8556        0.6085       0.6517       0.8945  0.8683  0.0212  0.0086  0.1080     0.8514       1.3096\n"}
+,{"stream_name":"stdout","time":7260.262033599,"data":"                              C: temperature + tuned threshold   0.8667        0.5904       0.5162       0.9513  0.8683  0.0212  0.0086  0.1080     0.8514       1.3096\n"}
+,{"stream_name":"stdout","time":7260.262043101,"data":"                  NeuroBoruta A: as the paper (no scaling, 0.5)  0.8426        0.5890       0.6690       0.8712  0.8648  0.0446  0.0273  0.1176     0.8544          NaN\n"}
+,{"stream_name":"stdout","time":7260.262046904,"data":"                              B: temperature, 0.5                0.8426        0.5890       0.6690       0.8712  0.8648  0.0254  0.0097  0.1151     0.8349       1.3069\n"}
+,{"stream_name":"stdout","time":7260.262050486,"data":"                              C: temperature + tuned threshold   0.8619        0.5744       0.5017       0.9495  0.8648  0.0254  0.0097  0.1151     0.8349       1.3069\n"}
+,{"stream_name":"stdout","time":7260.262054165,"data":"DenseNet121       AllFeatures A: as the paper (no scaling, 0.5)  0.8441        0.5866       0.6480       0.8796  0.8597  0.0440  0.0363  0.1187     0.8753          NaN\n"}
+,{"stream_name":"stdout","time":7260.262057733,"data":"                              B: temperature, 0.5                0.8441        0.5866       0.6480       0.8796  0.8597  0.0227  0.0083  0.1166     0.8356       1.4731\n"}
+,{"stream_name":"stdout","time":7260.26206141,"data":"                              C: temperature + tuned threshold   0.8576        0.5740       0.5272       0.9351  0.8597  0.0227  0.0083  0.1166     0.8356       1.4731\n"}
+,{"stream_name":"stdout","time":7260.262066781,"data":"                  NeuroBoruta A: as the paper (no scaling, 0.5)  0.8430        0.5904       0.6681       0.8719  0.8604  0.0416  0.0297  0.1197     0.8622          NaN\n"}
+,{"stream_name":"stdout","time":7260.262070439,"data":"                              B: temperature, 0.5                0.8430        0.5904       0.6681       0.8719  0.8604  0.0214  0.0085  0.1175     0.8358       1.2979\n"}
+,{"stream_name":"stdout","time":7260.262073958,"data":"                              C: temperature + tuned threshold   0.8577        0.5703       0.5144       0.9391  0.8604  0.0214  0.0085  0.1175     0.8358       1.2979\n"}
+,{"stream_name":"stdout","time":7260.262077638,"data":"EfficientNetB0    AllFeatures A: as the paper (no scaling, 0.5)  0.8406        0.5790       0.6454       0.8750  0.8553  0.0464  0.0344  0.1219     0.8653          NaN\n"}
+,{"stream_name":"stdout","time":7260.262088972,"data":"                              B: temperature, 0.5                0.8406        0.5790       0.6454       0.8750  0.8553  0.0258  0.0089  0.1196     0.8296       1.4248\n"}
+,{"stream_name":"stdout","time":7260.262092049,"data":"                              C: temperature + tuned threshold   0.8542        0.5570       0.4986       0.9393  0.8553  0.0258  0.0089  0.1196     0.8296       1.4248\n"}
+,{"stream_name":"stdout","time":7260.262094882,"data":"                  NeuroBoruta A: as the paper (no scaling, 0.5)  0.8473        0.5947       0.6583       0.8809  0.8654  0.0424  0.0343  0.1160     0.8766          NaN\n"}
+,{"stream_name":"stdout","time":7260.262097799,"data":"                              B: temperature, 0.5                0.8473        0.5947       0.6583       0.8809  0.8654  0.0208  0.0083  0.1137     0.8410       1.4050\n"}
+,{"stream_name":"stdout","time":7260.262100667,"data":"                              C: temperature + tuned threshold   0.8593        0.5769       0.5239       0.9384  0.8654  0.0208  0.0083  0.1137     0.8410       1.4050\n"}
+,{"stream_name":"stdout","time":7260.262103514,"data":"InceptionResNetV2 AllFeatures A: as the paper (no scaling, 0.5)  0.8320        0.5603       0.6252       0.8688  0.8430  0.0445  0.0285  0.1264     0.8457          NaN\n"}
+,{"stream_name":"stdout","time":7260.262106339,"data":"                              B: temperature, 0.5                0.8320        0.5603       0.6252       0.8688  0.8430  0.0301  0.0100  0.1249     0.8193       1.3415\n"}
+,{"stream_name":"stdout","time":7260.262109596,"data":"                              C: temperature + tuned threshold   0.8507        0.5454       0.4878       0.9378  0.8430  0.0301  0.0100  0.1249     0.8193       1.3415\n"}
+,{"stream_name":"stdout","time":7260.262112542,"data":"                  NeuroBoruta A: as the paper (no scaling, 0.5)  0.8374        0.5721       0.6395       0.8717  0.8502  0.0465  0.0367  0.1220     0.8690          NaN\n"}
+,{"stream_name":"stdout","time":7260.262115781,"data":"                              B: temperature, 0.5                0.8374        0.5721       0.6395       0.8717  0.8502  0.0219  0.0082  0.1196     0.8300       1.4417\n"}
+,{"stream_name":"stdout","time":7260.262118677,"data":"                              C: temperature + tuned threshold   0.8551        0.5563       0.4903       0.9432  0.8502  0.0219  0.0082  0.1196     0.8300       1.4417\n"}
+,{"stream_name":"stdout","time":7260.262121688,"data":"ViT               AllFeatures A: as the paper (no scaling, 0.5)  0.8537        0.5901       0.6015       0.9065  0.8569  0.0446  0.0369  0.1096     0.8909          NaN\n"}
+,{"stream_name":"stdout","time":7260.262124534,"data":"                              B: temperature, 0.5                0.8537        0.5901       0.6015       0.9065  0.8569  0.0235  0.0081  0.1074     0.8492       1.4654\n"}
+,{"stream_name":"stdout","time":7260.262127372,"data":"                              C: temperature + tuned threshold   0.8603        0.5742       0.5100       0.9443  0.8569  0.0235  0.0081  0.1074     0.8492       1.4654\n"}
+,{"stream_name":"stdout","time":7260.262130209,"data":"                  NeuroBoruta A: as the paper (no scaling, 0.5)  0.8408        0.5797       0.6457       0.8755  0.8563  0.0400  0.0276  0.1194     0.8577          NaN\n"}
+,{"stream_name":"stdout","time":7260.262133222,"data":"                              B: temperature, 0.5                0.8408        0.5797       0.6457       0.8755  0.8564  0.0253  0.0095  0.1177     0.8331       1.3229\n"}
+,{"stream_name":"stdout","time":7260.262136059,"data":"                              C: temperature + tuned threshold   0.8571        0.5646       0.5031       0.9421  0.8564  0.0253  0.0095  0.1177     0.8331       1.3229\n"}
+,{"stream_name":"stdout","time":7260.262141564,"data":"all done in 2.01 h\n"}
+,{"stream_name":"stderr","time":7266.41113729,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7266.411179313,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7266.60394017,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7266.603969235,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7267.566400138,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":7267.657655302,"data":"[NbConvertApp] Writing 28043 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":7270.921372232,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7271.682457645,"data":"[NbConvertApp] Writing 362580 bytes to __results__.html\n"}
+]

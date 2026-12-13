@@ -1,0 +1,41 @@
+[{"stream_name":"stderr","time":9.630650896,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.630750794,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.630755853,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.630759013,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.480468559,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.480530005,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.480536382,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.480540877,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":23.049290307,"data":"inputs: {'ft_convnext_t': (4083, 768), 'dinov2_b': (4083, 768), 'convnext_b': (4083, 1024), 'EfficientNetB0': (4083, 256)}\n"}
+,{"stream_name":"stderr","time":24.825639539,"data":"Traceback (most recent call last):\n"}
+,{"stream_name":"stderr","time":24.82643912,"data":"  File \"\u003cstring\u003e\", line 1, in \u003cmodule\u003e\n"}
+,{"stream_name":"stderr","time":24.826464254,"data":"    import sys;import papermill as pm;pm.execute_notebook(\"__notebook__.ipynb\",\"__notebook__.ipynb\",progress_bar=False,log_output=True,stdout_file=sys.stdout,stderr_file=sys.stderr,allow_errors=False,timeout=43200)\n"}
+,{"stream_name":"stderr","time":24.826471461,"data":"                                      ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":24.826476089,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 131, in execute_notebook\n"}
+,{"stream_name":"stderr","time":24.826480407,"data":"    raise_for_execution_errors(nb, output_path)\n"}
+,{"stream_name":"stderr","time":24.826484325,"data":"    ~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^\n"}
+,{"stream_name":"stderr","time":24.826488285,"data":"  File \"/usr/local/lib/python3.13/dist-packages/papermill/execute.py\", line 251, in raise_for_execution_errors\n"}
+,{"stream_name":"stderr","time":24.826492511,"data":"    raise error\n"}
+,{"stream_name":"stderr","time":24.826496573,"data":"papermill.exceptions.PapermillExecutionError: \n"}
+,{"stream_name":"stderr","time":24.826501106,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":24.826505721,"data":"Exception encountered at \"In [1]\":\n"}
+,{"stream_name":"stderr","time":24.82651014,"data":"---------------------------------------------------------------------------\n"}
+,{"stream_name":"stderr","time":24.826514658,"data":"IndexError                                Traceback (most recent call last)\n"}
+,{"stream_name":"stderr","time":24.82651912,"data":"/tmp/ipykernel_16/3643575691.py in \u003ccell line: 0\u003e()\n"}
+,{"stream_name":"stderr","time":24.826523093,"data":"    208 REF = {}   # comparison runs on the same 30 splits with the same head\n"}
+,{"stream_name":"stderr","time":24.826527165999998,"data":"    209 for fs in [\"ft_convnext_t\", \"dinov2_b\", \"convnext_b\"]:\n"}
+,{"stream_name":"stderr","time":24.826531476,"data":"--\u003e 210     r = pd.read_csv(find(f\"v2_eval/{fs}/eval_runs.csv\")[0]); REF[fs] = r[r.method.isin([\"NeuroBoruta\", \"Boruta\", \"RFE\", \"AllFeatures\"])]\n"}
+,{"stream_name":"stderr","time":24.826552046,"data":"    211 r = pd.read_csv(find(\"uc_paper/part2_runs.csv\")[0]); r = r[r.backbone == \"EfficientNetB0\"].copy(); r[\"feature_set\"] = \"EfficientNetB0\"\n"}
+,{"stream_name":"stderr","time":24.826556997,"data":"    212 REF[\"EfficientNetB0\"] = r[r.method.isin([\"NeuroBoruta\", \"Boruta\", \"RFE\", \"AllFeatures\"])]\n"}
+,{"stream_name":"stderr","time":24.826560979,"data":"\n"}
+,{"stream_name":"stderr","time":24.826564502,"data":"IndexError: list index out of range\n"}
+,{"stream_name":"stderr","time":24.826568149,"data":"\n"}
+,{"stream_name":"stderr","time":28.272356965,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":28.272408215,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":28.489388314,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":28.489452457,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":29.487680509,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":29.5931241,"data":"[NbConvertApp] Writing 28353 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":33.664700401,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":34.465880993,"data":"[NbConvertApp] Writing 416545 bytes to __results__.html\n"}
+]

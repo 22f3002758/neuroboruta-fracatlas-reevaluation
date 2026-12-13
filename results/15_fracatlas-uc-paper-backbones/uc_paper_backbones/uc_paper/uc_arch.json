@@ -1,0 +1,1 @@
+{"EfficientNetB0": [752, 528, 944], "DenseNet121": [912, 688, 656], "InceptionResNetV2": [688, 432, 688], "BiT": [528, 400], "ViT": [112, 48]}

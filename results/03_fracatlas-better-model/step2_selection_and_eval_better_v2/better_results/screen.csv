@@ -1,0 +1,5 @@
+feature_set,dims,screen_auroc
+ft_convnext_t,768,0.9346
+dinov2_b,768,0.8987
+convnext_b,1024,0.8944
+raddino,768,0.8462

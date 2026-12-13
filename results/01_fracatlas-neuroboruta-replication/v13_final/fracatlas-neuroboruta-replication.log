@@ -1,0 +1,119 @@
+[{"stream_name":"stderr","time":9.389831215,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.38988557,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.389891121,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.389893908,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.20797471,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.208013879,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.208019769,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.208024223,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.629582655,"data":"FULL replication | backbones: ['BiT', 'ViT', 'DenseNet121', 'EfficientNetB0', 'InceptionResNetV2']\n"}
+,{"stream_name":"stderr","time":15.94089836,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":15.940936633,"data":"I0000 00:00:1795057551.931894      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":16.147990127,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":16.148024081,"data":"I0000 00:00:1795057551.931894      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":16.148029819,"data":"\n"}
+,{"stream_name":"stderr","time":16.148033952,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":16.148038018,"data":"I0000 00:00:1795057551.931894      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":31.897637837,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":31.897670342,"data":"I0000 00:00:1795057569.879729      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":32.100450357,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":32.100476579,"data":"I0000 00:00:1795057569.879729      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":32.100481662,"data":"\n"}
+,{"stream_name":"stderr","time":32.100485326,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":32.100488847,"data":"I0000 00:00:1795057569.879729      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":37.853778476,"data":"E0000 00:00:1795057575.950630      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":38.058048263,"data":"E0000 00:00:1795057575.950630      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":38.058089338,"data":"\n"}
+,{"stream_name":"stderr","time":38.058094146,"data":"E0000 00:00:1795057575.950630      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stdout","time":39.291139672,"data":"TensorFlow 2.21.0 | Keras 3.13.2 | keras-tuner 1.4.8\n"}
+,{"stream_name":"stdout","time":39.291195161,"data":"GPUs: []\n"}
+,{"stream_name":"stdout","time":39.291200752,"data":"Inputs attached: ['fracatlas-nb-resume']\n"}
+,{"stream_name":"stdout","time":39.729285303,"data":"Saved results found in: ['/kaggle/input/fracatlas-nb-resume']\n"}
+,{"stream_name":"stdout","time":41.392287117,"data":"Resumed 32 saved files\n"}
+,{"stream_name":"stdout","time":41.640457023,"data":"All image features already saved: skipping the image download\n"}
+,{"stream_name":"stdout","time":41.841004949,"data":"BiT features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":41.841039917,"data":"ViT features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":41.841045973,"data":"DenseNet121 features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":41.841050972,"data":"EfficientNetB0 features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":41.849254846,"data":"InceptionResNetV2 features: (4083, 256)\n"}
+,{"stream_name":"stdout","time":42.050314711,"data":"\n"}
+,{"stream_name":"stdout","time":42.050351704,"data":"========== BiT  (elapsed 0.00 h) ==========\n"}
+,{"stream_name":"stdout","time":42.050357752,"data":"  [BiT] evaluation: 5/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.050362934,"data":"  [BiT] evaluation: 10/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170419833,"data":"  [BiT] evaluation: 15/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170457125,"data":"  [BiT] evaluation: 20/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170462791,"data":"  [BiT] evaluation: 25/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170467842,"data":"  [BiT] evaluation: 30/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170472949,"data":"\n"}
+,{"stream_name":"stdout","time":42.170477711,"data":"========== ViT  (elapsed 0.00 h) ==========\n"}
+,{"stream_name":"stdout","time":42.170482518,"data":"  [ViT] evaluation: 5/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170487362,"data":"  [ViT] evaluation: 10/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170492261,"data":"  [ViT] evaluation: 15/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170496978,"data":"  [ViT] evaluation: 20/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.170501546,"data":"  [ViT] evaluation: 25/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266273014,"data":"  [ViT] evaluation: 30/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266313751,"data":"\n"}
+,{"stream_name":"stdout","time":42.266320509,"data":"========== DenseNet121  (elapsed 0.00 h) ==========\n"}
+,{"stream_name":"stdout","time":42.266325206,"data":"  [DenseNet121] evaluation: 5/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266329746,"data":"  [DenseNet121] evaluation: 10/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266334316,"data":"  [DenseNet121] evaluation: 15/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266339612,"data":"  [DenseNet121] evaluation: 20/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266344492,"data":"  [DenseNet121] evaluation: 25/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266349142,"data":"  [DenseNet121] evaluation: 30/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.266369955,"data":"\n"}
+,{"stream_name":"stdout","time":42.266372794,"data":"========== EfficientNetB0  (elapsed 0.00 h) ==========\n"}
+,{"stream_name":"stdout","time":42.586004468,"data":"  [EfficientNetB0] evaluation: 5/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.586040947,"data":"  [EfficientNetB0] evaluation: 10/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.586046042,"data":"  [EfficientNetB0] evaluation: 15/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.586049761,"data":"  [EfficientNetB0] evaluation: 20/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":42.586053625,"data":"  [EfficientNetB0] evaluation: 25/30 runs done (0.00 h elapsed)\n"}
+,{"stream_name":"stdout","time":172.839624196,"data":"  [EfficientNetB0] evaluation: 30/30 runs done (0.04 h elapsed)\n"}
+,{"stream_name":"stdout","time":172.839670748,"data":"\n"}
+,{"stream_name":"stdout","time":172.839679303,"data":"========== InceptionResNetV2  (elapsed 0.04 h) ==========\n"}
+,{"stream_name":"stdout","time":172.839686381,"data":"[InceptionResNetV2] selecting with NeuroBoruta ...\n"}
+,{"stream_name":"stdout","time":196.242425329,"data":"  NeuroBoruta iter 1/100: 12 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":425.320887561,"data":"  NeuroBoruta iter 11/100: 57 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":653.318298064,"data":"  NeuroBoruta iter 21/100: 77 features with a hit (24s/iter)\n"}
+,{"stream_name":"stdout","time":883.950622802,"data":"  NeuroBoruta iter 31/100: 79 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":1111.386640148,"data":"  NeuroBoruta iter 41/100: 90 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":1341.060775277,"data":"  NeuroBoruta iter 51/100: 95 features with a hit (22s/iter)\n"}
+,{"stream_name":"stdout","time":1570.9206484,"data":"  NeuroBoruta iter 61/100: 100 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":1800.36312273,"data":"  NeuroBoruta iter 71/100: 103 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":2027.677629714,"data":"  NeuroBoruta iter 81/100: 105 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":2257.548580025,"data":"  NeuroBoruta iter 91/100: 109 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":2465.793899142,"data":"  NeuroBoruta iter 100/100: 111 features with a hit (23s/iter)\n"}
+,{"stream_name":"stdout","time":2465.793942905,"data":"  NeuroBoruta: 111 features in 38.2 min\n"}
+,{"stream_name":"stdout","time":2465.793949582,"data":"[InceptionResNetV2] selecting with Boruta ...\n"}
+,{"stream_name":"stdout","time":2976.419792442,"data":"  Boruta: 241 features with a hit\n"}
+,{"stream_name":"stdout","time":2976.419834799,"data":"  Boruta: 241 features in 8.5 min\n"}
+,{"stream_name":"stdout","time":2976.419841321,"data":"[InceptionResNetV2] selecting with RFE ...\n"}
+,{"stream_name":"stdout","time":5370.171764731,"data":"  RFE: 32 features\n"}
+,{"stream_name":"stdout","time":5370.171801953,"data":"  RFE: 32 features in 39.9 min\n"}
+,{"stream_name":"stdout","time":5370.171808407,"data":"[InceptionResNetV2] selecting with AllFeatures ...\n"}
+,{"stream_name":"stdout","time":5370.171823262,"data":"  AllFeatures: 256 features in 0.0 min\n"}
+,{"stream_name":"stdout","time":7280.591597814,"data":"  [InceptionResNetV2] NeuroBoruta: MLP (368, 208, 208) | phase-1 test F1 0.8439, ECE 0.0914 (31.8 min)\n"}
+,{"stream_name":"stdout","time":9881.41359892,"data":"  [InceptionResNetV2] Boruta: MLP (304, 80) | phase-1 test F1 0.8333, ECE 0.0688 (43.3 min)\n"}
+,{"stream_name":"stdout","time":13144.096899547,"data":"  [InceptionResNetV2] RFE: MLP (848, 400, 944) | phase-1 test F1 0.8254, ECE 0.0895 (54.3 min)\n"}
+,{"stream_name":"stdout","time":17301.492950338,"data":"  [InceptionResNetV2] AllFeatures: MLP (528, 784, 176, 880) | phase-1 test F1 0.7623, ECE 0.0380 (69.4 min)\n"}
+,{"stream_name":"stdout","time":17958.282949975,"data":"  [InceptionResNetV2] evaluation: 5/30 runs done (4.98 h elapsed)\n"}
+,{"stream_name":"stdout","time":18620.778432134,"data":"  [InceptionResNetV2] evaluation: 10/30 runs done (5.16 h elapsed)\n"}
+,{"stream_name":"stdout","time":19285.949225173,"data":"  [InceptionResNetV2] evaluation: 15/30 runs done (5.34 h elapsed)\n"}
+,{"stream_name":"stdout","time":19960.074507271,"data":"  [InceptionResNetV2] evaluation: 20/30 runs done (5.53 h elapsed)\n"}
+,{"stream_name":"stdout","time":20655.280444334,"data":"  [InceptionResNetV2] evaluation: 25/30 runs done (5.72 h elapsed)\n"}
+,{"stream_name":"stdout","time":21351.876693582,"data":"  [InceptionResNetV2] evaluation: 30/30 runs done (5.92 h elapsed)\n"}
+,{"stream_name":"stdout","time":21351.876888957,"data":"\n"}
+,{"stream_name":"stdout","time":21351.876899699,"data":"Finished all steps that fit in the time budget.\n"}
+,{"stream_name":"stdout","time":21352.099885005,"data":"Extra metrics (like the paper's supplementary Table S.I):\n"}
+,{"stream_name":"stdout","time":21352.112457209,"data":"Which method was best (paper: NeuroBoruta best F1 on all; best ECE/OE except EfficientNetB0):\n"}
+,{"stream_name":"stdout","time":21353.773752722,"data":"Significance agrees with the paper in 33% of comparisons (note: with fewer than 30 runs, p-values are not comparable).\n"}
+,{"stream_name":"stderr","time":21363.777841163,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":21363.77793628,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":21364.300070403,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":21364.300107493,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":21365.72560312,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":21366.059614312,"data":"[NbConvertApp] Writing 216551 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":21372.086172453,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":21373.859288917,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":21373.85932569,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":21373.859858234,"data":"[NbConvertApp] Writing 500041 bytes to __results__.html\n"}
+]

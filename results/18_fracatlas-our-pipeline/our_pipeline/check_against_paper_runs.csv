@@ -1,0 +1,13 @@
+value,this run,paper's runs,match
+ensemble5 F1 (0.5),93.18513596409463,93.19,True
+ensemble5 ECE,0.013839393253211369,0.0138,True
+ensemble5 sensitivity,76.44961240310076,76.45,True
+ensemble5 specificity,96.90099009900989,96.9,True
+ensemble5 AUROC,94.27490981656307,94.27,True
+fresh ensemble5 F1 (0.5),93.21909605037018,93.22,True
+fresh ensemble5 ECE,0.014701042491812828,0.0147,True
+ft_convnext_s F1 (0.5),92.12417429847964,92.12,True
+ft_convnext_t512 F1 (0.5),91.91654815565832,91.92,True
+ft_convnext_t F1 (0.5),91.83845509687919,91.84,True
+dinov2_b F1 (0.5),89.11516794671498,89.12,True
+convnext_b F1 (0.5),89.41091015861961,89.41,True

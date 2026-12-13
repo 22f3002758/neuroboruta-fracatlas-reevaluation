@@ -1,0 +1,26 @@
+backbone,comparison,f1 diff,runs,f1 adj p,ece diff,ece adj p,brier diff,brier adj p
+EfficientNetB0,UC-Boruta v NeuroBoruta,-0.0039,30,1.0,0.0032,1.0,0.0017,1.0
+EfficientNetB0,UC-Boruta v NeuroBoruta (shadows once),-0.0022,30,1.0,-0.0013,1.0,0.0022,1.0
+EfficientNetB0,UC-Boruta v Boruta,0.001,30,1.0,0.0021,1.0,-0.001,1.0
+EfficientNetB0,UC-Boruta v RFE,0.0382,30,0.0,-0.0053,1.0,-0.0262,0.0
+EfficientNetB0,UC-Boruta v AllFeatures,0.0055,30,0.502,0.0003,1.0,-0.0045,0.5242
+DenseNet121,UC-Boruta v NeuroBoruta,0.0007,30,1.0,0.0003,1.0,-0.0007,1.0
+DenseNet121,UC-Boruta v NeuroBoruta (shadows once),0.0072,30,0.3495,-0.0003,1.0,-0.005,0.3178
+DenseNet121,UC-Boruta v Boruta,-0.0033,30,0.8209,-0.004,1.0,0.0042,0.2746
+DenseNet121,UC-Boruta v RFE,0.0355,30,0.0,-0.0056,0.853,-0.0232,0.0
+DenseNet121,UC-Boruta v AllFeatures,0.0039,30,0.9198,-0.0003,1.0,-0.0033,0.886
+InceptionResNetV2,UC-Boruta v NeuroBoruta,0.0006,30,1.0,-0.0026,1.0,0.001,1.0
+InceptionResNetV2,UC-Boruta v NeuroBoruta (shadows once),0.0082,30,0.5242,-0.0015,1.0,-0.0041,1.0
+InceptionResNetV2,UC-Boruta v Boruta,-0.0082,30,0.4597,0.0064,1.0,0.0073,0.0727
+InceptionResNetV2,UC-Boruta v RFE,0.0264,30,0.0,-0.0044,1.0,-0.0184,0.0002
+InceptionResNetV2,UC-Boruta v AllFeatures,0.006,30,0.3836,-0.0006,1.0,-0.0034,1.0
+BiT,UC-Boruta v NeuroBoruta,0.0132,30,0.0001,0.003,1.0,-0.0091,0.0023
+BiT,UC-Boruta v NeuroBoruta (shadows once),0.0147,30,0.004,0.003,1.0,-0.0096,0.0233
+BiT,UC-Boruta v Boruta,0.0079,30,0.0138,-0.001,1.0,-0.0043,0.0642
+BiT,UC-Boruta v RFE,0.0236,30,0.0,-0.0031,1.0,-0.017,0.0
+BiT,UC-Boruta v AllFeatures,0.0004,30,1.0,0.0069,0.2746,-0.0007,1.0
+ViT,UC-Boruta v NeuroBoruta,0.0133,30,0.1105,-0.002,1.0,-0.0067,1.0
+ViT,UC-Boruta v NeuroBoruta (shadows once),0.0184,7,1.0,0.0064,1.0,-0.0092,1.0
+ViT,UC-Boruta v Boruta,0.011,30,0.0381,-0.0022,1.0,-0.0056,0.886
+ViT,UC-Boruta v RFE,0.0208,30,0.0,-0.0096,0.7897,-0.0126,0.0003
+ViT,UC-Boruta v AllFeatures,-0.0047,30,0.6468,-0.0067,0.0497,0.0065,0.0465

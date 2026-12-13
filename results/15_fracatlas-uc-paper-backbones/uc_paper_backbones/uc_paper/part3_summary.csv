@@ -1,0 +1,33 @@
+,,f1,f1,ece,ece,oe,oe,brier,brier
+,,mean,count,mean,count,mean,count,mean,count
+backbone,method,,,,,,,,
+BiT,AllFeatures,0.8559,30,0.0375,30,0.0306,30,0.1091,30
+BiT,Boruta,0.8484,30,0.0455,30,0.0369,30,0.1127,30
+BiT,NeuroBoruta,0.8431,30,0.0414,30,0.0253,30,0.1174,30
+BiT,NeuroBoruta (shadows once),0.8415,30,0.0414,30,0.0296,30,0.118,30
+BiT,RFE,0.8327,30,0.0476,30,0.0364,30,0.1254,30
+BiT,UC-Boruta,0.8562,30,0.0445,30,0.0346,30,0.1084,30
+DenseNet121,AllFeatures,0.8435,30,0.0442,30,0.0364,30,0.1194,30
+DenseNet121,Boruta,0.8507,30,0.0479,30,0.041,30,0.1119,30
+DenseNet121,NeuroBoruta,0.8466,30,0.0436,30,0.0321,30,0.1168,30
+DenseNet121,NeuroBoruta (shadows once),0.8402,30,0.0442,30,0.0289,30,0.1211,30
+DenseNet121,RFE,0.8119,30,0.0495,30,0.0365,30,0.1393,30
+DenseNet121,UC-Boruta,0.8474,30,0.0439,30,0.031,30,0.1161,30
+EfficientNetB0,AllFeatures,0.8383,30,0.045,30,0.0337,30,0.1224,30
+EfficientNetB0,Boruta,0.8427,30,0.0433,30,0.0318,30,0.119,30
+EfficientNetB0,NeuroBoruta,0.8477,30,0.0421,30,0.0342,30,0.1163,30
+EfficientNetB0,NeuroBoruta (shadows once),0.8459,30,0.0467,30,0.0327,30,0.1157,30
+EfficientNetB0,RFE,0.8056,30,0.0506,30,0.0384,30,0.1442,30
+EfficientNetB0,UC-Boruta,0.8437,30,0.0453,30,0.0338,30,0.118,30
+InceptionResNetV2,AllFeatures,0.832,30,0.0445,30,0.0285,30,0.1264,30
+InceptionResNetV2,Boruta,0.8462,30,0.0376,30,0.0302,30,0.1157,30
+InceptionResNetV2,NeuroBoruta,0.8374,30,0.0465,30,0.0367,30,0.122,30
+InceptionResNetV2,NeuroBoruta (shadows once),0.8298,30,0.0454,30,0.0334,30,0.1271,30
+InceptionResNetV2,RFE,0.8116,30,0.0483,30,0.0349,30,0.1414,30
+InceptionResNetV2,UC-Boruta,0.838,30,0.0439,30,0.033,30,0.123,30
+ViT,AllFeatures,0.8525,30,0.0434,30,0.0358,30,0.1102,30
+ViT,Boruta,0.8369,30,0.0388,30,0.0292,30,0.1223,30
+ViT,NeuroBoruta,0.8345,30,0.0386,30,0.0253,30,0.1234,30
+ViT,NeuroBoruta (shadows once),0.8304,7,0.0309,7,0.024,7,0.1255,7
+ViT,RFE,0.8271,30,0.0462,30,0.0357,30,0.1293,30
+ViT,UC-Boruta,0.8478,30,0.0366,30,0.0286,30,0.1167,30

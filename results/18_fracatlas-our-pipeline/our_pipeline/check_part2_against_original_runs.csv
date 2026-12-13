@@ -1,0 +1,6 @@
+check,rows_compared,rows_this_run,max_f1_difference,max_ece_difference,identical
+"7: selectors, 30 splits",450,450,1.1102230246251565e-16,9.8879238130678e-17,True
+"8: 5-model ensemble and single models, 30 splits",360,360,1.1102230246251565e-16,9.71445146547012e-17,True
+"8: 3-model weighted ensembles, 30 splits",60,60,1.1102230246251565e-16,9.8879238130678e-17,True
+"9: nested selection, splits 0 to 9",180,180,1.1102230246251565e-16,9.71445146547012e-17,True
+9: fresh splits,240,240,1.1102230246251565e-16,9.71445146547012e-17,True

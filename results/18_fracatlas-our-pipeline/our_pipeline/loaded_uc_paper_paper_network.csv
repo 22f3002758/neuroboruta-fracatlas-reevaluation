@@ -1,0 +1,6 @@
+backbone,AllFeatures,Boruta,NeuroBoruta,NeuroBoruta (shadows once),RFE,UC-Boruta
+BiT,85.59,84.84,84.31,84.15,83.27,85.62
+DenseNet121,84.35,85.07,84.66,84.02,81.19,84.74
+EfficientNetB0,83.83,84.27,84.77,84.59,80.56,84.37
+InceptionResNetV2,83.2,84.62,83.74,82.98,81.16,83.8
+ViT,85.25,83.69,83.45,83.04,82.71,84.78

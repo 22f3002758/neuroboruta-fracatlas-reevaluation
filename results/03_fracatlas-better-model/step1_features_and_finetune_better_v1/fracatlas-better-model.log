@@ -1,0 +1,41 @@
+[{"stream_name":"stderr","time":7.49165978,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":7.49171176,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":7.491718918,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":7.49172326,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":8.065352821,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":8.065385153,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":8.065390031,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":8.065399406,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":9.137956195,"data":"FULL RUN | results in /kaggle/working/better_results\n"}
+,{"stream_name":"stdout","time":17.541776739,"data":"GPU: Tesla T4\n"}
+,{"stream_name":"stdout","time":18.623792751,"data":"Saved results found in: none | resumed 0 files\n"}
+,{"stream_name":"stdout","time":19.060292923,"data":"Images: 4083 | fractured: 717 | not fractured: 3366\n"}
+,{"stream_name":"stderr","time":29.528258122,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":29.528284524,"data":"\n"}
+,{"stream_name":"stderr","time":29.52828996,"data":"Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stdout","time":229.614542405,"data":"dinov2_b: (4083, 768) in 3.5 min\n"}
+,{"stream_name":"stdout","time":354.948762483,"data":"convnext_b: (4083, 1024) in 2.1 min\n"}
+,{"stream_name":"stdout","time":606.692182597,"data":"raddino: (4083, 768) in 4.2 min\n"}
+,{"stream_name":"stdout","time":1208.31494147,"data":"fine-tune fold 1/5: 10.0 min\n"}
+,{"stream_name":"stdout","time":1805.118845587,"data":"fine-tune fold 2/5: 9.9 min\n"}
+,{"stream_name":"stdout","time":2398.85111378,"data":"fine-tune fold 3/5: 9.9 min\n"}
+,{"stream_name":"stdout","time":2994.436462097,"data":"fine-tune fold 4/5: 9.9 min\n"}
+,{"stream_name":"stdout","time":3594.242495809,"data":"fine-tune fold 5/5: 10.0 min\n"}
+,{"stream_name":"stdout","time":3594.626665647,"data":"cross-fitted features saved: (4083, 768)\n"}
+,{"stream_name":"stdout","time":3595.133098259,"data":"Feature sets: {'convnext_b': (4083, 1024), 'dinov2_b': (4083, 768), 'ft_convnext_t': (4083, 768), 'raddino': (4083, 768)}\n"}
+,{"stream_name":"stdout","time":3595.133133702,"data":"GPU attached: stages A-B done for this session. Run again WITHOUT a GPU (this output attached) for stages C-E.\n"}
+,{"stream_name":"stdout","time":4047.244090724,"data":"strict check split 0: F1 0.9194, ECE 0.0107 (7.5 min)\n"}
+,{"stream_name":"stdout","time":4498.25011991,"data":"strict check split 1: F1 0.9314, ECE 0.0230 (7.5 min)\n"}
+,{"stream_name":"stdout","time":4949.354654002,"data":"strict check split 2: F1 0.9277, ECE 0.0080 (7.5 min)\n"}
+,{"stream_name":"stdout","time":5399.482843072,"data":"strict check split 3: F1 0.9220, ECE 0.0160 (7.5 min)\n"}
+,{"stream_name":"stdout","time":5850.274517154,"data":"strict check split 4: F1 0.9053, ECE 0.0166 (7.5 min)\n"}
+,{"stream_name":"stdout","time":5850.303268908,"data":"No evaluation runs yet.\n"}
+,{"stream_name":"stderr","time":5856.252967188,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":5856.252997703,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":5856.386881022,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":5856.386917663,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":5857.139852703,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":5857.236585953,"data":"[NbConvertApp] Writing 170589 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":5859.756488721,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":5860.432149058,"data":"[NbConvertApp] Writing 568454 bytes to __results__.html\n"}
+]

@@ -1,0 +1,7 @@
+model,mean F1 % (0.5),splits above 92.29%
+ft_convnext_s,92.12417429847964,14 of 30
+ft_convnext_t512,91.91654815565832,8 of 30
+ft_convnext_t,91.83845509687919,6 of 30
+dinov2_b,89.11516794671498,0 of 30
+convnext_b,89.41091015861961,0 of 30
+ensemble5,93.18513596409463,28 of 30

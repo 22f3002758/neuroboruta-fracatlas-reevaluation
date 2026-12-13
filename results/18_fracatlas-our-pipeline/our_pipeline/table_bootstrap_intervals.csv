@@ -1,0 +1,16 @@
+model,metric,value,ci_low,ci_high
+"5-model ensemble, threshold 0.5",weighted F1,93.19,92.47,93.95
+"5-model ensemble, threshold 0.5",accuracy,93.31,92.63,94.05
+"5-model ensemble, threshold 0.5",sensitivity,76.45,73.44,79.64
+"5-model ensemble, threshold 0.5",specificity,96.9,96.34,97.38
+"5-model ensemble, threshold 0.5",AUROC,94.27,93.17,95.39
+"5-model ensemble, tuned threshold",weighted F1,93.1,92.37,93.89
+"5-model ensemble, tuned threshold",accuracy,93.28,92.59,94.02
+"5-model ensemble, tuned threshold",sensitivity,74.91,72.06,78.03
+"5-model ensemble, tuned threshold",specificity,97.18,96.66,97.62
+"5-model ensemble, tuned threshold",AUROC,94.27,93.17,95.39
+"ConvNeXt-Small alone, threshold 0.5",weighted F1,92.12,91.32,92.88
+"ConvNeXt-Small alone, threshold 0.5",accuracy,92.2,91.43,92.94
+"ConvNeXt-Small alone, threshold 0.5",sensitivity,75.4,72.55,78.58
+"ConvNeXt-Small alone, threshold 0.5",specificity,95.78,95.21,96.3
+"ConvNeXt-Small alone, threshold 0.5",AUROC,91.17,89.71,92.64

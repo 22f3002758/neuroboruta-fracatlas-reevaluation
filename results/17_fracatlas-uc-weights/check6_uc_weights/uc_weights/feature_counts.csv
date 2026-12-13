@@ -1,0 +1,29 @@
+feature_set,weights,n_features,jaccard_vs_W1,accepted,rejected,tentative_kept,rounds
+EfficientNetB0,"W1 (0.6,0.2,0.2) current",171,1.0,68,0,103,50
+EfficientNetB0,W2 Brier only,167,0.807,85,0,82,50
+EfficientNetB0,W3 ECE only,160,0.68,9,0,151,50
+EfficientNetB0,W4 F1 only,140,0.681,26,0,114,50
+EfficientNetB0,W5 equal,165,0.778,49,0,116,50
+EfficientNetB0,W6 ECE heavy,169,0.744,28,0,141,50
+EfficientNetB0,W7 F1 heavy,165,0.759,40,0,125,50
+convnext_b,"W1 (0.6,0.2,0.2) current",324,1.0,64,0,260,50
+convnext_b,W2 Brier only,313,0.745,75,0,238,50
+convnext_b,W3 ECE only,323,0.494,0,0,323,50
+convnext_b,W4 F1 only,177,0.427,4,0,173,50
+convnext_b,W5 equal,335,0.712,41,0,294,50
+convnext_b,W6 ECE heavy,334,0.593,14,0,320,50
+convnext_b,W7 F1 heavy,362,0.588,25,0,337,50
+ft_convnext_t,"W1 (0.6,0.2,0.2) current",213,1.0,36,0,177,50
+ft_convnext_t,W2 Brier only,231,0.62,44,0,187,50
+ft_convnext_t,W3 ECE only,236,0.377,1,0,235,50
+ft_convnext_t,W4 F1 only,85,0.284,0,0,85,50
+ft_convnext_t,W5 equal,237,0.636,21,0,216,50
+ft_convnext_t,W6 ECE heavy,233,0.522,6,0,227,50
+ft_convnext_t,W7 F1 heavy,244,0.598,14,0,230,50
+dinov2_b,"W1 (0.6,0.2,0.2) current",257,1.0,40,0,217,50
+dinov2_b,W2 Brier only,261,0.738,55,0,206,50
+dinov2_b,W3 ECE only,265,0.422,1,0,264,50
+dinov2_b,W4 F1 only,110,0.311,0,0,110,50
+dinov2_b,W5 equal,245,0.668,19,0,226,50
+dinov2_b,W6 ECE heavy,279,0.531,3,0,276,50
+dinov2_b,W7 F1 heavy,252,0.561,6,0,246,50

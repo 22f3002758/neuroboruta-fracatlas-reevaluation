@@ -1,0 +1,68 @@
+[{"stream_name":"stderr","time":9.232800014,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.232845456,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.232849958,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.232852709,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.00587807,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.005921035,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.005926835,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.005930957,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":11.317984038,"data":"FULL RUN | results in /kaggle/working/better_results\n"}
+,{"stream_name":"stdout","time":18.926093349,"data":"GPU: none\n"}
+,{"stream_name":"stdout","time":21.47013598,"data":"Saved results found in: ['/kaggle/input/fracatlas-better-resume'] | resumed 6 files\n"}
+,{"stream_name":"stdout","time":22.026378828,"data":"Images: 4083 | fractured: 717 | not fractured: 3366\n"}
+,{"stream_name":"stdout","time":22.88092041,"data":"Feature sets: {'convnext_b': (4083, 1024), 'dinov2_b': (4083, 768), 'ft_convnext_t': (4083, 768), 'raddino': (4083, 768)}\n"}
+,{"stream_name":"stdout","time":40.920913865,"data":"Studying: ['ft_convnext_t', 'dinov2_b', 'convnext_b']\n"}
+,{"stream_name":"stdout","time":41.118128248,"data":"\n"}
+,{"stream_name":"stdout","time":41.118168787,"data":"===== ft_convnext_t (4083, 768) (elapsed 0.01 h) =====\n"}
+,{"stream_name":"stdout","time":69.217245876,"data":"    UC-Boruta round 1: accepted 0, rejected 0, tentative 768 (28s)\n"}
+,{"stream_name":"stdout","time":353.076658031,"data":"    UC-Boruta round 11: accepted 0, rejected 0, tentative 768 (29s)\n"}
+,{"stream_name":"stdout","time":486.953175129,"data":"    UC-Boruta round 21: accepted 0, rejected 667, tentative 101 (4s)\n"}
+,{"stream_name":"stdout","time":524.711695395,"data":"    UC-Boruta round 31: accepted 0, rejected 716, tentative 52 (3s)\n"}
+,{"stream_name":"stdout","time":558.738040315,"data":"    UC-Boruta round 41: accepted 0, rejected 729, tentative 39 (3s)\n"}
+,{"stream_name":"stdout","time":588.996862839,"data":"  UC-Boruta: 3 of 768 features (9.1 min)\n"}
+,{"stream_name":"stdout","time":4465.823890904,"data":"  NeuroBoruta: 28 of 768 features (64.6 min)\n"}
+,{"stream_name":"stdout","time":4950.894847277,"data":"  Boruta: 257 of 768 features (8.1 min)\n"}
+,{"stream_name":"stdout","time":6728.790205942,"data":"  RFE: 504 of 768 features (29.6 min)\n"}
+,{"stream_name":"stdout","time":6728.790250115,"data":"  AllFeatures: 768 of 768 features (0.0 min)\n"}
+,{"stream_name":"stdout","time":7025.001450473,"data":"  evaluation 10/30 (1.95 h)\n"}
+,{"stream_name":"stdout","time":7326.795481901,"data":"  evaluation 20/30 (2.03 h)\n"}
+,{"stream_name":"stdout","time":7622.270262951,"data":"  evaluation 30/30 (2.11 h)\n"}
+,{"stream_name":"stdout","time":7622.270323264,"data":"\n"}
+,{"stream_name":"stdout","time":7622.270330181,"data":"===== dinov2_b (4083, 768) (elapsed 2.11 h) =====\n"}
+,{"stream_name":"stdout","time":7649.185938001,"data":"    UC-Boruta round 1: accepted 0, rejected 0, tentative 768 (27s)\n"}
+,{"stream_name":"stdout","time":7939.482551571,"data":"    UC-Boruta round 11: accepted 0, rejected 0, tentative 768 (30s)\n"}
+,{"stream_name":"stdout","time":8077.405792576,"data":"    UC-Boruta round 21: accepted 0, rejected 645, tentative 123 (5s)\n"}
+,{"stream_name":"stdout","time":8118.074863071,"data":"    UC-Boruta round 31: accepted 0, rejected 698, tentative 70 (4s)\n"}
+,{"stream_name":"stdout","time":8151.972419455,"data":"    UC-Boruta round 41: accepted 0, rejected 711, tentative 57 (4s)\n"}
+,{"stream_name":"stdout","time":8184.710245328,"data":"  UC-Boruta: 20 of 768 features (9.4 min)\n"}
+,{"stream_name":"stdout","time":12063.463827286,"data":"  NeuroBoruta: 19 of 768 features (64.6 min)\n"}
+,{"stream_name":"stdout","time":12559.574315382,"data":"  Boruta: 281 of 768 features (8.3 min)\n"}
+,{"stream_name":"stdout","time":14164.742671843,"data":"  RFE: 40 of 768 features (26.8 min)\n"}
+,{"stream_name":"stdout","time":14164.742754588,"data":"  AllFeatures: 768 of 768 features (0.0 min)\n"}
+,{"stream_name":"stdout","time":14595.208762249,"data":"  evaluation 10/30 (4.05 h)\n"}
+,{"stream_name":"stdout","time":15014.872928092,"data":"  evaluation 20/30 (4.17 h)\n"}
+,{"stream_name":"stdout","time":15438.085708942,"data":"  evaluation 30/30 (4.28 h)\n"}
+,{"stream_name":"stdout","time":15438.085757727,"data":"\n"}
+,{"stream_name":"stdout","time":15438.085763059,"data":"===== convnext_b (4083, 1024) (elapsed 4.28 h) =====\n"}
+,{"stream_name":"stdout","time":15486.649068994,"data":"    UC-Boruta round 1: accepted 0, rejected 0, tentative 1024 (49s)\n"}
+,{"stream_name":"stdout","time":15938.01287989,"data":"    UC-Boruta round 11: accepted 0, rejected 0, tentative 1024 (44s)\n"}
+,{"stream_name":"stdout","time":16172.139897023,"data":"    UC-Boruta round 21: accepted 0, rejected 872, tentative 152 (4s)\n"}
+,{"stream_name":"stdout","time":16213.677951278,"data":"    UC-Boruta round 31: accepted 0, rejected 938, tentative 86 (4s)\n"}
+,{"stream_name":"stdout","time":16249.399403798,"data":"    UC-Boruta round 41: accepted 0, rejected 955, tentative 69 (3s)\n"}
+,{"stream_name":"stdout","time":16279.439998784,"data":"  UC-Boruta: 11 of 1024 features (14.0 min)\n"}
+,{"stream_name":"stdout","time":22369.40930112,"data":"  NeuroBoruta: 41 of 1024 features (101.5 min)\n"}
+,{"stream_name":"stdout","time":22875.146064223,"data":"  Boruta: 267 of 1024 features (8.4 min)\n"}
+,{"stream_name":"stdout","time":25715.30830744,"data":"  RFE: 104 of 1024 features (47.3 min)\n"}
+,{"stream_name":"stdout","time":25715.308357291,"data":"  AllFeatures: 1024 of 1024 features (0.0 min)\n"}
+,{"stream_name":"stdout","time":26102.673302107,"data":"  evaluation 10/30 (7.25 h)\n"}
+,{"stream_name":"stdout","time":26492.530933997,"data":"  evaluation 20/30 (7.35 h)\n"}
+,{"stream_name":"stdout","time":26890.261679533,"data":"  evaluation 30/30 (7.47 h)\n"}
+,{"stream_name":"stderr","time":26897.039832967,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":26897.039878453,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":26897.320552088,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":26897.320587979,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":26898.550229758,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":26898.665857808,"data":"[NbConvertApp] Writing 78970 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":26902.109634025,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":26903.099221875,"data":"[NbConvertApp] Writing 487297 bytes to __results__.html\n"}
+]

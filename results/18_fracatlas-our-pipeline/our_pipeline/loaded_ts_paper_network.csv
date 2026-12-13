@@ -1,0 +1,11 @@
+backbone,method,"A: as the paper (no scaling, 0.5)","B: temperature, 0.5"
+BiT,AllFeatures,0.0369,0.0212
+BiT,NeuroBoruta,0.0446,0.0254
+DenseNet121,AllFeatures,0.044,0.0227
+DenseNet121,NeuroBoruta,0.0416,0.0214
+EfficientNetB0,AllFeatures,0.0464,0.0258
+EfficientNetB0,NeuroBoruta,0.0424,0.0208
+InceptionResNetV2,AllFeatures,0.0445,0.0301
+InceptionResNetV2,NeuroBoruta,0.0465,0.0219
+ViT,AllFeatures,0.0446,0.0235
+ViT,NeuroBoruta,0.04,0.0253

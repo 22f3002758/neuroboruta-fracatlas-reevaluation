@@ -1,0 +1,12 @@
+# Feature files are large; they are kept as Kaggle outputs and datasets
+*.npz
+
+# Python and notebook caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store

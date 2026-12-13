@@ -1,0 +1,34 @@
+{
+ "id": "tarikasubhashhedaoo/fracatlas-our-pipeline",
+ "title": "FracAtlas Our Pipeline",
+ "code_file": "fracatlas-our-pipeline.ipynb",
+ "language": "python",
+ "kernel_type": "notebook",
+ "is_private": true,
+ "enable_gpu": false,
+ "enable_internet": false,
+ "dataset_sources": [
+  "orvile/fracatlas",
+  "tarikasubhashhedaoo/fracatlas-better-resume",
+  "tarikasubhashhedaoo/fracatlas-ft-big-features"
+ ],
+ "competition_sources": [],
+ "kernel_sources": [
+  "tarikasubhashhedaoo/fracatlas-better-model",
+  "tarikasubhashhedaoo/fracatlas-uc-fix",
+  "tarikasubhashhedaoo/fracatlas-ensemble-uc",
+  "tarikasubhashhedaoo/fracatlas-ens5",
+  "tarikasubhashhedaoo/fracatlas-nested-uc-a",
+  "tarikasubhashhedaoo/fracatlas-nested-uc-b",
+  "tarikasubhashhedaoo/fracatlas-fresh-a",
+  "tarikasubhashhedaoo/fracatlas-fresh-b",
+  "tarikasubhashhedaoo/fracatlas-strict-ens",
+  "tarikasubhashhedaoo/fracatlas-ft-big",
+  "tarikasubhashhedaoo/fracatlas-neuroboruta-replication",
+  "tarikasubhashhedaoo/fracatlas-temperature-scaling",
+  "tarikasubhashhedaoo/fracatlas-figure-data",
+  "tarikasubhashhedaoo/fracatlas-uc-paper-backbones",
+  "tarikasubhashhedaoo/fracatlas-uc-weights"
+ ],
+ "docker_image": "gcr.io/kaggle-images/python@sha256:7de5e1496c568335455c8bb1f86f5c36f0591e87e92e9aa9f0eefcd07f227c66"
+}

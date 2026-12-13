@@ -1,0 +1,90 @@
+[{"stream_name":"stderr","time":12.841659928,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":12.841713728,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":12.841720988,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":12.841725455,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":13.776633139,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":13.776670707,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":13.77667668,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":13.776681083,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stdout","time":15.426606912,"data":"SAVED FEATURES (paper runs)   | output: /kaggle/working/our_pipeline\n"}
+,{"stream_name":"stdout","time":25.185561011,"data":"GPU: none\n"}
+,{"stream_name":"stdout","time":31.014972444,"data":"resumed 0 files\n"}
+,{"stream_name":"stdout","time":33.291717045,"data":"Images: 4083 | fractured: 717 (17.6%)\n"}
+,{"stream_name":"stdout","time":36.435291947,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":38.834577161,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":41.301650071,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":43.53441542,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":45.907171558,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":848.660633386,"data":"standard: 30 splits in 13.4 min\n"}
+,{"stream_name":"stdout","time":848.660734395,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":848.921795175,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":848.921834777,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":849.215656912,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":849.428302983,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":1116.440080992,"data":"fresh: 10 splits in 4.4 min\n"}
+,{"stream_name":"stdout","time":1116.440117215,"data":"stages 3-4 done at 0.30 h\n"}
+,{"stream_name":"stdout","time":1126.329694739,"data":"per-split metrics for every model: (480, 12)\n"}
+,{"stream_name":"stdout","time":1127.327162569,"data":"earlier runs: {'f1': 93.19, 'ece': 0.0138, 'auroc': 94.27, 'sensitivity': 76.45, 'specificity': 96.9} | fresh: {'f1': 93.22, 'ece': 0.0147}\n"}
+,{"stream_name":"stdout","time":1319.983810896,"data":"ALL NUMBERS MATCH THE PAPER'S RUNS\n"}
+,{"stream_name":"stdout","time":1319.983867527,"data":"all done in 0.36 h; files in /kaggle/working/our_pipeline: ['check_against_paper_runs.csv', 'features', 'figures.pdf', 'figures.png', 'fresh_probs.csv.gz', 'fresh_thresholds.csv', 'per_split_metrics.csv', 'standard_probs.csv.gz', 'standard_thresholds.csv', 'table_bootstrap_intervals.csv', 'table_ensemble_vs_paper.csv', 'table_models.csv', 'table_operating_points.csv']\n"}
+,{"stream_name":"stdout","time":1320.401453484,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":1320.401507329,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":1320.651996987,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":1320.652045054,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":1321.017950548,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":5154.93777922,"data":"selector_runs: 63.9 min\n"}
+,{"stream_name":"stdout","time":5155.799895246,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":5155.799936354,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":5156.051249004,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":5156.051296694,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":5156.395603558,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":7436.61304527,"data":"ens5_runs: 38.0 min\n"}
+,{"stream_name":"stdout","time":7436.613104726,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":7436.855877046,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":7436.855917371,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":7437.132131874,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":7437.132171306,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":8034.455528618,"data":"ens3_runs: 10.0 min\n"}
+,{"stream_name":"stdout","time":8041.761535218,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":8041.761577516,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":8042.01167764,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":8042.011788354,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":8042.357416308,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":8529.985550241,"data":"nested_runs: 8.1 min\n"}
+,{"stream_name":"stdout","time":8529.985590257,"data":"features ft_convnext_s (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_s.npz\n"}
+,{"stream_name":"stdout","time":8530.231176783,"data":"features ft_convnext_t512 (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-ft-big-features/ft_convnext_t512.npz\n"}
+,{"stream_name":"stdout","time":8530.2312159,"data":"features ft_convnext_t (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/ft_convnext_t.npz\n"}
+,{"stream_name":"stdout","time":8530.511815167,"data":"features dinov2_b (4083, 768) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/dinov2_b.npz\n"}
+,{"stream_name":"stdout","time":8530.511863829,"data":"features convnext_b (4083, 1024) from /kaggle/input/datasets/tarikasubhashhedaoo/fracatlas-better-resume/features/convnext_b.npz\n"}
+,{"stream_name":"stdout","time":9153.042779902,"data":"fresh_runs: 10.4 min\n"}
+,{"stream_name":"stdout","time":9156.306228412,"data":"\n"}
+,{"stream_name":"stdout","time":9156.306265872,"data":"--- Strict: every model re-trained inside 5 splits (fracatlas-strict-ens) ---\n"}
+,{"stream_name":"stdout","time":9158.484070084,"data":"\n"}
+,{"stream_name":"stdout","time":9158.484102495,"data":"--- Strict: ConvNeXt-Small re-trained inside 5 splits (fracatlas-ft-big) ---\n"}
+,{"stream_name":"stdout","time":9160.662858295,"data":"\n"}
+,{"stream_name":"stdout","time":9160.662893943,"data":"--- ECE of the paper's network before and after temperature scaling (fracatlas-temperature-scaling) ---\n"}
+,{"stream_name":"stdout","time":9276.327719884,"data":"\n"}
+,{"stream_name":"stdout","time":9276.327787361,"data":"--- The paper's setup at threshold 0.5, 95% intervals over images (per-image probabilities from fracatlas-figure-data) ---\n"}
+,{"stream_name":"stdout","time":9278.505571892,"data":"\n"}
+,{"stream_name":"stdout","time":9278.505607605,"data":"--- Our head on the paper's backbones, weighted F1 ---\n"}
+,{"stream_name":"stdout","time":9278.636290936,"data":"\n"}
+,{"stream_name":"stdout","time":9278.636328606,"data":"--- The paper's network on the paper's backbones, weighted F1 ---\n"}
+,{"stream_name":"stdout","time":9279.39457497,"data":"\n"}
+,{"stream_name":"stdout","time":9279.394615697,"data":"--- UC-Boruta selection time on the paper's backbones, minutes (4 selections sharing 4 CPUs) ---\n"}
+,{"stream_name":"stdout","time":9281.585318065,"data":"\n"}
+,{"stream_name":"stdout","time":9281.585351505,"data":"--- UC-Boruta under 7 damage weightings: weighted F1 % and features kept ---\n"}
+,{"stream_name":"stdout","time":9283.707361801,"data":"\n"}
+,{"stream_name":"stdout","time":9283.707401936,"data":"--- Replication: ours / the paper's (fracatlas-neuroboruta-replication) ---\n"}
+,{"stream_name":"stdout","time":9283.770726695,"data":"ALL RECOMPUTED TABLES MATCH THE ORIGINAL RUNS\n"}
+,{"stream_name":"stdout","time":9283.770790198,"data":"part 2 done at 2.57 h\n"}
+,{"stream_name":"stderr","time":9290.178856752,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":9290.178893369,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":9290.515012544,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":9290.515049435,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":9291.841886182,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":9291.98650653,"data":"[NbConvertApp] Writing 276643 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":9295.432803793,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":9296.576850239,"data":"[NbConvertApp] Support files will be in __results___files/\n"}
+,{"stream_name":"stderr","time":9296.576886209,"data":"[NbConvertApp] Making directory __results___files\n"}
+,{"stream_name":"stderr","time":9296.577356658,"data":"[NbConvertApp] Writing 666301 bytes to __results__.html\n"}
+]

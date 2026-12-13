@@ -1,0 +1,31 @@
+backbone,comparison,f1 diff,runs,f1 adj p,ece diff,ece adj p,brier diff,brier adj p
+EfficientNetB0,UC-Boruta v UC-Boruta (accepted only),0.007,30,0.0044,-0.0015,1.0,-0.0051,0.0
+EfficientNetB0,UC-Boruta v NeuroBoruta,0.0017,30,1.0,-0.0008,1.0,-0.001,0.1859
+EfficientNetB0,UC-Boruta v NeuroBoruta (shadows once),0.0031,30,0.7761,-0.0007,1.0,-0.002,0.0074
+EfficientNetB0,UC-Boruta v Boruta,0.001,30,1.0,-0.0031,0.1664,-0.0005,1.0
+EfficientNetB0,UC-Boruta v RFE,0.0321,30,0.0,-0.0048,0.0986,-0.0327,0.0
+EfficientNetB0,UC-Boruta v AllFeatures,-0.0002,30,1.0,-0.0014,1.0,0.0,1.0
+DenseNet121,UC-Boruta v UC-Boruta (accepted only),0.0079,30,0.0006,0.0025,0.8417,-0.0065,0.0
+DenseNet121,UC-Boruta v NeuroBoruta,0.0025,30,0.482,0.0016,1.0,-0.0026,0.0
+DenseNet121,UC-Boruta v NeuroBoruta (shadows once),0.0032,30,0.1574,0.0012,1.0,-0.003,0.0001
+DenseNet121,UC-Boruta v Boruta,0.0026,30,0.2186,0.0013,1.0,-0.0009,0.2836
+DenseNet121,UC-Boruta v RFE,0.0264,30,0.0,-0.0,1.0,-0.0216,0.0
+DenseNet121,UC-Boruta v AllFeatures,0.0005,30,1.0,-0.0001,1.0,-0.001,0.2186
+InceptionResNetV2,UC-Boruta v UC-Boruta (accepted only),0.0072,30,0.0005,-0.0007,1.0,-0.0054,0.0
+InceptionResNetV2,UC-Boruta v NeuroBoruta,0.0024,30,0.876,0.0006,1.0,-0.0016,0.0025
+InceptionResNetV2,UC-Boruta v NeuroBoruta (shadows once),0.0014,30,1.0,-0.0023,0.6024,-0.003,0.0002
+InceptionResNetV2,UC-Boruta v Boruta,0.0008,30,1.0,-0.0011,1.0,-0.0005,1.0
+InceptionResNetV2,UC-Boruta v RFE,0.0264,30,0.0,-0.0054,0.0131,-0.022,0.0
+InceptionResNetV2,UC-Boruta v AllFeatures,0.0022,30,0.9113,-0.0003,1.0,-0.0003,1.0
+BiT,UC-Boruta v UC-Boruta (accepted only),0.0056,30,0.0142,-0.0013,1.0,-0.0038,0.0
+BiT,UC-Boruta v NeuroBoruta,0.0003,30,1.0,-0.0006,1.0,-0.0003,1.0
+BiT,UC-Boruta v NeuroBoruta (shadows once),0.0048,30,0.0131,-0.0004,1.0,-0.0016,0.0179
+BiT,UC-Boruta v Boruta,0.0042,30,0.0209,-0.0017,1.0,-0.0014,0.0002
+BiT,UC-Boruta v RFE,0.0191,30,0.0,-0.0045,0.0522,-0.0123,0.0
+BiT,UC-Boruta v AllFeatures,0.0032,30,0.1112,-0.0013,1.0,-0.0013,0.0001
+ViT,UC-Boruta v UC-Boruta (accepted only),0.0028,30,0.3461,-0.0007,1.0,-0.0023,0.003
+ViT,UC-Boruta v NeuroBoruta,0.002,30,0.6851,-0.0017,0.9477,-0.0008,0.5276
+ViT,UC-Boruta v NeuroBoruta (shadows once),0.0011,30,1.0,0.0,1.0,-0.0018,0.008
+ViT,UC-Boruta v Boruta,-0.0019,30,1.0,-0.0006,1.0,0.0009,0.3295
+ViT,UC-Boruta v RFE,0.0201,30,0.0,0.0017,1.0,-0.0166,0.0
+ViT,UC-Boruta v AllFeatures,-0.0018,30,1.0,0.0003,1.0,0.0006,1.0

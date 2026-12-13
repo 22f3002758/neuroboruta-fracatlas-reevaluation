@@ -1,0 +1,7 @@
+step,f1,f1_sd,ece
+1. ConvNeXt-Tiny + RFE,92.29,0.51,0.0194
+2. First ensemble,92.37,0.59,0.0142
+3. Tiny + UC-Boruta,92.41,0.56,0.0178
+4. 3-model ensemble,92.96,0.59,0.0138
+5. 5-model ensemble,93.54,0.68,0.0144
+"Clean: nested, 10 new splits",93.24,0.4,0.0152

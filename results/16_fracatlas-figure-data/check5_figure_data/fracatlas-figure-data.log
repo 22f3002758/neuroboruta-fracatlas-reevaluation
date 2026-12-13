@@ -1,0 +1,76 @@
+[{"stream_name":"stderr","time":9.881184351,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":9.881312694,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":9.881320727,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":9.881330275,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":10.740849653,"data":"0.00s - Debugger warning: It seems that frozen modules are being used, which may\n"}
+,{"stream_name":"stderr","time":10.740902737,"data":"0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off\n"}
+,{"stream_name":"stderr","time":10.740910228,"data":"0.00s - to python to disable frozen modules.\n"}
+,{"stream_name":"stderr","time":10.740915506,"data":"0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.\n"}
+,{"stream_name":"stderr","time":19.921405426,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":19.921440644,"data":"\n"}
+,{"stream_name":"stderr","time":19.921990753,"data":"[Parallel(n_jobs=4)]: Using backend LokyBackend with 4 concurrent workers.\n"}
+,{"stream_name":"stderr","time":303.072014858,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  4.7min\n"}
+,{"stream_name":"stderr","time":303.072076001,"data":"\n"}
+,{"stream_name":"stderr","time":303.072083151,"data":"[Parallel(n_jobs=4)]: Done  10 tasks      | elapsed:  4.7min\n"}
+,{"stream_name":"stderr","time":741.184514071,"data":"[Parallel(n_jobs=4)]: Done  30 out of  30 | elapsed: 12.0min finished\n"}
+,{"stream_name":"stderr","time":741.184639039,"data":"\n"}
+,{"stream_name":"stderr","time":741.184650503,"data":"[Parallel(n_jobs=4)]: Done  30 out of  30 | elapsed: 12.0min finished\n"}
+,{"stream_name":"stdout","time":744.769387363,"data":"part 1 done in 12.1 min\n"}
+,{"stream_name":"stdout","time":748.516563872,"data":"                         f1     ece   brier  sensitivity  specificity\n"}
+,{"stream_name":"stdout","time":748.516633438,"data":"col                                                                  \n"}
+,{"stream_name":"stdout","time":748.516670468,"data":"convnext_b__A        0.8941  0.0362  0.0817       0.6637       0.9452\n"}
+,{"stream_name":"stdout","time":748.516675558,"data":"convnext_b__B        0.8941  0.0195  0.0810       0.6637       0.9452\n"}
+,{"stream_name":"stdout","time":748.516679249,"data":"dinov2_b__A          0.8912  0.0338  0.0830       0.6684       0.9399\n"}
+,{"stream_name":"stdout","time":748.516682693,"data":"dinov2_b__B          0.8912  0.0193  0.0824       0.6684       0.9399\n"}
+,{"stream_name":"stdout","time":748.51668604,"data":"ensemble5__A         0.9317  0.0192  0.0536       0.7642       0.9689\n"}
+,{"stream_name":"stdout","time":748.516689319,"data":"ensemble5__B         0.9319  0.0138  0.0535       0.7645       0.9690\n"}
+,{"stream_name":"stdout","time":748.516692607,"data":"ft_convnext_s__A     0.9212  0.0321  0.0649       0.7540       0.9578\n"}
+,{"stream_name":"stdout","time":748.516695829,"data":"ft_convnext_s__B     0.9212  0.0234  0.0655       0.7540       0.9578\n"}
+,{"stream_name":"stdout","time":748.516699053,"data":"ft_convnext_t512__A  0.9192  0.0286  0.0660       0.7574       0.9542\n"}
+,{"stream_name":"stdout","time":748.51670228,"data":"ft_convnext_t512__B  0.9192  0.0199  0.0661       0.7574       0.9542\n"}
+,{"stream_name":"stdout","time":748.516705602,"data":"ft_convnext_t__A     0.9184  0.0330  0.0658       0.7513       0.9547\n"}
+,{"stream_name":"stdout","time":748.516726175,"data":"ft_convnext_t__B     0.9184  0.0203  0.0655       0.7513       0.9547\n"}
+,{"stream_name":"stderr","time":752.37733657,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":752.377377852,"data":"I0000 00:00:1795877386.816399      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stdout","time":752.379722313,"data":"check ensemble5__A: F1 0.9317 vs temperature-scaling run 0.9317; ECE 0.0192 vs 0.0192\n"}
+,{"stream_name":"stdout","time":752.379744682,"data":"check ensemble5__B: F1 0.9319 vs temperature-scaling run 0.9319; ECE 0.0138 vs 0.0138\n"}
+,{"stream_name":"stdout","time":752.379750483,"data":"check ft_convnext_t__B: F1 0.9184 vs temperature-scaling run 0.9184; ECE 0.0203 vs 0.0203\n"}
+,{"stream_name":"stderr","time":752.586301385,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":752.586338102,"data":"I0000 00:00:1795877386.816399      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":752.586343042,"data":"\n"}
+,{"stream_name":"stderr","time":752.586346274,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":752.586349711,"data":"I0000 00:00:1795877386.816399      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":767.722065651,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":767.722172127,"data":"I0000 00:00:1795877403.672627      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":767.925460924,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":767.925500553,"data":"I0000 00:00:1795877403.672627      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":767.925506739,"data":"\n"}
+,{"stream_name":"stderr","time":767.925510751,"data":"WARNING: All log messages before absl::InitializeLog() is called are written to STDERR\n"}
+,{"stream_name":"stderr","time":767.925515458,"data":"I0000 00:00:1795877403.672627      16 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.\n"}
+,{"stream_name":"stderr","time":771.650541026,"data":"E0000 00:00:1795877407.664110      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":771.857093132,"data":"E0000 00:00:1795877407.664110      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stderr","time":771.85715889,"data":"\n"}
+,{"stream_name":"stderr","time":771.857166402,"data":"E0000 00:00:1795877407.664110      16 cuda_platform.cc:52] failed call to cuInit: INTERNAL: CUDA error: Failed call to cuInit: UNKNOWN ERROR (303)\n"}
+,{"stream_name":"stdout","time":1131.137470525,"data":"  [EfficientNetB0] 10/30 runs (6.0 min)\n"}
+,{"stream_name":"stdout","time":1499.760280081,"data":"  [EfficientNetB0] 20/30 runs (12.1 min)\n"}
+,{"stream_name":"stdout","time":1896.796630219,"data":"  [EfficientNetB0] 30/30 runs (18.8 min)\n"}
+,{"stream_name":"stdout","time":1898.005260032,"data":"                      f1     ece   brier  sensitivity  specificity\n"}
+,{"stream_name":"stdout","time":1898.005312642,"data":"method      col                                                   \n"}
+,{"stream_name":"stdout","time":1898.0053424,"data":"AllFeatures p__A  0.8406  0.0464  0.1219       0.6454       0.8750\n"}
+,{"stream_name":"stdout","time":1898.00534842,"data":"            p__B  0.8406  0.0258  0.1196       0.6454       0.8750\n"}
+,{"stream_name":"stdout","time":1898.005355504,"data":"NeuroBoruta p__A  0.8473  0.0424  0.1160       0.6583       0.8809\n"}
+,{"stream_name":"stdout","time":1898.005360973,"data":"            p__B  0.8473  0.0208  0.1137       0.6583       0.8809\n"}
+,{"stream_name":"stdout","time":1898.005367899,"data":"check NeuroBoruta A: F1 0.8473 vs 0.8473; ECE 0.0424 vs 0.0424\n"}
+,{"stream_name":"stdout","time":1898.005373062,"data":"check NeuroBoruta B: F1 0.8473 vs 0.8473; ECE 0.0208 vs 0.0208\n"}
+,{"stream_name":"stdout","time":1898.005379245,"data":"check AllFeatures A: F1 0.8406 vs 0.8406; ECE 0.0464 vs 0.0464\n"}
+,{"stream_name":"stdout","time":1898.005385041,"data":"check AllFeatures B: F1 0.8406 vs 0.8406; ECE 0.0258 vs 0.0258\n"}
+,{"stream_name":"stdout","time":1898.005391239,"data":"all done in 0.52 h\n"}
+,{"stream_name":"stderr","time":1903.790811265,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":1903.790856848,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":1903.985744789,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":1903.985794234,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":1904.946817654,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to notebook\n"}
+,{"stream_name":"stderr","time":1905.046779063,"data":"[NbConvertApp] Writing 19917 bytes to __notebook__.ipynb\n"}
+,{"stream_name":"stderr","time":1908.451677387,"data":"[NbConvertApp] Converting notebook __notebook__.ipynb to html\n"}
+,{"stream_name":"stderr","time":1909.196873005,"data":"[NbConvertApp] Writing 366736 bytes to __results__.html\n"}
+]

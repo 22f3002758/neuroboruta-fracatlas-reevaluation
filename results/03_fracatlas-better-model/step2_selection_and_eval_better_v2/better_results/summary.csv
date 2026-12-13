@@ -1,0 +1,16 @@
+feature_set,method,runs,features,f1,f1_sd,f1_at_05,auroc,ece,oe,brier,beats_paper_f1,beats_replication_f1
+ft_convnext_t,RFE,30,504,0.9229,0.0051,0.9187,0.9234,0.0194,0.0048,0.0658,False,True
+ft_convnext_t,AllFeatures,30,768,0.9216,0.0055,0.9184,0.9231,0.0203,0.0049,0.0655,False,True
+ft_convnext_t,Boruta,30,257,0.9197,0.0065,0.9154,0.9233,0.0191,0.0059,0.0679,False,True
+ft_convnext_t,NeuroBoruta,30,28,0.9111,0.0085,0.9038,0.9067,0.0181,0.0064,0.076,False,True
+convnext_b,AllFeatures,30,1024,0.8923,0.008,0.8944,0.8994,0.0197,0.0054,0.081,False,True
+dinov2_b,AllFeatures,30,768,0.8917,0.0065,0.8912,0.9006,0.0189,0.0063,0.0824,False,True
+convnext_b,Boruta,30,267,0.8909,0.0103,0.8899,0.8958,0.0187,0.0072,0.0843,False,True
+convnext_b,RFE,30,104,0.89,0.0091,0.8861,0.8936,0.0198,0.0074,0.0868,False,True
+dinov2_b,Boruta,30,281,0.8893,0.0089,0.8882,0.8977,0.0203,0.0072,0.0854,False,True
+dinov2_b,RFE,30,40,0.8781,0.0082,0.8736,0.8839,0.0184,0.0085,0.096,False,True
+convnext_b,NeuroBoruta,30,41,0.8766,0.0089,0.8712,0.8839,0.0188,0.0082,0.0973,False,True
+dinov2_b,UC-Boruta,30,20,0.8736,0.008,0.859,0.879,0.0202,0.0096,0.1082,False,True
+ft_convnext_t,UC-Boruta,30,3,0.8645,0.0073,0.8115,0.8256,0.0362,0.0116,0.1494,False,True
+dinov2_b,NeuroBoruta,30,19,0.8519,0.0084,0.833,0.843,0.0226,0.0105,0.1253,False,False
+convnext_b,UC-Boruta,30,11,0.8473,0.0095,0.8241,0.8425,0.0331,0.0096,0.1384,False,False
