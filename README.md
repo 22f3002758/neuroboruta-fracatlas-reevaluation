@@ -40,7 +40,7 @@ The fresh splits are 10 new 70/30 splits (seeds 2000 to 2009). We ran them once,
 ```
 report/          the report (PDF and Markdown source), its figures, references and make_pdf.py
 presentation/    slides, the script that builds them and a speaking script
-notebooks/       the 18 steps of the work, numbered in the order they ran, and HOW_TO_RUN.md
+notebooks/       the 18 steps of the work with their cell outputs, numbered in run order, and HOW_TO_RUN.md
 results/         what each notebook saved (CSV, JSON, logs), in folders with the same numbers
 scripts/         figure scripts, and in notebook_builders/ the scripts that generated the notebooks
 docs/            notes written during the work: method details, one plan per run, the replication
@@ -63,6 +63,8 @@ Each backbone turns an X-ray into one feature vector. With cross-fitting, a fine
 ## Notebooks
 
 Kaggle sessions have a time limit, so the work ran as a chain of notebooks. Each one saved its outputs for the next to load. Step 4 is a Python script that ran on a PC.
+
+The notebooks keep their cell outputs from the Kaggle runs, so you can read the printed results, tables and plots on GitHub without running anything. The files each run saved are in `results/`, in the folder with the same number.
 
 | No. | Notebook | What it does |
 |---|---|---|
