@@ -103,3 +103,7 @@ Main Python packages: PyTorch, timm, scikit-learn, SciPy, NumPy, pandas and matp
 2. I. Abedeen et al., "FracAtlas: A dataset for fracture classification, localization and segmentation of musculoskeletal radiographs," Scientific Data, vol. 10, 2023, doi: 10.1038/s41597-023-02432-4.
 
 The full reference list is in the report and in `report/papers.bib`.
+
+## License
+
+The code and our own files in this repository are released under the MIT License; see `LICENSE`. FracAtlas is not included and keeps its own licence (CC BY 4.0). The NeuroBoruta paper is cited, not included.
