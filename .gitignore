@@ -10,3 +10,7 @@ __pycache__/
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Personal speaking scripts
+presentation/presentation_script.md
+report/report_script.md

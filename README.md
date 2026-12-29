@@ -39,7 +39,7 @@ The fresh splits are 10 new 70/30 splits (seeds 2000 to 2009). We ran them once,
 
 ```
 report/          the report (PDF and Markdown source), its figures, references and make_pdf.py
-presentation/    slides, the script that builds them and a speaking script
+presentation/    slides and the script that builds them
 notebooks/       the 18 steps of the work with their cell outputs, numbered in run order, and HOW_TO_RUN.md
 results/         what each notebook saved (CSV, JSON, logs), in folders with the same numbers
 scripts/         figure scripts, and in notebook_builders/ the scripts that generated the notebooks
